@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Datacenter Network Requirement",
+  "description": "Schema for vendor-neutral network infrastructure requirements supporting 150K+ NVIDIA GPUs",
+  "type": "object",
+  "required": ["requirement_id", "title", "statement", "rationale", "category", "compliance_criteria", "metadata"],
+  "properties": {
+    "requirement_id": {
+      "type": "string",
+      "pattern": "^REQ-(INF|TRN)-[A-Z]{2,4}-[0-9]{3}$",
+      "description": "Unique ID: REQ-{INF|TRN}-{category code}-{number}"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 120
+    },
+    "statement": {
+      "type": "string",
+      "description": "Must use SHALL/SHOULD/MAY language per RFC 2119. Must be vendor-neutral."
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 50
+    },
+    "category": {
+      "type": "object",
+      "required": ["domain", "priority", "applicability"],
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "Network Topology",
+            "GPU Interconnect",
+            "Spine-Leaf Architecture",
+            "Switching Fabric",
+            "Routing Protocols",
+            "Load Balancing",
+            "Quality of Service",
+            "Congestion Management",
+            "RDMA Transport",
+            "Network Security",
+            "Out-of-Band Management",
+            "Monitoring and Telemetry",
+            "Cabling and Optics",
+            "Power and Cooling",
+            "High Availability",
+            "Network Automation",
+            "IP Addressing",
+            "Storage Networking",
+            "External Connectivity",
+            "Performance Testing"
+          ]
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["Critical", "High", "Medium", "Low"]
+        },
+        "applicability": {
+          "type": "string",
+          "enum": ["Inferencing", "Training", "Both"]
+        }
+      }
+    },
+    "technical_parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["parameter", "specification"],
+        "properties": {
+          "parameter": { "type": "string" },
+          "specification": { "type": "string" }
+        }
+      }
+    },
+    "compliance_criteria": {
+      "type": "object",
+      "required": ["full", "partial", "non_compliance"],
+      "properties": {
+        "full": { "type": "string" },
+        "partial": { "type": "string" },
+        "non_compliance": { "type": "string" }
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "references": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["author", "team", "date_created", "last_updated", "status"],
+      "properties": {
+        "author": { "type": "string" },
+        "team": {
+          "type": "string",
+          "enum": ["Inferencing", "Training"]
+        },
+        "date_created": {
+          "type": "string",
+          "format": "date"
+        },
+        "last_updated": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Draft", "Review", "Final"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "./requirement-schema.json",
+  "requirement_id": "REQ-TEAM-CAT-NNN",
+  "title": "",
+  "statement": "The network infrastructure SHALL ...",
+  "rationale": "",
+  "category": {
+    "domain": "",
+    "priority": "High",
+    "applicability": "Both"
+  },
+  "technical_parameters": [
+    {
+      "parameter": "",
+      "specification": ""
+    }
+  ],
+  "compliance_criteria": {
+    "full": "",
+    "partial": "",
+    "non_compliance": ""
+  },
+  "dependencies": [],
+  "references": [],
+  "metadata": {
+    "author": "",
+    "team": "",
+    "date_created": "",
+    "last_updated": "",
+    "status": "Draft"
+  }
+}
