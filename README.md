@@ -13,10 +13,15 @@ Start with [TLDR.md](TLDR.md).
 
 ## Teams
 
-| Team | Focus | Directory |
-|------|-------|-----------|
-| Inferencing | Real-time AI inference serving network | `teams/inferencing/` |
-| Training | Large-scale distributed LLM training network | `teams/training/` |
+Choose the team path that matches your assignment. Both teams use the same 20
+category folders, but the requirements you write must stay in the correct team path.
+
+| Team | Focus | Start Here |
+|------|-------|------------|
+| Inferencing | Real-time AI inference serving network | [teams/inferencing/README.md](teams/inferencing/README.md) |
+| Training | Large-scale distributed LLM training network | [teams/training/README.md](teams/training/README.md) |
+
+See [teams/README.md](teams/README.md) for the shared category map across both teams.
 
 ## First Time Here
 
@@ -32,6 +37,8 @@ Read these in order:
    Required so the validation and build scripts work on your machine.
 5. [standards/writing-style-guide.md](standards/writing-style-guide.md) and [standards/requirement-template.md](standards/requirement-template.md)  
    The writing rules and the required file structure.
+6. [teams/README.md](teams/README.md), then your team README  
+   Use this to find the correct inferencing or training path and the category list you will work in.
 
 ## Every Time You Work
 
@@ -75,9 +82,9 @@ git push
 ## Where To Work
 
 - `teams/inferencing/`  
-  Inferencing team requirements
+  Inferencing team requirements. Start with [teams/inferencing/README.md](teams/inferencing/README.md).
 - `teams/training/`  
-  Training team requirements
+  Training team requirements. Start with [teams/training/README.md](teams/training/README.md).
 - `standards/`  
   Template, glossary, prompts, and writing rules
 - `guides/`  
@@ -95,12 +102,14 @@ git push
 
 - [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md)
 - [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md)
+- [teams/README.md](teams/README.md)
 - [guides/CATEGORY-ASSIGNMENTS.md](guides/CATEGORY-ASSIGNMENTS.md)
 - [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md)
 - [guides/FAQ.md](guides/FAQ.md)
 - [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md)
 - [scripts/README.md](scripts/README.md)
-- [examples/README.md](examples/README.md)
+- [examples/README.md](examples/README.md)  
+  See the example assembled package and PDF so you can understand how individual requirement files become one submission document.
 
 ## Build Outputs
 
@@ -118,6 +127,8 @@ That generates:
 - `output/validation-report.md`
 
 To compile the PDF locally, see [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md).
+To see a finished example package, including the example PDF, see
+[examples/README.md](examples/README.md).
 
 ## Research Rule
 

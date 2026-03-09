@@ -9,7 +9,8 @@ This is the shortest version of what you need to do.
 3. Set up Python: [guides/PYTHON-SETUP.md](./guides/PYTHON-SETUP.md)
 4. Read the writing rules: [standards/writing-style-guide.md](./standards/writing-style-guide.md)
 5. Read the template: [standards/requirement-template.md](./standards/requirement-template.md)
-6. Find out which categories your team assigned you
+6. Find your team path and category list: [teams/README.md](./teams/README.md)
+7. Open the correct team guide: [teams/inferencing/README.md](./teams/inferencing/README.md) or [teams/training/README.md](./teams/training/README.md)
 
 ## Every Time You Work
 
@@ -26,6 +27,8 @@ This is the shortest version of what you need to do.
 git pull
 cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 
+# make sure this path matches your team and category
+# use one unique file for each requirement
 # edit the file
 
 python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
@@ -39,6 +42,7 @@ git push
 ## What You Are Actually Doing
 
 - Write requirements in your assigned category directory under `teams/`
+- Start from the correct team path: [teams/inferencing/README.md](./teams/inferencing/README.md) or [teams/training/README.md](./teams/training/README.md)
 - Use one requirement per file
 - Follow the template exactly
 - Keep the requirement statement vendor-neutral
@@ -57,5 +61,7 @@ git push
 
 - First-time setup: [guides/ONBOARDING.md](./guides/ONBOARDING.md)
 - Day-to-day workflow: [CONTRIBUTING.md](./CONTRIBUTING.md)
+- Team and category map: [teams/README.md](./teams/README.md)
 - LLM help: [guides/LLM-WORKFLOW.md](./guides/LLM-WORKFLOW.md)
 - Examples: [guides/REQUIREMENT-EXAMPLES.md](./guides/REQUIREMENT-EXAMPLES.md)
+- See the assembled example package and PDF: [examples/README.md](./examples/README.md)
