@@ -6,13 +6,13 @@ This document is the definitive contribution workflow for this repository.
 
 Read these documents in order:
 
-1. `guides/ONBOARDING.md`
-2. `guides/GIT-QUICKSTART.md`
-3. `standards/writing-style-guide.md`
-4. `standards/requirement-template.md`
-5. `guides/LLM-WORKFLOW.md`
-6. `guides/CATEGORY-ASSIGNMENTS.md`
-7. `guides/CROSS-TEAM-COORDINATION.md`
+1. [guides/ONBOARDING.md](./guides/ONBOARDING.md)
+2. [guides/GIT-QUICKSTART.md](./guides/GIT-QUICKSTART.md)
+3. [standards/writing-style-guide.md](./standards/writing-style-guide.md)
+4. [standards/requirement-template.md](./standards/requirement-template.md)
+5. [guides/LLM-WORKFLOW.md](./guides/LLM-WORKFLOW.md)
+6. [guides/CATEGORY-ASSIGNMENTS.md](./guides/CATEGORY-ASSIGNMENTS.md)
+7. [guides/CROSS-TEAM-COORDINATION.md](./guides/CROSS-TEAM-COORDINATION.md)
 
 ## Operating Model
 
