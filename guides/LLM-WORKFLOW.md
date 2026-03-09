@@ -26,7 +26,7 @@ thresholds, and terminology.
 
 ## How to Start an LLM Session
 
-The prompts in `standards/llm-prompts.md` and `standards/quality-gate-prompt.md`
+The prompts in [`standards/llm-prompts.md`](../standards/llm-prompts.md) and [`standards/quality-gate-prompt.md`](../standards/quality-gate-prompt.md)
 are the same regardless of tool. What changes is how you deliver the context.
 
 ### Option A: Web-Based LLM (Claude.ai, ChatGPT, Gemini)
@@ -37,10 +37,10 @@ The model cannot read your local files, so you must copy and paste them.
 #### Step-by-step: Drafting your first requirement
 
 1. Open the files you need in your editor or terminal:
-   - `standards/requirement-template.md`
-   - `standards/writing-style-guide.md`
-   - the category README (e.g., `teams/training/09-rdma-transport/README.md`)
-   - the relevant research file (e.g., `research/topics/lossless-ethernet.md`)
+   - [`standards/requirement-template.md`](../standards/requirement-template.md)
+   - [`standards/writing-style-guide.md`](../standards/writing-style-guide.md)
+   - the category README (e.g., [`teams/training/09-rdma-transport/README.md`](../teams/training/09-rdma-transport/README.md))
+   - the relevant research file (e.g., [`research/topics/lossless-ethernet.md`](../research/topics/lossless-ethernet.md))
 
 2. Open your LLM web interface (claude.ai, chatgpt.com, etc.)
 
@@ -91,7 +91,7 @@ Draft one atomic requirement using the template above. Follow these rules:
    `teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md`
 
 5. To review it, paste the requirement back into the same chat along with the
-   quality gate prompt from `standards/quality-gate-prompt.md`:
+   quality gate prompt from [`standards/quality-gate-prompt.md`](../standards/quality-gate-prompt.md):
 
 ```text
 Now act as a strict quality gate reviewer. Evaluate the requirement I just
@@ -122,7 +122,7 @@ python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN
 
 ### Option B: Claude Code (CLI)
 
-Claude Code automatically reads `CLAUDE.md` when it starts, so it already knows:
+Claude Code automatically reads [`CLAUDE.md`](../CLAUDE.md) when it starts, so it already knows:
 - the project structure
 - vendor neutrality rules
 - RFC 2119 requirements
@@ -226,7 +226,7 @@ I need this background to write a load-balancing requirement.
 
 If you are using OpenAI Codex, Cursor, or another CLI-based agent:
 
-1. Point the agent to `AGENTS.md` — it defines four roles:
+1. Point the agent to [`AGENTS.md`](../AGENTS.md) — it defines four roles:
    - `requirement-author` for drafting
    - `requirement-reviewer` for quality checks
    - `requirement-integrator` for package builds
@@ -248,8 +248,8 @@ Goal: produce a first draft that already fits the template.
 
 Use:
 
-- `standards/llm-prompts.md` (Stage 1 prompt)
-- `standards/requirement-template.md`
+- [`standards/llm-prompts.md`](../standards/llm-prompts.md) (Stage 1 prompt)
+- [`standards/requirement-template.md`](../standards/requirement-template.md)
 - the relevant research summary or topic brief
 
 Ask the model to:
@@ -266,8 +266,8 @@ Goal: find weakness before you start polishing.
 
 Use:
 
-- `standards/quality-gate-prompt.md`
-- the review prompts in `standards/llm-prompts.md` (Stage 2)
+- [`standards/quality-gate-prompt.md`](../standards/quality-gate-prompt.md)
+- the review prompts in [`standards/llm-prompts.md`](../standards/llm-prompts.md) (Stage 2)
 
 Have the model score the requirement against:
 
@@ -360,7 +360,7 @@ This catches consistency problems earlier than end-of-semester review.
 | direct file editing and validation | Claude Code / Codex |
 | package-wide conflict checking | local scripts plus LLM review |
 | terminology normalization | `Normalize Writing Style` prompt |
-| pre-check-in review | `standards/quality-gate-prompt.md` |
+| pre-check-in review | [`standards/quality-gate-prompt.md`](../standards/quality-gate-prompt.md) |
 
 ## Realistic Cadence
 
@@ -378,11 +378,11 @@ dump uploads.
 
 | When you need to... | Read this file |
 |---------------------|---------------|
-| See the drafting prompt | `standards/llm-prompts.md` (Stage 1) |
-| See the review prompt | `standards/llm-prompts.md` (Stage 2) |
-| See the full quality gate | `standards/quality-gate-prompt.md` |
-| Look up correct terminology | `standards/glossary.md` |
-| Check the template structure | `standards/requirement-template.md` |
+| See the drafting prompt | [`standards/llm-prompts.md`](../standards/llm-prompts.md) (Stage 1) |
+| See the review prompt | [`standards/llm-prompts.md`](../standards/llm-prompts.md) (Stage 2) |
+| See the full quality gate | [`standards/quality-gate-prompt.md`](../standards/quality-gate-prompt.md) |
+| Look up correct terminology | [`standards/glossary.md`](../standards/glossary.md) |
+| Check the template structure | [`standards/requirement-template.md`](../standards/requirement-template.md) |
 | Understand your category scope | `teams/<team>/<category>/README.md` |
 | Research vendor approaches | `research/blueprints/<vendor>/README.md` |
 | Research a technical topic | `research/topics/<topic>.md` |
