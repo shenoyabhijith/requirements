@@ -2,7 +2,7 @@
 
 This directory contains summarized research on AI datacenter network reference
 architectures from major vendors. Use this material as technical background when
-writing requirements — but remember, all requirements must remain **vendor-neutral**.
+writing requirements, but keep requirement statements strictly **vendor-neutral**.
 
 ## Vendor Summaries
 
@@ -20,6 +20,13 @@ writing requirements — but remember, all requirements must remain **vendor-neu
 3. **Identify differentiators** — understand where vendor approaches diverge
 4. **Write vendor-neutral requirements** — describe the capability, not the product
 5. **Reference standards** — use IEEE/IETF/OCP standards, not vendor specs
+
+## Source Hygiene
+
+- Treat official vendor reference architectures as design context, not requirement text
+- Prefer open standards when setting measurable requirements
+- Use `research/topics/` for vendor-neutral topic briefs that cut across categories
+- Be cautious with third-party articles; they are background only, not primary evidence
 
 ## Common Themes Across Vendors
 

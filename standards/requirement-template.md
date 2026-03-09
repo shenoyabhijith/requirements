@@ -2,20 +2,19 @@
 
 ## Title
 
-[Concise, descriptive title — e.g., "Lossless Ethernet Fabric for GPU-to-GPU Communication"]
+[Concise title that describes one capability or constraint]
 
 ## Requirement Statement
 
-The network infrastructure **SHALL** [clearly state what is required in vendor-neutral terms].
+The network infrastructure **SHALL** [state one atomic requirement in vendor-neutral terms, with a measurable threshold or condition].
 
 ## Rationale
 
-[Explain WHY this requirement exists. Reference the AI datacenter workload needs —
-inferencing throughput, training job completion, GPU utilization, etc.]
+[Explain why this requirement matters for inferencing, training, or both. Use 2-3 sentences that connect the requirement to workload outcomes such as latency, throughput, GPU utilization, resiliency, or job completion time.]
 
 ## Category
 
-- **Domain:** [e.g., Switching Fabric, Routing, QoS, Security, etc.]
+- **Domain:** [Network Topology | GPU Interconnect | Spine-Leaf Architecture | Switching Fabric | Routing Protocols | Load Balancing | Quality of Service | Congestion Management | RDMA Transport | Network Security | Out-of-Band Management | Monitoring and Telemetry | Cabling and Optics | Power and Cooling | High Availability | Network Automation | IP Addressing | Storage Networking | External Connectivity | Performance Testing]
 - **Priority:** [Critical | High | Medium | Low]
 - **Applicability:** [Inferencing | Training | Both]
 
@@ -23,30 +22,31 @@ inferencing throughput, training job completion, GPU utilization, etc.]
 
 | Parameter | Specification |
 |-----------|--------------|
-| [Metric 1] | [Value or range] |
-| [Metric 2] | [Value or range] |
-| [Metric 3] | [Value or range] |
+| [Metric 1] | [Value, threshold, or range with units] |
+| [Metric 2] | [Measurement condition or coverage expectation] |
+| [Metric 3] | [Operational constraint, limit, or test condition] |
 
 ## Compliance Criteria
 
-Describe how a vendor's response will be evaluated for compliance:
+Describe how a vendor response will be evaluated:
 
-1. **Full Compliance:** [What "fully meets" looks like]
-2. **Partial Compliance:** [What "partially meets" looks like]
-3. **Non-Compliance:** [What constitutes failure to meet this requirement]
+1. **Full Compliance:** [What fully meets the requirement, including testable evidence]
+2. **Partial Compliance:** [What partially meets the requirement and what gap remains]
+3. **Non-Compliance:** [What clearly fails the requirement]
 
 ## Dependencies
 
-- [List any related requirement IDs this depends on or connects to]
+- [List related REQ-IDs, or write `None`]
 
 ## References
 
-- [Industry standards, IEEE/IETF RFCs, vendor-neutral specifications]
+- [Relevant IEEE/IETF/OCP or other vendor-neutral standards/specifications]
+- [Research brief or blueprint summary used to justify the threshold]
 
 ---
 
-*Author: [Student Name]*
-*Team: [Inferencing | Training]*
-*Date Created: YYYY-MM-DD*
-*Last Updated: YYYY-MM-DD*
+*Author: [Student Name]*  
+*Team: [Inferencing | Training]*  
+*Date Created: YYYY-MM-DD*  
+*Last Updated: YYYY-MM-DD*  
 *Status: [Draft | Review | Final]*

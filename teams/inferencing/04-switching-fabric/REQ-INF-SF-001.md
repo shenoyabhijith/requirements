@@ -35,8 +35,7 @@ Large-scale inferencing deployments serving multiple large language models simul
 
 ## Dependencies
 
-- REQ-INF-SL-001 (Spine-Leaf Tier Count and Fan-Out)
-- REQ-INF-TOPO-001 (Overall Network Topology)
+- None
 
 ## References
 
@@ -46,7 +45,7 @@ Large-scale inferencing deployments serving multiple large language models simul
 
 ---
 
-*Author: [Student Name]*
+*Author: Example Student*
 *Team: Inferencing*
 *Date Created: 2026-03-08*
 *Last Updated: 2026-03-08*

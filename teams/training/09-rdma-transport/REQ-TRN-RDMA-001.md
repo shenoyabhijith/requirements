@@ -6,7 +6,7 @@ Lossless RDMA Transport for Distributed Training Collective Operations
 
 ## Requirement Statement
 
-The network infrastructure **SHALL** support lossless RDMA transport across all GPU compute nodes to enable distributed training collective operations (all-reduce, all-gather, reduce-scatter) with zero packet loss under sustained full-bandwidth utilization.
+The network infrastructure **SHALL** support lossless RDMA transport across all GPU compute nodes to enable distributed training collective operations (all-reduce, all-gather, reduce-scatter) with zero packet loss at 400 Gbps line rate under sustained full-bandwidth utilization.
 
 ## Rationale
 
@@ -37,9 +37,7 @@ Distributed model training at 150,000+ GPU scale relies on tightly synchronized 
 
 ## Dependencies
 
-- REQ-TRN-CG-001 (Congestion Management for Training Traffic)
-- REQ-TRN-QOS-001 (Quality of Service for Training Priorities)
-- REQ-TRN-SF-001 (Switching Fabric Requirements for Training)
+- None
 
 ## References
 
@@ -51,7 +49,7 @@ Distributed model training at 150,000+ GPU scale relies on tightly synchronized 
 
 ---
 
-*Author: [Student Name]*
+*Author: Example Student*
 *Team: Training*
 *Date Created: 2026-03-08*
 *Last Updated: 2026-03-08*

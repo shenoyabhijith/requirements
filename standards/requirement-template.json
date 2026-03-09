@@ -1,32 +1,32 @@
 {
   "$schema": "./requirement-schema.json",
-  "requirement_id": "REQ-TEAM-CAT-NNN",
+  "requirement_id": "REQ-INF-TOPO-001",
   "title": "",
   "statement": "The network infrastructure SHALL ...",
   "rationale": "",
   "category": {
-    "domain": "",
+    "domain": "Network Topology",
     "priority": "High",
-    "applicability": "Both"
+    "applicability": "Inferencing"
   },
   "technical_parameters": [
     {
-      "parameter": "",
-      "specification": ""
+      "parameter": "Example metric",
+      "specification": "Example threshold with units"
     }
   ],
   "compliance_criteria": {
-    "full": "",
-    "partial": "",
-    "non_compliance": ""
+    "full": "Describe what fully meets the requirement.",
+    "partial": "Describe what partially meets the requirement.",
+    "non_compliance": "Describe what clearly fails the requirement."
   },
-  "dependencies": [],
-  "references": [],
+  "dependencies": ["None"],
+  "references": ["IEEE / IETF / OCP reference used to justify the requirement"],
   "metadata": {
     "author": "",
-    "team": "",
-    "date_created": "",
-    "last_updated": "",
+    "team": "Inferencing",
+    "date_created": "2026-03-08",
+    "last_updated": "2026-03-08",
     "status": "Draft"
   }
 }

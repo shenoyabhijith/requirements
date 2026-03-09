@@ -23,6 +23,16 @@ generative LLM training at 150,000+ GPU scale.
 | Student 3 | TBD | TBD |
 | Student 4 | TBD | TBD |
 
+Update this table once the instructor finalizes ownership. Keep categories grouped so
+students own directories instead of individual files.
+
+## Working Rules
+
+- Work only in your assigned category directories
+- Read the local category `README.md` before drafting requirements there
+- Cross-check with the inferencing team on shared physical and validation topics
+- Use training-specific metrics such as job completion time, GPU utilization, all-reduce behavior, and checkpoint performance when they are relevant
+
 ## File Naming
 
 All files must follow: `REQ-TRN-{CAT}-{NNN}.md`

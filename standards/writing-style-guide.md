@@ -1,137 +1,165 @@
 # Writing Style Guide for AI Datacenter Network Requirements
 
-## Purpose
+This guide exists so 8 authors can produce one coherent RFP package.
 
-This guide ensures all 8 team members produce requirements that read as a single,
-cohesive, professionally authored RFP document — not a patchwork of 8 different voices.
+## Core Writing Rules
 
-## Requirement Language (RFC 2119)
+1. Write in a professional, objective tone
+2. Use active voice and present tense
+3. Put one requirement in one statement
+4. Use consistent terminology from the glossary
+5. Prefer measurable thresholds over adjectives
 
-Use precise modal verbs as defined in [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119):
+## RFC 2119 Language
 
-| Keyword | Meaning | When to Use |
+Use the modal verbs defined in RFC 2119 deliberately.
+
+| Keyword | Meaning | Typical Use |
 |---------|---------|-------------|
-| **SHALL** | Absolute requirement | Non-negotiable — vendor must comply |
-| **SHALL NOT** | Absolute prohibition | Vendor must not do this |
-| **SHOULD** | Recommended but not mandatory | Strong preference; exceptions need justification |
-| **SHOULD NOT** | Discouraged but not prohibited | Vendor should avoid unless justified |
-| **MAY** | Truly optional | Nice-to-have; vendor can choose |
+| **SHALL** | mandatory | required capability or limit |
+| **SHALL NOT** | prohibited | forbidden design choice or outcome |
+| **SHOULD** | strongly recommended | preferred capability with possible exceptions |
+| **SHOULD NOT** | discouraged | avoid unless justified |
+| **MAY** | optional | allowed but not required |
 
-### Examples
+Examples:
 
-- **Good:** "The switching fabric **SHALL** support a minimum aggregate bisection bandwidth of 400 Tbps."
-- **Bad:** "We want switches that can handle at least 400 Tbps."
-- **Bad:** "The Arista 7800R should provide 400 Tbps." *(vendor-specific)*
+- Good: `The switching fabric **SHALL** sustain a minimum aggregate bisection bandwidth of 400 Tbps.`
+- Bad: `The network should probably be very fast.`
+- Bad: `The Arista platform should support 400 Tbps.`
 
-## Vendor Neutrality Rules
+## Vendor Neutrality
 
-1. **Never name a specific vendor** in requirement statements (NVIDIA GPU references are acceptable since they define the workload, not the network solution)
-2. **Never name a specific product model** — describe capabilities instead
-3. **Use industry-standard terminology** — reference IEEE, IETF, or OCP standards
-4. **Describe outcomes, not implementations** — say what the network must achieve, not how
+Requirement statements must describe capabilities, not products.
 
-### Vendor-Neutral Substitutions
+- Do not name vendors or product families in the requirement statement
+- Do not name models, operating systems, or branded features in the requirement statement
+- NVIDIA GPU references are acceptable when they define the workload scope
+- When useful, reference open standards instead of vendor documentation
 
-| Instead of... | Write... |
-|---------------|----------|
-| "Cisco Nexus 9000" | "Top-of-rack switching platform" |
-| "Arista EOS" | "Network operating system" |
-| "Juniper Apstra" | "Intent-based networking and fabric management platform" |
-| "InfiniBand HDR" | "High-speed GPU interconnect fabric supporting 200 Gbps per port" |
-| "NVIDIA Spectrum" | "Ethernet switching silicon capable of..." |
+Translate vendor-specific language into vendor-neutral capability language.
 
-## Sentence Structure
+| Avoid | Prefer |
+|-------|--------|
+| `Cisco Nexus 9000` | `spine switch platform` |
+| `Arista EOS` | `network operating system` |
+| `Juniper Apstra` | `intent-based fabric management platform` |
+| `Spectrum-X` | `Ethernet fabric optimized for AI workloads` |
 
-1. **Lead with the subject:** "The network infrastructure SHALL..."
-2. **One requirement per statement:** Do not combine multiple requirements in one sentence
-3. **Be specific and measurable:** Include quantitative thresholds wherever possible
-4. **Use active voice:** "The fabric SHALL route..." not "Traffic shall be routed by..."
-5. **Present tense:** "The system provides..." not "The system will provide..."
+## Atomicity Test
 
-## Quantitative Requirements
+A requirement is probably atomic if:
 
-Always include measurable criteria:
+- it could be answered with one compliance status
+- it belongs clearly to one category
+- it does not use `and` to combine unrelated capabilities
+- splitting it would make vendor responses clearer
 
-- **Good:** "End-to-end latency between any two GPU endpoints **SHALL NOT** exceed 5 microseconds under full load."
-- **Bad:** "The network should have low latency."
+If one sentence tries to cover switching, QoS, and security at once, split it.
 
-When specifying ranges or thresholds:
+## Quantitative Writing
 
-- Use "minimum of" or "at least" for lower bounds
-- Use "shall not exceed" or "maximum of" for upper bounds
-- Include units (Gbps, microseconds, watts, etc.)
-- Specify measurement conditions (under load, at steady state, etc.)
+Prefer hard thresholds and conditions:
 
-## Document Tone
+- `minimum of`
+- `at least`
+- `shall not exceed`
+- `under full load`
+- `during steady-state operation`
+- `with one link failure`
 
-- **Professional and objective** — no marketing language, opinions, or superlatives
-- **Technical precision** — use correct networking terminology
-- **Consistent terminology** — once you call it "switching fabric," don't switch to "switch mesh"
-- **No jargon without definition** — define acronyms on first use per requirement file
+Avoid vague terms:
 
-## Common Terminology (Use Consistently)
+- high performance
+- scalable
+- resilient
+- low latency
+- sufficient bandwidth
 
-| Term | Definition |
-|------|-----------|
-| GPU compute node | Server containing NVIDIA GPUs |
-| GPU interconnect fabric | Network connecting GPUs for collective operations |
-| Frontend network | Network connecting compute nodes to storage and external services |
-| Backend network | GPU-to-GPU communication network for training/inference |
-| Top-of-rack (ToR) switch | Access-layer switch at the top of each server rack |
-| Spine switch | Aggregation-layer switch in a spine-leaf topology |
-| Leaf switch | Access-layer switch connecting to endpoints |
-| Rail | A network plane connecting the Nth GPU/NIC across all nodes |
-| Collective operation | Multi-GPU communication pattern (all-reduce, all-gather, etc.) |
-| Job completion time (JCT) | Total wall-clock time to complete a training or inference job |
+Unless you immediately define them with numbers, they do not belong in a requirement.
 
-## File Naming Convention
+## Rationale Expectations
 
-Each requirement file should be named:
+The rationale should answer:
 
+1. Why does this matter for inferencing, training, or both?
+2. What workload behavior or operational risk does it address?
+3. What outcome gets worse if the requirement is not met?
+
+Weak rationale:
+
+`This is important for performance.`
+
+Stronger rationale:
+
+`Distributed training jobs stall when collective-operation traffic experiences loss or excessive congestion. This requirement protects job completion time and GPU utilization by making the performance expectation explicit and testable.`
+
+## Preferred Terminology
+
+Use these exact terms consistently:
+
+| Preferred Term | Avoid When Possible |
+|----------------|---------------------|
+| GPU compute node | server, host |
+| GPU interconnect fabric | GPU mesh, backend mesh |
+| frontend network | north-south network, service network |
+| backend network | training mesh |
+| Top-of-rack (ToR) switch | access switch |
+| spine switch | core switch |
+| leaf switch | access leaf, edge switch |
+| collective operation | multi-GPU communication step |
+| job completion time | run time, wall-clock time |
+
+## File Naming
+
+Use:
+
+```text
+REQ-{INF|TRN}-{CAT}-{NNN}.md
 ```
-REQ-{TEAM}-{CATEGORY}-{NNN}.md
-```
 
-- **TEAM:** `INF` (Inferencing) or `TRN` (Training)
-- **CATEGORY:** 2-4 letter abbreviation (see category codes below)
-- **NNN:** Three-digit sequential number
-
-### Category Codes
+Category codes:
 
 | Code | Category |
 |------|----------|
 | TOPO | Network Topology |
-| GPU  | GPU Interconnect |
-| SL   | Spine-Leaf Architecture |
-| SF   | Switching Fabric |
-| RT   | Routing Protocols |
-| LB   | Load Balancing |
-| QOS  | Quality of Service |
-| CG   | Congestion Management |
+| GPU | GPU Interconnect |
+| SL | Spine-Leaf Architecture |
+| SF | Switching Fabric |
+| RT | Routing Protocols |
+| LB | Load Balancing |
+| QOS | Quality of Service |
+| CG | Congestion Management |
 | RDMA | RDMA Transport |
-| SEC  | Network Security |
-| OOB  | Out-of-Band Management |
-| MON  | Monitoring and Telemetry |
-| CAB  | Cabling and Optics |
-| PWR  | Power and Cooling |
-| HA   | High Availability |
+| SEC | Network Security |
+| OOB | Out-of-Band Management |
+| MON | Monitoring and Telemetry |
+| CAB | Cabling and Optics |
+| PWR | Power and Cooling |
+| HA | High Availability |
 | AUTO | Network Automation |
-| IP   | IP Addressing |
+| IP | IP Addressing |
 | STOR | Storage Networking |
-| EXT  | External Connectivity |
+| EXT | External Connectivity |
 | PERF | Performance Testing |
 
-## Requirement Quality Checklist
+## Source Hierarchy
 
-Before checking in any requirement, verify:
+When defending a threshold or design assumption, prefer sources in this order:
 
-- [ ] Uses SHALL/SHOULD/MAY language correctly
-- [ ] Is vendor-neutral (no product names in requirement statement)
-- [ ] Contains measurable/testable compliance criteria
-- [ ] Includes a clear rationale tied to AI workload needs
-- [ ] Follows the standard template format
-- [ ] Has correct REQ-ID format
-- [ ] Lists dependencies on other requirements
-- [ ] References relevant industry standards
-- [ ] Uses consistent terminology from glossary
-- [ ] Has been spell-checked and proofread
+1. IEEE, IETF, OCP, DMTF, SNIA, or other open standards bodies
+2. Official vendor reference architectures and validated designs
+3. Repository research briefs that synthesize cross-vendor themes
+4. Third-party articles only for background, never as the sole basis for a requirement
+
+## Final Self-Check
+
+Before committing, confirm that the requirement:
+
+- uses RFC 2119 language correctly
+- is atomic
+- is vendor-neutral in the statement
+- has explicit thresholds, units, and conditions
+- uses glossary terminology
+- includes dependencies and references
+- has no placeholder text remaining

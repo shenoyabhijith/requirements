@@ -3,7 +3,7 @@
   "title": "AI Datacenter Network Requirement",
   "description": "Schema for vendor-neutral network infrastructure requirements supporting 150K+ NVIDIA GPUs",
   "type": "object",
-  "required": ["requirement_id", "title", "statement", "rationale", "category", "compliance_criteria", "metadata"],
+  "required": ["requirement_id", "title", "statement", "rationale", "category", "technical_parameters", "compliance_criteria", "dependencies", "references", "metadata"],
   "properties": {
     "requirement_id": {
       "type": "string",
@@ -64,12 +64,13 @@
     },
     "technical_parameters": {
       "type": "array",
+      "minItems": 1,
       "items": {
         "type": "object",
         "required": ["parameter", "specification"],
         "properties": {
-          "parameter": { "type": "string" },
-          "specification": { "type": "string" }
+          "parameter": { "type": "string", "minLength": 1 },
+          "specification": { "type": "string", "minLength": 1 }
         }
       }
     },
@@ -84,17 +85,19 @@
     },
     "dependencies": {
       "type": "array",
+      "minItems": 1,
       "items": { "type": "string" }
     },
     "references": {
       "type": "array",
+      "minItems": 1,
       "items": { "type": "string" }
     },
     "metadata": {
       "type": "object",
       "required": ["author", "team", "date_created", "last_updated", "status"],
       "properties": {
-        "author": { "type": "string" },
+        "author": { "type": "string", "minLength": 1 },
         "team": {
           "type": "string",
           "enum": ["Inferencing", "Training"]

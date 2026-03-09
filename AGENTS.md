@@ -14,13 +14,14 @@ for a 150,000+ GPU AI datacenter network infrastructure RFP.
 - Include measurable, quantitative thresholds
 - Reference IEEE/IETF/OCP standards where applicable
 - Use terminology from `standards/writing-style-guide.md`
-- Check `research/blueprints/` for technical reference data
+- Check `research/blueprints/` and `research/topics/` for technical reference data
 
 **Before writing:**
 1. Read `standards/writing-style-guide.md`
 2. Read `standards/requirement-template.md`
-3. Check existing files in the target category to avoid duplicates
-4. Read relevant vendor blueprints in `research/blueprints/`
+3. Read the local category `README.md`
+4. Check existing files in the target category to avoid duplicates
+5. Read relevant vendor blueprints and topic briefs
 
 ### requirement-reviewer
 
@@ -35,6 +36,8 @@ You are a quality gate reviewer for network infrastructure RFP requirements.
 6. Correct REQ-ID format
 7. Consistent terminology per style guide
 8. No duplication of existing requirements
+9. No placeholder text remaining
+10. Filename/team/category consistency
 
 **Output format:**
 For each requirement reviewed, produce:
@@ -57,7 +60,7 @@ You assist with building the consolidated requirements package.
 You help students research technical topics for their requirements.
 
 **Rules:**
-- Reference material is in `research/blueprints/`
+- Reference material is in `research/blueprints/` and `research/topics/`
 - Provide factual, technical information
 - Help translate vendor-specific concepts into vendor-neutral requirements
 - Cite relevant IEEE/IETF/OCP standards

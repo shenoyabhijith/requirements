@@ -1,49 +1,79 @@
 # Suggested Category Assignments
 
-This guide suggests how to divide 20 requirement categories across 4 students
-per team. Each student "owns" 5 categories and is responsible for all requirements
-within them.
+This guide shows one practical way to divide 20 categories across 4 students per team.
+The goal is not perfect equality by file count. The goal is coherent ownership and low
+merge-conflict risk.
 
----
+## Recommended Grouping Model
 
-## Suggested Groupings
-
-Categories are grouped by technical affinity so each student works on related topics.
+Each student owns 5 categories that are technically related.
 
 ### Inferencing Team
 
-| Student | Categories | Rationale |
-|---------|-----------|-----------|
-| **Student 1: Fabric & Topology** | 01-network-topology, 02-gpu-interconnect, 03-spine-leaf-architecture, 04-switching-fabric, 13-cabling-optics | Core physical network architecture |
-| **Student 2: Transport & Performance** | 05-routing-protocols, 06-load-balancing, 09-rdma-transport, 17-ip-addressing, 20-performance-testing | L3 forwarding and transport |
-| **Student 3: Traffic & Reliability** | 07-quality-of-service, 08-congestion-management, 14-power-cooling, 15-high-availability, 18-storage-networking | Traffic engineering and resilience |
-| **Student 4: Operations & Security** | 10-network-security, 11-out-of-band-management, 12-monitoring-telemetry, 16-network-automation, 19-external-connectivity | Day-2 operations and security |
+| Student | Categories | Why This Grouping Works |
+|---------|-----------|-------------------------|
+| Student 1: Fabric & Topology | 01, 02, 03, 04, 13 | Core physical and logical fabric design |
+| Student 2: Transport & Performance | 05, 06, 09, 17, 20 | Pathing, protocol, and evaluation logic |
+| Student 3: Traffic & Reliability | 07, 08, 14, 15, 18 | Traffic behavior, resilience, and operational limits |
+| Student 4: Operations & Security | 10, 11, 12, 16, 19 | Day-2 operations, control, and security posture |
 
 ### Training Team
 
-| Student | Categories | Rationale |
-|---------|-----------|-----------|
-| **Student 1: Fabric & Topology** | 01-network-topology, 02-gpu-interconnect, 03-spine-leaf-architecture, 04-switching-fabric, 13-cabling-optics | Core physical network architecture |
-| **Student 2: Transport & Performance** | 05-routing-protocols, 06-load-balancing, 09-rdma-transport, 17-ip-addressing, 20-performance-testing | L3 forwarding and transport |
-| **Student 3: Traffic & Reliability** | 07-quality-of-service, 08-congestion-management, 14-power-cooling, 15-high-availability, 18-storage-networking | Traffic engineering and resilience |
-| **Student 4: Operations & Security** | 10-network-security, 11-out-of-band-management, 12-monitoring-telemetry, 16-network-automation, 19-external-connectivity | Day-2 operations and security |
+| Student | Categories | Why This Grouping Works |
+|---------|-----------|-------------------------|
+| Student 1: Fabric & Topology | 01, 02, 03, 04, 13 | Core physical and logical fabric design |
+| Student 2: Transport & Performance | 05, 06, 09, 17, 20 | Pathing, protocol, and evaluation logic |
+| Student 3: Traffic & Reliability | 07, 08, 14, 15, 18 | Traffic behavior, resilience, and operational limits |
+| Student 4: Operations & Security | 10, 11, 12, 16, 19 | Day-2 operations, control, and security posture |
 
----
+## Expected Output Per Student
 
-## Expected Requirements Per Category
+- 3-5 requirements per category
+- 15-25 total requirements per student
+- 60-100 requirements per team
+- 120-200 requirements for the full package
 
-Each category should have approximately **3-5 requirements**, giving each student
-**15-25 requirements** to write. With 8 students, the final package should contain
-approximately **120-200 total requirements**.
+## Why 20 Categories Still Works
 
-## Cross-Team Coordination
+Twenty categories is a reasonable decomposition for this project because it:
 
-Some categories benefit from alignment between Inferencing and Training teams:
+- breaks the work into owner-sized units
+- prevents 8 students from editing the same files
+- forces coverage of operations and validation, not just forwarding specs
+- mirrors how real RFP packages separate topics for vendor response matrices
 
-- **01-network-topology** — Both teams may share physical infrastructure
-- **13-cabling-optics** — Same physical plant, different traffic patterns
-- **15-high-availability** — Shared redundancy approach
-- **19-external-connectivity** — Common WAN/internet egress
+The main risk is overlap, especially across topology, switching, QoS, congestion, and
+performance testing. That risk is managed by dependencies and cross-team review.
 
-Students owning these categories on different teams should compare their requirements
-periodically using the Stage 5 cross-check process.
+## Categories That Need the Most Coordination
+
+| Category | Why |
+|----------|-----|
+| 01 Network Topology | Sets assumptions for many later requirements |
+| 03 Spine-Leaf Architecture | Determines scaling and tiering decisions |
+| 07 Quality of Service | Easy to under-specify or duplicate with congestion management |
+| 08 Congestion Management | Closely tied to RDMA and switching behavior |
+| 18 Storage Networking | Inferencing and training needs diverge more than students often expect |
+| 20 Performance Testing | Acceptance criteria must line up with the rest of the package |
+
+## When to Rebalance Categories
+
+Rebalance only if one student clearly has a heavier burden after the first draft wave.
+If you rebalance:
+
+1. move whole categories, not individual files
+2. update the ownership list in the relevant team README
+3. notify the paired student on the other team if the category is cross-team sensitive
+
+## Cross-Team Coordination Pairs
+
+Use these pairs for structured check-ins:
+
+| Pair | Shared Topics |
+|------|---------------|
+| Fabric & Topology | topology, rails, cabling, switching assumptions |
+| Transport & Performance | routing, ECMP, RDMA, acceptance testing |
+| Traffic & Reliability | QoS, congestion, HA, storage impact |
+| Operations & Security | automation, telemetry, OOB, security, external access |
+
+Use `guides/CROSS-TEAM-COORDINATION.md` to document and resolve shared assumptions.

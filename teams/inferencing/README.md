@@ -21,6 +21,16 @@ at 150,000+ GPU scale.
 | Student 3 | TBD | TBD |
 | Student 4 | TBD | TBD |
 
+Update this table once the instructor finalizes ownership. Keep categories grouped so
+students own directories instead of individual files.
+
+## Working Rules
+
+- Work only in your assigned category directories
+- Read the local category `README.md` before drafting requirements there
+- Cross-check with the training team on shared physical and validation topics
+- Use inferencing-specific metrics such as latency, tail latency, throughput, and time to first token when they are relevant
+
 ## File Naming
 
 All files must follow: `REQ-INF-{CAT}-{NNN}.md`
