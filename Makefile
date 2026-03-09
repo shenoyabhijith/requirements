@@ -1,4 +1,4 @@
-.PHONY: validate check build build-md build-tex progress clean category-guides
+.PHONY: validate check build build-md build-tex pdf progress clean category-guides
 
 FILE ?=
 
@@ -17,6 +17,10 @@ build-md:
 
 build-tex:
 	python3 scripts/build-package.py --format tex
+
+pdf:
+	python3 scripts/build-package.py --format tex
+	cd output && pdflatex requirements-package.tex && pdflatex requirements-package.tex
 
 progress:
 	python3 scripts/progress-dashboard.py

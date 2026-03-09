@@ -90,19 +90,29 @@ python3 scripts/build-package.py --validate-only
 python3 scripts/build-package.py
 ```
 
-5. Inspect the generated outputs in `output/`:
+5. Compile the PDF from the LaTeX output:
+
+```bash
+pdflatex output/requirements-package.tex
+pdflatex output/requirements-package.tex
+```
+
+   Or paste the `.tex` content into [Overleaf](https://www.overleaf.com) if you
+   don't have LaTeX installed locally (see [LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md)).
+
+6. Inspect the generated outputs in `output/`:
    - `requirements-package.md` — read through for flow and consistency
-   - `requirements-package.tex` — compile with `pdflatex` for the print-ready PDF
+   - `requirements-package.pdf` — review the print-ready PDF
    - `requirements-index.json` — verify requirement count and metadata
    - `validation-report.md` — confirm zero failures
 
-6. Check the progress dashboard for coverage gaps:
+7. Check the progress dashboard for coverage gaps:
 
 ```bash
 python3 scripts/progress-dashboard.py
 ```
 
-7. Confirm the final package has no obvious gaps across the 20 categories
+8. Confirm the final package has no obvious gaps across the 20 categories
 
 Exit criteria:
 - Final package builds cleanly with zero validation failures

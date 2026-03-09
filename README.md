@@ -58,6 +58,7 @@ If you add `make`, the common shortcuts are:
 make validate FILE=teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md
 make check
 make build
+make pdf
 make progress
 ```
 
@@ -69,6 +70,7 @@ make progress
 | Follow the exact contribution workflow | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Learn the git commands you actually need | [guides/GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md) |
 | Set up Python for the scripts | [guides/PYTHON-SETUP.md](guides/PYTHON-SETUP.md) |
+| Compile the LaTeX package to PDF | [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md) |
 | Keep your writing consistent | [standards/writing-style-guide.md](standards/writing-style-guide.md) |
 | Copy the correct structure | [standards/requirement-template.md](standards/requirement-template.md) |
 | Use LLMs safely and consistently | [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md) |
@@ -125,7 +127,7 @@ This produces three artifacts:
 | Output | Purpose |
 |--------|---------|
 | `requirements-package.md` | Readable Markdown package with table of contents |
-| `requirements-package.tex` | LaTeX source — compile with `pdflatex` for a print-ready PDF |
+| `requirements-package.tex` | LaTeX source — compile to PDF locally or via [Overleaf](https://www.overleaf.com) ([setup guide](guides/LATEX-PDF-SETUP.md)) |
 | `requirements-index.json` | Machine-readable index of every requirement with metadata |
 
 **Track progress** across all categories and teams:

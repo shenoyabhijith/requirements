@@ -119,6 +119,7 @@ make check        # validate-only across all requirements
 make build        # full package build
 make build-md     # Markdown output only
 make build-tex    # LaTeX output only
+make pdf          # build .tex and compile to PDF
 make progress     # show progress dashboard
 make category-guides  # regenerate category READMEs
 make clean        # delete output/ directory
@@ -159,6 +160,24 @@ included.
 - Standards and templates (`standards/`)
 - Guides (`guides/`)
 - Scripts and automation (`scripts/`)
+
+### Compiling the PDF
+
+The build script generates LaTeX source but does not compile it to PDF. To
+produce the final PDF, run `pdflatex` after building:
+
+```bash
+python3 scripts/build-package.py
+pdflatex output/requirements-package.tex
+pdflatex output/requirements-package.tex
+```
+
+Run `pdflatex` twice so the table of contents and page references are correct.
+
+If you do not have LaTeX installed locally, paste the `.tex` content into
+[Overleaf](https://www.overleaf.com) to compile and download the PDF in your
+browser. See [guides/LATEX-PDF-SETUP.md](../guides/LATEX-PDF-SETUP.md) for full
+installation instructions on all platforms.
 
 ### Output Directory
 

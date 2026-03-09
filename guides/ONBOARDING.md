@@ -231,6 +231,7 @@ python3 scripts/progress-dashboard.py
 - Workflow confusion -> `CONTRIBUTING.md`
 - Git problems -> `guides/GIT-QUICKSTART.md`
 - Python or script issues -> `guides/PYTHON-SETUP.md`
+- Compiling the PDF -> `guides/LATEX-PDF-SETUP.md`
 - Script documentation -> `scripts/README.md`
 - Style or terminology questions -> `standards/writing-style-guide.md`
 - Template questions -> `standards/requirement-template.md`

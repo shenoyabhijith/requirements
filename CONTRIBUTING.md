@@ -125,7 +125,7 @@ This produces three artifacts:
 | File | Purpose |
 |------|---------|
 | `output/requirements-package.md` | Readable Markdown package with table of contents |
-| `output/requirements-package.tex` | LaTeX source for print-ready PDF (compile with `pdflatex`) |
+| `output/requirements-package.tex` | LaTeX source for print-ready PDF ([compile instructions](guides/LATEX-PDF-SETUP.md)) |
 | `output/requirements-index.json` | Machine-readable index of all requirements |
 
 The `output/` directory is gitignored — each student builds locally to verify
@@ -140,6 +140,7 @@ make check       # validate all requirements
 make build       # generate full package
 make build-md    # Markdown output only
 make build-tex   # LaTeX output only
+make pdf         # build .tex and compile to PDF
 make progress    # show coverage dashboard
 make clean       # delete output/
 ```
