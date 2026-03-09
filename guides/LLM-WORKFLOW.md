@@ -22,13 +22,233 @@ Give it the right context packet:
 If you do not provide that context, the model will tend to invent structure,
 thresholds, and terminology.
 
+---
+
+## How to Start an LLM Session
+
+The prompts in `standards/llm-prompts.md` and `standards/quality-gate-prompt.md`
+are the same regardless of tool. What changes is how you deliver the context.
+
+### Option A: Web-Based LLM (Claude.ai, ChatGPT, Gemini)
+
+In a web UI, **you** are responsible for pasting context into the chat window.
+The model cannot read your local files, so you must copy and paste them.
+
+#### Step-by-step: Drafting your first requirement
+
+1. Open the files you need in your editor or terminal:
+   - `standards/requirement-template.md`
+   - `standards/writing-style-guide.md`
+   - the category README (e.g., `teams/training/09-rdma-transport/README.md`)
+   - the relevant research file (e.g., `research/topics/lossless-ethernet.md`)
+
+2. Open your LLM web interface (claude.ai, chatgpt.com, etc.)
+
+3. Paste the following as your **first message** (fill in the bracketed fields and
+   paste the actual file contents where indicated):
+
+```text
+I am a graduate student writing vendor-neutral RFP requirements for an AI
+datacenter network supporting 150,000+ NVIDIA GPUs. I need your help drafting
+a requirement. Here is the project context you need.
+
+## My Assignment
+- Team: Training
+- Category: RDMA Transport (directory: teams/training/09-rdma-transport/)
+- REQ-ID to use: REQ-TRN-RDMA-002
+- Topic: maximum RDMA latency within a pod
+
+## Requirement Template (use this structure exactly)
+
+[paste the full contents of standards/requirement-template.md here]
+
+## Writing Rules
+
+[paste the full contents of standards/writing-style-guide.md here]
+
+## Category Guidance
+
+[paste the full contents of teams/training/09-rdma-transport/README.md here]
+
+## Technical Background
+
+[paste the relevant section from research/topics/lossless-ethernet.md
+or research/blueprints/nvidia/README.md — whichever is most relevant]
+
+## Instructions
+
+Draft one atomic requirement using the template above. Follow these rules:
+- Use RFC 2119 language (SHALL/SHOULD/MAY) in the requirement statement
+- Keep the requirement statement vendor-neutral (no product names)
+- Include measurable thresholds with units and conditions
+- Make the rationale specific to distributed training workloads
+- List dependencies only if I gave you real REQ-IDs above
+- If a fact is missing, state an assumption rather than inventing it
+- Output only the completed requirement file, nothing else
+```
+
+4. Review the output. If it looks good, copy it into a new file:
+   `teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md`
+
+5. To review it, paste the requirement back into the same chat along with the
+   quality gate prompt from `standards/quality-gate-prompt.md`:
+
+```text
+Now act as a strict quality gate reviewer. Evaluate the requirement I just
+drafted using these criteria:
+
+[paste the full contents of standards/quality-gate-prompt.md here]
+
+Requirement to evaluate:
+
+[paste the requirement you just generated]
+```
+
+6. Fix any WARN or FAIL items, then validate locally:
+
+```bash
+python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+```
+
+#### Tips for web-based LLM sessions
+
+- **Start a new chat for each requirement** — old context gets stale
+- **Paste the template and style guide every time** — the model forgets between sessions
+- **Copy-paste is your bottleneck** — prepare your context files in advance
+- **Save your chat URL** — you may want to revisit the reasoning later
+- **Do not ask the model to generate 5 requirements at once** — one at a time produces better results
+
+---
+
+### Option B: Claude Code (CLI)
+
+Claude Code automatically reads `CLAUDE.md` when it starts, so it already knows:
+- the project structure
+- vendor neutrality rules
+- RFC 2119 requirements
+- the quality gate checklist
+- where templates and research live
+
+This means you do **not** need to paste context — just tell Claude Code what
+you want and point it to the right files.
+
+#### Step-by-step: Drafting your first requirement
+
+1. Open a terminal in the repository root and start Claude Code:
+
+```bash
+cd ~/repo/requirements
+claude
+```
+
+2. Tell Claude Code what you need. Here is an example prompt:
+
+```text
+I'm on the Training team working on the RDMA Transport category
+(teams/training/09-rdma-transport/). I need to write REQ-TRN-RDMA-002
+about maximum RDMA latency within a pod for distributed training.
+
+Read the category README at teams/training/09-rdma-transport/README.md,
+the template at standards/requirement-template.md, the style guide at
+standards/writing-style-guide.md, and the lossless ethernet research at
+research/topics/lossless-ethernet.md. Then draft the requirement and
+write it to teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md.
+```
+
+Claude Code will read the files, draft the requirement following the CLAUDE.md
+rules, and write the file directly.
+
+3. Ask Claude Code to validate:
+
+```text
+Run the validation script on the file you just wrote.
+```
+
+4. Ask Claude Code to review against the quality gate:
+
+```text
+Read standards/quality-gate-prompt.md and use it to review
+REQ-TRN-RDMA-002.md. Fix any FAIL items.
+```
+
+5. When you are satisfied, commit:
+
+```text
+Stage and commit REQ-TRN-RDMA-002.md with the message
+"Add RDMA pod latency requirement for training"
+```
+
+Or do it yourself:
+
+```bash
+git add teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+git commit -m "Add RDMA pod latency requirement for training"
+git push
+```
+
+#### More Claude Code prompt examples
+
+**Review an existing requirement:**
+
+```text
+Read teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md and review
+it using the quality gate prompt in standards/quality-gate-prompt.md.
+Tell me what needs to change.
+```
+
+**Cross-check a category for consistency:**
+
+```text
+Read all requirement files in teams/training/09-rdma-transport/ and check
+for contradictions, duplicate topics, inconsistent thresholds, and gaps.
+Compare against the category README for missing topics.
+```
+
+**Normalize writing style:**
+
+```text
+Read standards/writing-style-guide.md and standards/glossary.md, then
+review REQ-TRN-RDMA-001.md for terminology inconsistencies. Rewrite
+any non-standard terms to match the glossary.
+```
+
+**Research a topic before writing:**
+
+```text
+Read research/blueprints/nvidia/README.md and research/blueprints/arista/README.md.
+Summarize what both vendors say about adaptive routing for AI workloads.
+I need this background to write a load-balancing requirement.
+```
+
+---
+
+### Option C: Codex or Other CLI Agents
+
+If you are using OpenAI Codex, Cursor, or another CLI-based agent:
+
+1. Point the agent to `AGENTS.md` — it defines four roles:
+   - `requirement-author` for drafting
+   - `requirement-reviewer` for quality checks
+   - `requirement-integrator` for package builds
+   - `research-assistant` for technical background
+
+2. Use the same prompt patterns as Claude Code, but reference the agent role:
+
+```text
+Acting as the requirement-author role defined in AGENTS.md, draft
+REQ-TRN-RDMA-002 about maximum RDMA latency within a pod. Read the
+category README, template, and style guide first.
+```
+
+---
+
 ## Stage 1: Draft
 
 Goal: produce a first draft that already fits the template.
 
 Use:
 
-- `standards/llm-prompts.md`
+- `standards/llm-prompts.md` (Stage 1 prompt)
 - `standards/requirement-template.md`
 - the relevant research summary or topic brief
 
@@ -47,7 +267,7 @@ Goal: find weakness before you start polishing.
 Use:
 
 - `standards/quality-gate-prompt.md`
-- the review prompts in `standards/llm-prompts.md`
+- the review prompts in `standards/llm-prompts.md` (Stage 2)
 
 Have the model score the requirement against:
 
@@ -111,9 +331,11 @@ git commit -m "Describe the change"
 git push
 ```
 
+---
+
 ## Practical Rules for Students
 
-- Never ask an LLM to “just write the whole category”
+- Never ask an LLM to "just write the whole category"
 - Never accept a cited standard without checking it is real
 - Never let a model invent a dependency ID
 - Never paste vendor product names into the requirement statement
@@ -151,3 +373,16 @@ For most students, one solid requirement will take:
 
 That is why the project should move in small, frequent commits rather than large
 dump uploads.
+
+## Quick Reference: Which Files to Read
+
+| When you need to... | Read this file |
+|---------------------|---------------|
+| See the drafting prompt | `standards/llm-prompts.md` (Stage 1) |
+| See the review prompt | `standards/llm-prompts.md` (Stage 2) |
+| See the full quality gate | `standards/quality-gate-prompt.md` |
+| Look up correct terminology | `standards/glossary.md` |
+| Check the template structure | `standards/requirement-template.md` |
+| Understand your category scope | `teams/<team>/<category>/README.md` |
+| Research vendor approaches | `research/blueprints/<vendor>/README.md` |
+| Research a technical topic | `research/topics/<topic>.md` |

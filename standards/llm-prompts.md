@@ -175,3 +175,12 @@ Requirement:
 2. Never let the model invent a dependency ID that does not exist
 3. Always validate locally after pasting AI-generated content into a file
 4. Use the category README so the model does not drift into adjacent topics
+
+## How to Deliver These Prompts
+
+See [guides/LLM-WORKFLOW.md](../guides/LLM-WORKFLOW.md) for step-by-step
+instructions on using these prompts in:
+
+- **Web-based LLMs** (Claude.ai, ChatGPT, Gemini) — paste the prompt and context files into the chat
+- **Claude Code** (CLI) — ask Claude Code to read the files directly; it already knows the project via CLAUDE.md
+- **Codex or other CLI agents** — reference the roles defined in AGENTS.md
