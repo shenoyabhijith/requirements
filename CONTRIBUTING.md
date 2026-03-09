@@ -10,15 +10,16 @@ each time you create, edit, validate, commit, or push a requirement.
 
 1. `git pull`
 2. Go to the correct team path and assigned category directory under [teams](./teams)
-   Use [teams/inferencing](./teams/inferencing) for inferencing work or
-   [teams/training](./teams/training) for training work.
+
+   - Use [teams/inferencing](./teams/inferencing) for inferencing work
+   - Use [teams/training](./teams/training) for training work
 3. Review nearby requirements so you do not duplicate existing work
 4. If you are starting a new requirement, copy [standards/requirement-template.md](./standards/requirement-template.md) into a new unique file in that directory
 5. Draft or revise one requirement per file
 6. Validate the file:
 
 ```bash
-python3 scripts/validate-requirement.py <file>
+python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 ```
 
 7. Validate the package before push:
@@ -28,7 +29,17 @@ python3 scripts/build-package.py --validate-only
 ```
 
 8. Stage only the files you intend to commit
+
+```bash
+git add teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+```
+
 9. Commit with a short descriptive message
+
+```bash
+git commit -m "Add training RDMA requirement"
+```
+
 10. `git push`
 
 ## Working Rules
