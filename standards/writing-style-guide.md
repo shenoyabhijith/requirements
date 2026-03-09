@@ -152,6 +152,14 @@ When defending a threshold or design assumption, prefer sources in this order:
 3. Repository research briefs that synthesize cross-vendor themes
 4. Third-party articles only for background, never as the sole basis for a requirement
 
+## Example Requirements
+
+Use these examples to see what the style rules look like in complete files:
+
+- [guides/REQUIREMENT-EXAMPLES.md](../guides/REQUIREMENT-EXAMPLES.md) — annotated good and bad examples
+- [teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md](../teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md) — example inferencing requirement
+- [teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md](../teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md) — example training requirement
+
 ## Final Self-Check
 
 Before committing, confirm that the requirement:
