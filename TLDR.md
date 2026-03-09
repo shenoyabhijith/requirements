@@ -16,7 +16,7 @@ This is the shortest version of what you need to do.
 
 1. `git pull`
 2. Go to your assigned team path and category directory
-   Use `teams/inferencing/...` for inferencing work or `teams/training/...` for training work.
+   Use [teams/inferencing/](./teams/inferencing/README.md) for inferencing work or [teams/training/](./teams/training/README.md) for training work.
 3. If this is a new requirement, copy the template into that directory
 4. Edit the file
 5. Validate the file
@@ -41,7 +41,7 @@ git push
 
 ## What You Are Actually Doing
 
-- Write requirements in your assigned category directory under `teams/`
+- Write requirements in your assigned category directory under [teams/](./teams/README.md)
 - Start from the correct team path: [teams/inferencing/README.md](./teams/inferencing/README.md) or [teams/training/README.md](./teams/training/README.md)
 - Use one requirement per file
 - Follow the template exactly
