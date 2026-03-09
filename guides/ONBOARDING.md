@@ -183,8 +183,8 @@ This repository intentionally uses a simple workflow:
 - students avoid conflicts by owning category directories
 - commits should be small and specific
 
-Use `guides/GIT-QUICKSTART.md` for the exact commands. If you remember only one rule,
-remember this one: `git pull` before you do anything else.
+Use [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) for the exact commands. If you
+remember only one rule, remember this one: `git pull` before you do anything else.
 
 This section is only the high-level model. For the recurring contribution steps you
 should follow during normal work, use [CONTRIBUTING.md](../CONTRIBUTING.md).
@@ -304,13 +304,13 @@ python3 scripts/progress-dashboard.py
 ## Where to Get Help
 
 - Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
-- Git problems -> `guides/GIT-QUICKSTART.md`
-- Python or script issues -> `guides/PYTHON-SETUP.md`
-- Compiling the PDF -> `guides/LATEX-PDF-SETUP.md`
-- Script documentation -> `scripts/README.md`
-- Style or terminology questions -> `standards/writing-style-guide.md`
-- Template questions -> `standards/requirement-template.md`
-- LLM usage -> `guides/LLM-WORKFLOW.md`
-- Category ownership -> `guides/CATEGORY-ASSIGNMENTS.md`
+- Git problems -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
+- Python or script issues -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
+- Compiling the PDF -> [guides/LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md)
+- Script documentation -> [scripts/README.md](../scripts/README.md)
+- Style or terminology questions -> [standards/writing-style-guide.md](../standards/writing-style-guide.md)
+- Template questions -> [standards/requirement-template.md](../standards/requirement-template.md)
+- LLM usage -> [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
+- Category ownership -> [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
 - Cross-team overlap -> `guides/CROSS-TEAM-COORDINATION.md`
 - Common student questions -> `guides/FAQ.md`
