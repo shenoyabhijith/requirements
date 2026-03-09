@@ -16,11 +16,20 @@ Read these documents in order:
 
 ## Operating Model
 
+These rules are critical to keeping 8 authors productive on a single shared branch.
+If the team ignores them, you will create avoidable merge conflicts, duplicate work,
+and uncertainty about who owns which technical decisions.
+
 - Everyone works directly on `main`
+  This is the repository's intended workflow, so students must pull often and keep changes small.
 - Each student owns specific category directories
+  Directory ownership is the main conflict-avoidance mechanism in this project.
 - One requirement lives in one file
+  This keeps requirements atomic, reviewable, and easy to validate.
 - Students do not edit another student's requirement file without coordinating first
+  Uncoordinated edits break ownership boundaries and are the fastest way to create rework and merge conflicts.
 - Shared guidance documents may be edited by anyone, but pull first and commit small
+  Shared docs are the most likely place for collisions, so they require extra discipline.
 
 ## Standard Contribution Workflow
 
