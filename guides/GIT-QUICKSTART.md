@@ -15,6 +15,38 @@ This project uses a deliberately simple git workflow:
 - macOS: run `xcode-select --install`
 - Linux: install with your package manager
 
+#### Windows-Only Quick Path
+
+If you are using only Windows, follow this exact path:
+
+1. Download Git for Windows from [git-scm.com/install/windows.html](https://git-scm.com/install/windows.html)
+2. Run the installer and keep the default options unless you already know you need something different
+3. Open **Git Bash** from the Start menu after installation
+4. Verify Git is installed:
+
+```bash
+git --version
+```
+
+5. Set your name and email in Git:
+
+```bash
+git config --global user.name "Your Full Name"
+git config --global user.email "yourname@smu.edu"
+git config --global pull.rebase true
+```
+
+6. Use Git Bash for the commands in this guide
+
+If you want screenshots and more detailed walkthroughs, these are the most useful
+beginner-friendly guides:
+
+- [GitHub Docs: Set up Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
+- [GitHub Docs: Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+- [GitHub Docs: Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
+- [Pro Git: First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup.html)
+- [Atlassian: Install Git](https://www.atlassian.com/git/tutorials/install-git)
+
 ### 2. Clone the Repository
 
 ```bash
