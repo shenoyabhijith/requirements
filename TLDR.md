@@ -25,11 +25,20 @@ git push
 ## What You Are Actually Doing
 
 - Write requirements in your assigned category directory under `teams/`
+- Before starting a new requirement, copy [standards/requirement-template.md](./standards/requirement-template.md) into the correct directory
+- Make sure you are in the correct team path before you start:
+  `teams/inferencing/...` for inferencing work or `teams/training/...` for training work
 - Use one requirement per file
 - Follow the template exactly
 - Keep the requirement statement vendor-neutral
 - Use `SHALL`, `SHOULD`, or `MAY` correctly
 - Include real numbers, units, and testable criteria
+
+Example:
+
+```bash
+cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+```
 
 ## Do Not Do These Things
 
