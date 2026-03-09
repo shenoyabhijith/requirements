@@ -13,11 +13,25 @@ This is the shortest version of what you need to do.
 
 ## Every Time You Work
 
+1. `git pull`
+2. Go to your assigned team path and category directory
+   Use `teams/inferencing/...` for inferencing work or `teams/training/...` for training work.
+3. If this is a new requirement, copy the template into that directory
+4. Edit the file
+5. Validate the file
+6. Validate the package
+7. Commit and push
+
 ```bash
 git pull
-python3 scripts/validate-requirement.py <your-file.md>
+cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+
+# edit the file
+
+python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 python3 scripts/build-package.py --validate-only
-git add <your-file.md>
+
+git add teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 git commit -m "Describe your change"
 git push
 ```
@@ -25,20 +39,11 @@ git push
 ## What You Are Actually Doing
 
 - Write requirements in your assigned category directory under `teams/`
-- Before starting a new requirement, copy [standards/requirement-template.md](./standards/requirement-template.md) into the correct directory
-- Make sure you are in the correct team path before you start:
-  `teams/inferencing/...` for inferencing work or `teams/training/...` for training work
 - Use one requirement per file
 - Follow the template exactly
 - Keep the requirement statement vendor-neutral
 - Use `SHALL`, `SHOULD`, or `MAY` correctly
 - Include real numbers, units, and testable criteria
-
-Example:
-
-```bash
-cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
-```
 
 ## Do Not Do These Things
 

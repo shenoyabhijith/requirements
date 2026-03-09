@@ -35,12 +35,28 @@ Read these in order:
 
 ## Every Time You Work
 
+1. `git pull`
+2. Go to the correct team path and category directory
+   Use `teams/inferencing/...` for inferencing work or `teams/training/...` for training work.
+3. If you are starting a new requirement, copy the template into that directory
+4. Edit the requirement
+5. Validate the file
+6. Validate the full package before pushing
+7. Commit and push
+
+Example:
+
 ```bash
 git pull
-python3 scripts/validate-requirement.py <your-file.md>
+cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+
+# edit the file
+
+python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 python3 scripts/build-package.py --validate-only
-git add <your-file.md>
-git commit -m "Describe your change"
+
+git add teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+git commit -m "Add training RDMA requirement"
 git push
 ```
 
