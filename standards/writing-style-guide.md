@@ -1,21 +1,28 @@
 # Writing Style Guide for AI Datacenter Network Requirements
 
-This guide exists so 8 authors can produce one coherent RFP package.
+This guide exists so 8 authors can produce one coherent, professional RFP package.
 
-## Core Writing Rules
+Use it with:
 
-1. Write in a professional, objective tone
-2. Use active voice and present tense
-3. Put one requirement in one statement
-4. Use consistent terminology from the glossary
-5. Prefer measurable thresholds over adjectives
+- [requirement-template.md](./requirement-template.md)
+- [glossary.md](./glossary.md)
+- [../guides/REQUIREMENT-EXAMPLES.md](../guides/REQUIREMENT-EXAMPLES.md)
+
+## Core Rules
+
+- Write in a professional, objective tone
+- Use active voice and present tense
+- Put one requirement in one statement
+- Use consistent terminology from [glossary.md](./glossary.md)
+- Prefer measurable thresholds over adjectives
+- Keep the requirement statement vendor-neutral
 
 ## RFC 2119 Language
 
-Use the modal verbs defined in RFC 2119 deliberately.
+Use RFC 2119 terms deliberately.
 
-| Keyword | Meaning | Typical Use |
-|---------|---------|-------------|
+| Keyword | Meaning | Use |
+|---------|---------|-----|
 | **SHALL** | mandatory | required capability or limit |
 | **SHALL NOT** | prohibited | forbidden design choice or outcome |
 | **SHOULD** | strongly recommended | preferred capability with possible exceptions |
@@ -24,20 +31,19 @@ Use the modal verbs defined in RFC 2119 deliberately.
 
 Examples:
 
-- Good: `The switching fabric **SHALL** sustain a minimum aggregate bisection bandwidth of 400 Tbps.`
+- Good: `The switching fabric SHALL sustain a minimum aggregate bisection bandwidth of 400 Tbps.`
 - Bad: `The network should probably be very fast.`
 - Bad: `The Arista platform should support 400 Tbps.`
 
-## Vendor Neutrality
+## Vendor-Neutral Writing
 
 Requirement statements must describe capabilities, not products.
 
-- Do not name vendors or product families in the requirement statement
-- Do not name models, operating systems, or branded features in the requirement statement
+- Do not name vendors, product families, models, operating systems, or branded features in the requirement statement
 - NVIDIA GPU references are acceptable when they define the workload scope
-- When useful, reference open standards instead of vendor documentation
+- Prefer open standards references when they help define the capability
 
-Translate vendor-specific language into vendor-neutral capability language.
+Translate vendor language into capability language:
 
 | Avoid | Prefer |
 |-------|--------|
@@ -46,20 +52,17 @@ Translate vendor-specific language into vendor-neutral capability language.
 | `Juniper Apstra` | `intent-based fabric management platform` |
 | `Spectrum-X` | `Ethernet fabric optimized for AI workloads` |
 
-## Atomicity Test
+## Atomic and Measurable Requirements
 
-A requirement is probably atomic if:
+A good requirement is:
 
-- it could be answered with one compliance status
-- it belongs clearly to one category
-- it does not use `and` to combine unrelated capabilities
-- splitting it would make vendor responses clearer
+- atomic: one compliance result, one main idea, one category
+- measurable: includes thresholds, units, and operating conditions
+- testable: a vendor can show whether it passes
 
-If one sentence tries to cover switching, QoS, and security at once, split it.
+Split a requirement if one sentence tries to cover unrelated capabilities.
 
-## Quantitative Writing
-
-Prefer hard thresholds and conditions:
+Prefer phrases like:
 
 - `minimum of`
 - `at least`
@@ -68,7 +71,7 @@ Prefer hard thresholds and conditions:
 - `during steady-state operation`
 - `with one link failure`
 
-Avoid vague terms:
+Avoid vague terms unless you define them with numbers:
 
 - high performance
 - scalable
@@ -76,15 +79,13 @@ Avoid vague terms:
 - low latency
 - sufficient bandwidth
 
-Unless you immediately define them with numbers, they do not belong in a requirement.
+## Rationale
 
-## Rationale Expectations
+The rationale should explain:
 
-The rationale should answer:
-
-1. Why does this matter for inferencing, training, or both?
-2. What workload behavior or operational risk does it address?
-3. What outcome gets worse if the requirement is not met?
+1. Why this matters for inferencing, training, or both
+2. What workload behavior or operational risk it addresses
+3. What gets worse if the requirement is not met
 
 Weak rationale:
 
@@ -92,11 +93,11 @@ Weak rationale:
 
 Stronger rationale:
 
-`Distributed training jobs stall when collective-operation traffic experiences loss or excessive congestion. This requirement protects job completion time and GPU utilization by making the performance expectation explicit and testable.`
+`Distributed training jobs stall when collective-operation traffic experiences loss or excessive congestion. This requirement protects job completion time and GPU utilization by making the expectation explicit and testable.`
 
 ## Preferred Terminology
 
-Use these exact terms consistently:
+Use these terms consistently:
 
 | Preferred Term | Avoid When Possible |
 |----------------|---------------------|
@@ -110,55 +111,21 @@ Use these exact terms consistently:
 | collective operation | multi-GPU communication step |
 | job completion time | run time, wall-clock time |
 
-## File Naming
+## File and Source Reminders
 
-Use:
-
-```text
-REQ-{INF|TRN}-{CAT}-{NNN}.md
-```
-
-Category codes:
-
-| Code | Category |
-|------|----------|
-| TOPO | Network Topology |
-| GPU | GPU Interconnect |
-| SL | Spine-Leaf Architecture |
-| SF | Switching Fabric |
-| RT | Routing Protocols |
-| LB | Load Balancing |
-| QOS | Quality of Service |
-| CG | Congestion Management |
-| RDMA | RDMA Transport |
-| SEC | Network Security |
-| OOB | Out-of-Band Management |
-| MON | Monitoring and Telemetry |
-| CAB | Cabling and Optics |
-| PWR | Power and Cooling |
-| HA | High Availability |
-| AUTO | Network Automation |
-| IP | IP Addressing |
-| STOR | Storage Networking |
-| EXT | External Connectivity |
-| PERF | Performance Testing |
-
-## Source Hierarchy
-
-When defending a threshold or design assumption, prefer sources in this order:
-
-1. IEEE, IETF, OCP, DMTF, SNIA, or other open standards bodies
-2. Official vendor reference architectures and validated designs
-3. Repository research briefs that synthesize cross-vendor themes
-4. Third-party articles only for background, never as the sole basis for a requirement
+- Start from [requirement-template.md](./requirement-template.md)
+- Follow the team-specific filename pattern in [../teams/inferencing](../teams/inferencing) or [../teams/training](../teams/training)
+- Prefer sources in this order:
+  1. IEEE, IETF, OCP, DMTF, SNIA, and similar standards bodies
+  2. Official vendor reference architectures and validated designs
+  3. Repository research briefs
+  4. Third-party articles only for background
 
 ## Example Requirements
 
-Use these examples to see what the style rules look like in complete files:
-
-- [guides/REQUIREMENT-EXAMPLES.md](../guides/REQUIREMENT-EXAMPLES.md) — annotated good and bad examples
-- [teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md](../teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md) — example inferencing requirement
-- [teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md](../teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md) — example training requirement
+- [../guides/REQUIREMENT-EXAMPLES.md](../guides/REQUIREMENT-EXAMPLES.md)
+- [../teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md](../teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md)
+- [../teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md](../teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md)
 
 ## Final Self-Check
 
@@ -169,5 +136,5 @@ Before committing, confirm that the requirement:
 - is vendor-neutral in the statement
 - has explicit thresholds, units, and conditions
 - uses glossary terminology
-- includes dependencies and references
+- includes rationale, dependencies, and references
 - has no placeholder text remaining

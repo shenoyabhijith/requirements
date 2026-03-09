@@ -1,51 +1,26 @@
 # Git Quick-Start for Students New to Git
 
-This project uses a deliberately simple git workflow:
+This guide is only for the git commands you need in this repository.
 
-- one shared branch: `main`
-- pull before you work
-- edit only your assigned category directories
-- commit small, clear changes
+For the full writing workflow, use [CONTRIBUTING.md](../CONTRIBUTING.md). For first-day
+setup and project context, use [ONBOARDING.md](./ONBOARDING.md).
+
+## The Workflow This Repository Uses
+
+- everyone works directly on `main`
+- pull before you start work
+- stay in your assigned category directories
+- keep commits small
 
 ## One-Time Setup
 
 ### 1. Install Git
 
-- Windows: install Git for Windows and use Git Bash
+- Windows: install [Git for Windows](https://git-scm.com/install/windows.html) and use **Git Bash**
 - macOS: run `xcode-select --install`
-- Linux: install with your package manager
+- Linux: install `git` with your package manager
 
-#### Windows-Only Quick Path
-
-If you are using only Windows, follow this exact path:
-
-1. Download Git for Windows from [git-scm.com/install/windows.html](https://git-scm.com/install/windows.html)
-2. Run the installer and keep the default options unless you already know you need something different
-3. Open **Git Bash** from the Start menu after installation
-4. Verify Git is installed:
-
-```bash
-git --version
-```
-
-5. Set your name and email in Git:
-
-```bash
-git config --global user.name "Your Full Name"
-git config --global user.email "yourname@smu.edu"
-git config --global pull.rebase true
-```
-
-6. Use Git Bash for the commands in this guide
-
-If you want screenshots and more detailed walkthroughs, these are the most useful
-beginner-friendly guides:
-
-- [GitHub Docs: Set up Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
-- [GitHub Docs: Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
-- [GitHub Docs: Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
-- [Pro Git: First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup.html)
-- [Atlassian: Install Git](https://www.atlassian.com/git/tutorials/install-git)
+If you are on Windows, do the rest of this guide in **Git Bash**, not Command Prompt.
 
 ### 2. Clone the Repository
 
@@ -54,61 +29,35 @@ git clone <repository-url>
 cd requirements
 ```
 
-### 3. Set Your Identity
+### 3. Set Your Git Identity
 
 ```bash
-git config user.name "Your Full Name"
-git config user.email "yourname@smu.edu"
-git config pull.rebase true
+git config --global user.name "Your Full Name"
+git config --global user.email "yourname@smu.edu"
+git config --global pull.rebase true
 ```
 
-That last setting makes `git pull` behave the way this repository expects.
+That last line makes `git pull` behave the way this repository expects.
 
-## The 5 Commands You Need
-
-### 1. `git pull`
-
-Run this every time before you start working.
+## The Commands You Will Use Most
 
 ```bash
 git pull
-```
-
-### 2. `git status`
-
-See which files changed.
-
-```bash
 git status
-```
-
-### 3. `git add`
-
-Stage only the files you mean to commit.
-
-```bash
-git add teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md
-```
-
-Do not use `git add .` unless you have checked every changed file.
-
-### 4. `git commit`
-
-Save a local snapshot.
-
-```bash
-git commit -m "Add training RDMA packet loss requirement"
-```
-
-### 5. `git push`
-
-Send your commit to the shared repository.
-
-```bash
+git add path/to/file.md
+git commit -m "Describe your change"
 git push
 ```
 
-## Complete Workflow Example
+- `git pull` gets the latest changes before you start
+- `git status` shows what changed
+- `git add <file>` stages only the file you intend to commit
+- `git commit -m "..."` creates the commit
+- `git push` sends it to the shared repository
+
+Do not use `git add .` unless you have checked every changed file.
+
+## Normal Work Session
 
 ```bash
 cd requirements
@@ -117,9 +66,12 @@ git pull
 cp standards/requirement-template.md \
   teams/inferencing/12-monitoring-telemetry/REQ-INF-MON-001.md
 
+# edit the file
+
 python3 scripts/validate-requirement.py \
   teams/inferencing/12-monitoring-telemetry/REQ-INF-MON-001.md
 
+git status
 git add teams/inferencing/12-monitoring-telemetry/REQ-INF-MON-001.md
 git commit -m "Add inferencing telemetry export requirement"
 git push
@@ -127,57 +79,41 @@ git push
 
 ## If `git push` Is Rejected
 
-Someone else pushed first. Bring their changes in, then push again.
+Someone else pushed first. Pull their changes, then push again.
 
 ```bash
 git pull --rebase
 git push
 ```
 
-## If You Need to See What Changed
-
-```bash
-git diff
-git diff --staged
-```
-
-## If You Want to Discard Uncommitted Changes
-
-```bash
-git restore teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md
-```
-
-Use this only for files you intentionally want to throw away.
-
 ## If a Conflict Happens
-
-Conflicts should be rare if everyone stays in their assigned directories. If one
-happens:
 
 1. Run `git pull --rebase`
 2. Open the file git reports as conflicted
-3. Look for conflict markers like `<<<<<<<`
-4. Keep the correct content and remove the markers
-5. Stage the fixed file
+3. Look for lines starting with `<<<<<<<`, `=======`, and `>>>>>>>`
+4. Keep the correct content and delete the conflict markers
+5. Stage the fixed file with `git add <file>`
 6. Run `git rebase --continue`
 7. Push again
 
-## Habits That Keep `main` Safe
+Conflicts should be uncommon if everyone stays in assigned directories and avoids
+editing another student's requirement file.
 
-- Pull before starting work
-- Do not edit someone else's requirement file without coordinating first
-- Keep commits small
-- Validate before commit
-- Stage only the files you intend to push
+## Two Useful Extra Commands
 
-## Terms You Will See
+```bash
+git diff
+git restore path/to/file.md
+```
 
-| Term | Meaning |
-|------|---------|
-| Repository | The shared project folder tracked by git |
-| Clone | Download the repository to your computer |
-| Pull | Bring down the latest changes |
-| Stage | Mark a file for the next commit |
-| Commit | Save a local snapshot |
-| Push | Upload your commits to the shared repository |
-| Rebase | Replay your work on top of newer changes |
+- `git diff` shows uncommitted changes
+- `git restore <file>` throws away uncommitted edits to one file
+
+Use `git restore` only if you are sure you want to discard your local edits.
+
+## More Help
+
+- [GitHub Docs: Set up Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
+- [GitHub Docs: Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+- [GitHub Docs: Caching your GitHub credentials in Git](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git)
+- [Pro Git: First-Time Git Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup.html)
