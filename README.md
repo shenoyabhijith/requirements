@@ -73,6 +73,7 @@ make progress
 | Review examples of strong and weak requirements | [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md) |
 | Understand shared-team handoffs | [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md) |
 | See the semester pacing model | [guides/PROJECT-ROADMAP.md](guides/PROJECT-ROADMAP.md) |
+| Check common student questions | [guides/FAQ.md](guides/FAQ.md) |
 
 ## Repository Map
 
