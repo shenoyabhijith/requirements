@@ -3,144 +3,105 @@
 **Course:** SMU Network Engineering Special Topics — Spring 2026  
 **Deliverable:** A vendor-neutral RFP requirements package for network infrastructure supporting 150,000+ NVIDIA GPUs
 
-This repository is a collaborative authoring environment for 8 students producing a
-single professional requirements package. One team focuses on inferencing, one team
-focuses on distributed training, and both teams must write in one consistent voice.
+This repository is where 8 students collaboratively build one professional requirements
+package. One team focuses on inferencing, one team focuses on distributed training,
+and both teams must produce work that reads like one document.
+
+## If You Only Read One File
+
+Start with [TLDR.md](TLDR.md).
 
 ## Teams
 
-| Team | Focus | Students | Directory |
-|------|-------|----------|-----------|
-| Inferencing | Real-time AI inference serving network | 4 | `teams/inferencing/` |
-| Training | Large-scale distributed LLM training network | 4 | `teams/training/` |
+| Team | Focus | Directory |
+|------|-------|-----------|
+| Inferencing | Real-time AI inference serving network | `teams/inferencing/` |
+| Training | Large-scale distributed LLM training network | `teams/training/` |
 
-## Start Here
+## First Time Here
 
-Read these in order the first time you open the repo:
+Read these in order:
 
-1. [Student Onboarding Guide](guides/ONBOARDING.md)
-2. [Contributing Guide](CONTRIBUTING.md)
-3. [Git Quick-Start](guides/GIT-QUICKSTART.md)
-4. [Python Environment Setup](guides/PYTHON-SETUP.md)
-5. [Writing Style Guide](standards/writing-style-guide.md)
-6. [Requirement Template](standards/requirement-template.md)
-7. [LLM Workflow](guides/LLM-WORKFLOW.md)
-8. [Category Assignments](guides/CATEGORY-ASSIGNMENTS.md)
-9. [Cross-Team Coordination Guide](guides/CROSS-TEAM-COORDINATION.md)
+1. [guides/ONBOARDING.md](guides/ONBOARDING.md)  
+   One-time orientation: what the project is, how the repo works, and what to do first.
+2. [CONTRIBUTING.md](CONTRIBUTING.md)  
+   The repeatable workflow for every normal work session.
+3. [guides/GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md)  
+   The git commands students actually need.
+4. [guides/PYTHON-SETUP.md](guides/PYTHON-SETUP.md)  
+   Required so the validation and build scripts work on your machine.
+5. [standards/writing-style-guide.md](standards/writing-style-guide.md) and [standards/requirement-template.md](standards/requirement-template.md)  
+   The writing rules and the required file structure.
 
-## What “Done” Looks Like
-
-The final package should read like one professionally authored RFP, not 8 separate
-student submissions. A requirement is ready for check-in only when it:
-
-- uses the template exactly
-- uses RFC 2119 language correctly
-- is vendor-neutral in the requirement statement
-- includes measurable, testable criteria
-- cites relevant standards or source material
-- has been reviewed with the quality gate and validated with the script
-- does not duplicate or contradict related requirements
-
-## Daily Workflow
+## Every Time You Work
 
 ```bash
 git pull
-python3 scripts/validate-requirement.py <file>
+python3 scripts/validate-requirement.py <your-file.md>
 python3 scripts/build-package.py --validate-only
-git add <file>
-git commit -m "Add or update requirement"
+git add <your-file.md>
+git commit -m "Describe your change"
 git push
 ```
 
-If you add `make`, the common shortcuts are:
+## Non-Negotiable Rules
 
-```bash
-make validate FILE=teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md
-make check
-make build
-make pdf
-make progress
-```
+- Work directly on `main`
+- Pull before you start
+- Stay in your assigned category directories
+- Use one requirement per file
+- Copy the template before starting a new requirement
+- Do not use vendor product names in the requirement statement
+- Do not commit without validation
 
-## Key Documents
+## Where To Work
 
-| Goal | Read This |
-|------|-----------|
-| Understand the project | [guides/ONBOARDING.md](guides/ONBOARDING.md) |
-| Follow the exact contribution workflow | [CONTRIBUTING.md](CONTRIBUTING.md) |
-| Learn the git commands you actually need | [guides/GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md) |
-| Set up Python for the scripts | [guides/PYTHON-SETUP.md](guides/PYTHON-SETUP.md) |
-| Compile the LaTeX package to PDF | [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md) |
-| Keep your writing consistent | [standards/writing-style-guide.md](standards/writing-style-guide.md) |
-| Copy the correct structure | [standards/requirement-template.md](standards/requirement-template.md) |
-| Use LLMs safely and consistently | [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md) |
-| Review examples of strong and weak requirements | [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md) |
-| Understand shared-team handoffs | [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md) |
-| See the semester pacing model | [guides/PROJECT-ROADMAP.md](guides/PROJECT-ROADMAP.md) |
-| Check common student questions | [guides/FAQ.md](guides/FAQ.md) |
-| Understand the build and validation scripts | [scripts/README.md](scripts/README.md) |
+- `teams/inferencing/`  
+  Inferencing team requirements
+- `teams/training/`  
+  Training team requirements
+- `standards/`  
+  Template, glossary, prompts, and writing rules
+- `guides/`  
+  Student workflow and setup guides
+- `research/`  
+  Technical background and topic briefs
+- `scripts/`  
+  Validation, build, and tracking tools
+- `examples/`  
+  Example generated outputs
+- `output/`  
+  Local generated files only; this directory is gitignored
 
-## Repository Map
+## Most Useful Links
 
-```text
-requirements/
-├── guides/                 Student workflow, collaboration, and project guidance
-├── research/               Vendor blueprints and topic briefs
-├── scripts/                Validation, build, and progress utilities
-├── standards/              Templates, glossary, prompts, and quality gates
-├── teams/                  Team directories and category-owned requirement folders
-└── output/                 Generated artifacts (gitignored)
-```
+- [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md)
+- [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md)
+- [guides/CATEGORY-ASSIGNMENTS.md](guides/CATEGORY-ASSIGNMENTS.md)
+- [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md)
+- [guides/FAQ.md](guides/FAQ.md)
+- [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md)
+- [scripts/README.md](scripts/README.md)
+- [examples/README.md](examples/README.md)
 
-## Publishing Workflow
+## Build Outputs
 
-The final deliverable is a single consolidated RFP package assembled from hundreds
-of individual requirement files across 20 categories and 2 teams. The scripts in
-[`scripts/`](scripts/README.md) automate the pipeline from authoring through
-validation to package generation:
-
-```text
-Author requirement  →  Validate file  →  Commit & push  →  Validate package  →  Build outputs
-```
-
-**Validate** a single requirement before committing:
-
-```bash
-python3 scripts/validate-requirement.py <file>
-```
-
-**Check** the full package for cross-file issues (duplicate IDs, dangling
-dependencies, inconsistencies across teams):
-
-```bash
-python3 scripts/build-package.py --validate-only
-```
-
-**Build** the consolidated package into `output/`:
+Build the package with:
 
 ```bash
 python3 scripts/build-package.py
 ```
 
-This produces three artifacts:
+That generates:
 
-| Output | Purpose |
-|--------|---------|
-| `requirements-package.md` | Readable Markdown package with table of contents |
-| `requirements-package.tex` | LaTeX source — compile to PDF locally or via [Overleaf](https://www.overleaf.com) ([setup guide](guides/LATEX-PDF-SETUP.md)) |
-| `requirements-index.json` | Machine-readable index of every requirement with metadata |
+- `output/requirements-package.md`
+- `output/requirements-package.tex`
+- `output/requirements-index.json`
+- `output/validation-report.md`
 
-**Track progress** across all categories and teams:
+To compile the PDF locally, see [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md).
 
-```bash
-python3 scripts/progress-dashboard.py
-```
+## Research Rule
 
-See [`scripts/README.md`](scripts/README.md) for full documentation on all
-scripts, Makefile shortcuts, and the complete build pipeline.
-
-## Research Use Policy
-
-Use the material in `research/` to understand the technical landscape, not to copy
-vendor language into requirements. Start with common patterns across vendors, then
-translate those patterns into vendor-neutral, measurable requirements.
+Use the material in `research/` to understand the technical landscape. Do not copy
+vendor language into requirement statements.

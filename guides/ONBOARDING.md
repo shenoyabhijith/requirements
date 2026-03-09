@@ -41,23 +41,76 @@ The final deliverable is a professional requirements package that:
 Both teams use the same template, style guide, glossary, and validation tools. The
 teams are separate for authorship, but the final RFP is shared.
 
-## Read These First
+## First-Day Path
 
-Follow this order on day one:
+Do these in order the first time you work in this repository:
 
-1. [README.md](../README.md)
-2. [CONTRIBUTING.md](../CONTRIBUTING.md)
-3. [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
-4. [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
-5. [standards/writing-style-guide.md](../standards/writing-style-guide.md)
-6. [standards/requirement-template.md](../standards/requirement-template.md)
-7. [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
-8. [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
-9. [guides/CROSS-TEAM-COORDINATION.md](./CROSS-TEAM-COORDINATION.md)
-10. [guides/REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md)
+### 1. Understand the project
+
+Read:
+
+- [README.md](../README.md)
+- the rest of this guide
+
+Goal:
+
+- understand what the class is producing
+- understand the difference between the inferencing and training teams
+- understand how the repository is organized
+
+### 2. Get your tools working
+
+Read:
+
+- [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
+- [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
+
+Goal:
+
+- clone the repository
+- configure Git
+- make sure Python and the validation scripts run on your machine
+
+### 3. Learn the writing rules
+
+Read:
+
+- [standards/writing-style-guide.md](../standards/writing-style-guide.md)
+- [standards/requirement-template.md](../standards/requirement-template.md)
+- [guides/REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md)
+
+Goal:
+
+- see what a requirement file looks like
+- understand the quality bar before you start writing
+
+### 4. Learn the team workflow
+
+Read:
+
+- [CONTRIBUTING.md](../CONTRIBUTING.md)
+- [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
+- [guides/CROSS-TEAM-COORDINATION.md](./CROSS-TEAM-COORDINATION.md)
+
+Goal:
+
+- understand the day-to-day workflow
+- know which categories you own
+- avoid conflicts with teammates
+
+### 5. Learn the optional LLM workflow
+
+Read:
+
+- [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
+
+Goal:
+
+- understand how to use AI tools to draft, review, and refine requirements safely
 
 ## First-Day Checklist
 
+- Read the **First-Day Path** above
 - Clone the repository
 - Configure your git name and email
 - Set up Python and verify the scripts work — see [Python Environment Setup](./PYTHON-SETUP.md)
