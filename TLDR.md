@@ -45,13 +45,13 @@ git push
 - Use `SHALL`, `SHOULD`, or `MAY` correctly
 - Include real numbers, units, and testable criteria
 
-## Do Not Do These Things
+## Common Mistakes To Avoid
 
-- Do not skip `git pull`
-- Do not edit another student's requirement file without coordinating first
-- Do not leave placeholder text in a file
-- Do not use vendor product names in the requirement statement
-- Do not commit without running the validator
+- Skipping `git pull`
+- Editing another student's requirement file without coordinating first
+- Leaving placeholder text in a file
+- Using vendor product names in the requirement statement
+- Committing without running the validator
 
 ## If You Need More Than This
 

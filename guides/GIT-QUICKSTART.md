@@ -162,7 +162,7 @@ happens:
 6. Run `git rebase --continue`
 7. Push again
 
-## Rules That Keep `main` Safe
+## Habits That Keep `main` Safe
 
 - Pull before starting work
 - Do not edit someone else's requirement file without coordinating first

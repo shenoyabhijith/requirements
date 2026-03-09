@@ -5,7 +5,7 @@ generative LLM training at 150,000+ GPU scale.
 
 ## Key Considerations for Training Networks
 
-- **Lossless transport** is critical — collective operations cannot tolerate packet loss
+- **Lossless transport** is especially important — collective operations cannot tolerate packet loss
 - **Maximum bisection bandwidth** — all-reduce operations require full fabric throughput
 - **RDMA support** (RoCEv2) for GPU-direct communication
 - **Congestion management** — PFC, ECN, and advanced buffer management are essential

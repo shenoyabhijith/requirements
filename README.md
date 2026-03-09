@@ -50,6 +50,8 @@ Example:
 git pull
 cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 
+# make sure this path matches your team and category
+# use one unique file for each requirement
 # edit the file
 
 python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
@@ -60,7 +62,7 @@ git commit -m "Add training RDMA requirement"
 git push
 ```
 
-## Non-Negotiable Rules
+## Key Working Rules
 
 - Work directly on `main`
 - Pull before you start

@@ -5,7 +5,7 @@ at 150,000+ GPU scale.
 
 ## Key Considerations for Inferencing Networks
 
-- **Low latency** is critical — inference serving has strict SLA requirements
+- **Low latency** is especially important — inference serving has strict SLA requirements
 - **High throughput** for concurrent model serving across thousands of GPUs
 - **Predictable performance** — tail latency matters for user-facing applications
 - **Efficient load balancing** to distribute inference requests across GPU pools

@@ -39,8 +39,8 @@ Accepts both `.md` and `.json` formats.
 
 **Output:** PASS, WARN, or FAIL per file with specific error messages.
 
-**When to run:** Before every commit. This is the single most important script
-in the workflow.
+**When to run:** Before every commit. This is the main script students should
+run before check-in.
 
 ```bash
 python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md
