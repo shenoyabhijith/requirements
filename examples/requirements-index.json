@@ -1,0 +1,30 @@
+{
+  "generated": "2026-03-08T23:54:36.680753",
+  "total_requirements": 2,
+  "requirements": [
+    {
+      "id": "REQ-INF-SF-001",
+      "team": "inferencing",
+      "category": "04-switching-fabric",
+      "domain": "Switching Fabric",
+      "title": "Minimum Switching Fabric Bisection Bandwidth for Inferencing Workloads",
+      "priority": "Critical",
+      "status": "Draft",
+      "dependencies": [],
+      "file": "teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md",
+      "format": "md"
+    },
+    {
+      "id": "REQ-TRN-RDMA-001",
+      "team": "training",
+      "category": "09-rdma-transport",
+      "domain": "RDMA Transport",
+      "title": "Lossless RDMA Transport for Distributed Training Collective Operations",
+      "priority": "Critical",
+      "status": "Draft",
+      "dependencies": [],
+      "file": "teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md",
+      "format": "md"
+    }
+  ]
+}

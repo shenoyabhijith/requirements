@@ -174,6 +174,13 @@ pdflatex output/requirements-package.tex
 
 Run `pdflatex` twice so the table of contents and page references are correct.
 
+If `make pdf` or `pdflatex` fails on Ubuntu with `pdflatex: not found`, install:
+
+```bash
+sudo apt update
+sudo apt install texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+```
+
 If you do not have LaTeX installed locally, paste the `.tex` content into
 [Overleaf](https://www.overleaf.com) to compile and download the PDF in your
 browser. See [guides/LATEX-PDF-SETUP.md](../guides/LATEX-PDF-SETUP.md) for full

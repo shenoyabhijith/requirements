@@ -91,15 +91,27 @@ pdflatex output/requirements-package.tex
 
 ### Linux / WSL (Ubuntu)
 
+If `make pdf` fails with `/bin/sh: 1: pdflatex: not found`, your Ubuntu system
+does not have the LaTeX compiler installed yet.
+
 Install TeX Live with the packages our template requires:
 
 ```bash
 sudo apt update
-sudo apt install texlive texlive-latex-recommended texlive-latex-extra
+sudo apt install texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
 ```
 
-This installs ~500–600 MB and covers all the LaTeX packages used by the build
-script (longtable, booktabs, hyperref, enumitem, fancyhdr, xcolor, titlesec).
+Why these packages:
+
+- `texlive-latex-base` provides `pdflatex`
+- `texlive-latex-recommended` and `texlive-latex-extra` provide the LaTeX
+  packages used by our template
+- `texlive-fonts-recommended` provides the recommended fonts commonly expected
+  by LaTeX documents
+
+This is the Ubuntu install path students should use before running `make pdf`.
+It covers the LaTeX packages used by the build output, including `longtable`,
+`booktabs`, `hyperref`, `enumitem`, `fancyhdr`, `xcolor`, and `titlesec`.
 
 **Compile the package:**
 
@@ -145,7 +157,18 @@ make pdf          # generate .tex and compile to PDF in one step
 **`pdflatex: command not found`**
 Your LaTeX distribution is not installed or not on your PATH. On Windows, open a
 new terminal after installing MiKTeX. On macOS with BasicTeX, restart your
-terminal. On Linux, run `sudo apt install texlive`.
+terminal. On Ubuntu / WSL, install the required packages:
+
+```bash
+sudo apt update
+sudo apt install texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+```
+
+Then verify:
+
+```bash
+pdflatex --version
+```
 
 **Missing package error (`.sty` file not found)**
 If using MiKTeX with auto-install enabled, it should download the package
