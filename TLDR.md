@@ -9,14 +9,14 @@ This is the shortest version of what you need to do.
 3. Set up Python: [guides/PYTHON-SETUP.md](./guides/PYTHON-SETUP.md)
 4. Read the writing rules: [standards/writing-style-guide.md](./standards/writing-style-guide.md)
 5. Read the template: [standards/requirement-template.md](./standards/requirement-template.md)
-6. Find your team path and category list: [teams/README.md](./teams/README.md)
-7. Open the correct team guide: [teams/inferencing/README.md](./teams/inferencing/README.md) or [teams/training/README.md](./teams/training/README.md)
+6. Find your team path and category list: [teams](./teams)
+7. Open the correct team page: [teams/inferencing](./teams/inferencing) or [teams/training](./teams/training)
 
 ## Every Time You Work
 
 1. `git pull`
 2. Go to your assigned team path and category directory
-   Use [teams/inferencing/](./teams/inferencing/README.md) for inferencing work or [teams/training/](./teams/training/README.md) for training work.
+   Use [teams/inferencing](./teams/inferencing) for inferencing work or [teams/training](./teams/training) for training work.
 3. If this is a new requirement, copy the template into that directory
 4. Edit the file
 5. Validate the file
@@ -41,8 +41,8 @@ git push
 
 ## What You Are Actually Doing
 
-- Write requirements in your assigned category directory under [teams/](./teams/README.md)
-- Start from the correct team path: [teams/inferencing/README.md](./teams/inferencing/README.md) or [teams/training/README.md](./teams/training/README.md)
+- Write requirements in your assigned category directory under [teams](./teams)
+- Start from the correct team path: [teams/inferencing](./teams/inferencing) or [teams/training](./teams/training)
 - Use one requirement per file
 - Follow the template exactly
 - Keep the requirement statement vendor-neutral
@@ -61,7 +61,7 @@ git push
 
 - First-time setup: [guides/ONBOARDING.md](./guides/ONBOARDING.md)
 - Day-to-day workflow: [CONTRIBUTING.md](./CONTRIBUTING.md)
-- Team and category map: [teams/README.md](./teams/README.md)
+- Team and category map: [teams](./teams)
 - LLM help: [guides/LLM-WORKFLOW.md](./guides/LLM-WORKFLOW.md)
 - Examples: [guides/REQUIREMENT-EXAMPLES.md](./guides/REQUIREMENT-EXAMPLES.md)
 - See the assembled example package and PDF: [examples/README.md](./examples/README.md)

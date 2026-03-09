@@ -18,10 +18,10 @@ category folders, but the requirements you write must stay in the correct team p
 
 | Team | Focus | Start Here |
 |------|-------|------------|
-| Inferencing | Real-time AI inference serving network | [teams/inferencing/README.md](teams/inferencing/README.md) |
-| Training | Large-scale distributed LLM training network | [teams/training/README.md](teams/training/README.md) |
+| Inferencing | Real-time AI inference serving network | [teams/inferencing](teams/inferencing) |
+| Training | Large-scale distributed LLM training network | [teams/training](teams/training) |
 
-See [teams/README.md](teams/README.md) for the shared category map across both teams.
+See [teams](teams) for the shared category map across both teams.
 
 ## First Time Here
 
@@ -37,7 +37,7 @@ Read these in order:
    Required so the validation and build scripts work on your machine.
 5. [standards/writing-style-guide.md](standards/writing-style-guide.md) and [standards/requirement-template.md](standards/requirement-template.md)  
    The writing rules and the required file structure.
-6. [teams/README.md](teams/README.md), then your team README  
+6. [teams](teams), then your team page  
    Use this to find the correct inferencing or training path and the category list you will work in.
 
 ## Every Time You Work
@@ -82,9 +82,9 @@ git push
 ## Where To Work
 
 - `teams/inferencing/`  
-  Inferencing team requirements. Start with [teams/inferencing/README.md](teams/inferencing/README.md).
+  Inferencing team requirements. Start with [teams/inferencing](teams/inferencing).
 - `teams/training/`  
-  Training team requirements. Start with [teams/training/README.md](teams/training/README.md).
+  Training team requirements. Start with [teams/training](teams/training).
 - `standards/`  
   Template, glossary, prompts, and writing rules
 - `guides/`  
@@ -102,7 +102,7 @@ git push
 
 - [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md)
 - [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md)
-- [teams/README.md](teams/README.md)
+- [teams](teams)
 - [guides/CATEGORY-ASSIGNMENTS.md](guides/CATEGORY-ASSIGNMENTS.md)
 - [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md)
 - [guides/FAQ.md](guides/FAQ.md)

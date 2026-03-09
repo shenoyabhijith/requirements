@@ -2,8 +2,8 @@
 
 This directory contains the two student work areas:
 
-- [inferencing/README.md](./inferencing/README.md) for the inferencing team
-- [training/README.md](./training/README.md) for the training team
+- [inferencing](./inferencing) for the inferencing team
+- [training](./training) for the training team
 
 Start in the team path that matches your assignment. The inferencing and training
 teams use the same 20 category folders, but the requirements written inside those
@@ -36,7 +36,7 @@ These categories exist under both `teams/inferencing/` and `teams/training/`:
 
 ## How To Use This Directory
 
-1. Open [inferencing/README.md](./inferencing/README.md) or [training/README.md](./training/README.md).
+1. Open [inferencing](./inferencing) or [training](./training).
 2. Confirm which categories your team assigned to you.
 3. Go into that category directory under the correct team path.
 4. Copy [../standards/requirement-template.md](../standards/requirement-template.md) into a new uniquely named requirement file.
