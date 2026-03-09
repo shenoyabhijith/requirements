@@ -21,11 +21,12 @@ Read these in order the first time you open the repo:
 1. [Student Onboarding Guide](guides/ONBOARDING.md)
 2. [Contributing Guide](CONTRIBUTING.md)
 3. [Git Quick-Start](guides/GIT-QUICKSTART.md)
-4. [Writing Style Guide](standards/writing-style-guide.md)
-5. [Requirement Template](standards/requirement-template.md)
-6. [LLM Workflow](guides/LLM-WORKFLOW.md)
-7. [Category Assignments](guides/CATEGORY-ASSIGNMENTS.md)
-8. [Cross-Team Coordination Guide](guides/CROSS-TEAM-COORDINATION.md)
+4. [Python Environment Setup](guides/PYTHON-SETUP.md)
+5. [Writing Style Guide](standards/writing-style-guide.md)
+6. [Requirement Template](standards/requirement-template.md)
+7. [LLM Workflow](guides/LLM-WORKFLOW.md)
+8. [Category Assignments](guides/CATEGORY-ASSIGNMENTS.md)
+9. [Cross-Team Coordination Guide](guides/CROSS-TEAM-COORDINATION.md)
 
 ## What “Done” Looks Like
 
@@ -67,6 +68,7 @@ make progress
 | Understand the project | [guides/ONBOARDING.md](guides/ONBOARDING.md) |
 | Follow the exact contribution workflow | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Learn the git commands you actually need | [guides/GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md) |
+| Set up Python for the scripts | [guides/PYTHON-SETUP.md](guides/PYTHON-SETUP.md) |
 | Keep your writing consistent | [standards/writing-style-guide.md](standards/writing-style-guide.md) |
 | Copy the correct structure | [standards/requirement-template.md](standards/requirement-template.md) |
 | Use LLMs safely and consistently | [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md) |
@@ -74,6 +76,7 @@ make progress
 | Understand shared-team handoffs | [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md) |
 | See the semester pacing model | [guides/PROJECT-ROADMAP.md](guides/PROJECT-ROADMAP.md) |
 | Check common student questions | [guides/FAQ.md](guides/FAQ.md) |
+| Understand the build and validation scripts | [scripts/README.md](scripts/README.md) |
 
 ## Repository Map
 
@@ -87,21 +90,52 @@ requirements/
 └── output/                 Generated artifacts (gitignored)
 ```
 
-## Common Commands
+## Publishing Workflow
+
+The final deliverable is a single consolidated RFP package assembled from hundreds
+of individual requirement files across 20 categories and 2 teams. The scripts in
+[`scripts/`](scripts/README.md) automate the pipeline from authoring through
+validation to package generation:
+
+```text
+Author requirement  →  Validate file  →  Commit & push  →  Validate package  →  Build outputs
+```
+
+**Validate** a single requirement before committing:
 
 ```bash
-# Validate one file
 python3 scripts/validate-requirement.py <file>
+```
 
-# Validate the whole package without building
+**Check** the full package for cross-file issues (duplicate IDs, dangling
+dependencies, inconsistencies across teams):
+
+```bash
 python3 scripts/build-package.py --validate-only
+```
 
-# Build Markdown, LaTeX, and JSON outputs
+**Build** the consolidated package into `output/`:
+
+```bash
 python3 scripts/build-package.py
+```
 
-# Show completion status by team/category
+This produces three artifacts:
+
+| Output | Purpose |
+|--------|---------|
+| `requirements-package.md` | Readable Markdown package with table of contents |
+| `requirements-package.tex` | LaTeX source — compile with `pdflatex` for a print-ready PDF |
+| `requirements-index.json` | Machine-readable index of every requirement with metadata |
+
+**Track progress** across all categories and teams:
+
+```bash
 python3 scripts/progress-dashboard.py
 ```
+
+See [`scripts/README.md`](scripts/README.md) for full documentation on all
+scripts, Makefile shortcuts, and the complete build pipeline.
 
 ## Research Use Policy
 

@@ -33,17 +33,19 @@ Follow this order on day one:
 1. [README.md](../README.md)
 2. [CONTRIBUTING.md](../CONTRIBUTING.md)
 3. [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
-4. [standards/writing-style-guide.md](../standards/writing-style-guide.md)
-5. [standards/requirement-template.md](../standards/requirement-template.md)
-6. [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
-7. [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
-8. [guides/CROSS-TEAM-COORDINATION.md](./CROSS-TEAM-COORDINATION.md)
-9. [guides/REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md)
+4. [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
+5. [standards/writing-style-guide.md](../standards/writing-style-guide.md)
+6. [standards/requirement-template.md](../standards/requirement-template.md)
+7. [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
+8. [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
+9. [guides/CROSS-TEAM-COORDINATION.md](./CROSS-TEAM-COORDINATION.md)
+10. [guides/REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md)
 
 ## First-Day Checklist
 
 - Clone the repository
 - Configure your git name and email
+- Set up Python and verify the scripts work — see [Python Environment Setup](./PYTHON-SETUP.md)
 - Run `python3 scripts/build-package.py --validate-only`
 - Confirm your team and category ownership
 - Read the research material relevant to your first category
@@ -228,6 +230,8 @@ python3 scripts/progress-dashboard.py
 
 - Workflow confusion -> `CONTRIBUTING.md`
 - Git problems -> `guides/GIT-QUICKSTART.md`
+- Python or script issues -> `guides/PYTHON-SETUP.md`
+- Script documentation -> `scripts/README.md`
 - Style or terminology questions -> `standards/writing-style-guide.md`
 - Template questions -> `standards/requirement-template.md`
 - LLM usage -> `guides/LLM-WORKFLOW.md`
