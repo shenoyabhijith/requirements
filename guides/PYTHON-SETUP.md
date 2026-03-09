@@ -1,8 +1,8 @@
 # Python Environment Setup
 
 The repository scripts use only the Python standard library — no third-party
-packages to install. You just need Python 3.9 or newer and optionally a virtual
-environment to keep things clean.
+packages to install. Everyone on the team should use **Python 3.12** so that
+virtual environments and script behavior are consistent across all machines.
 
 ## Check Your Python Version
 
@@ -12,7 +12,7 @@ Open a terminal and run:
 python3 --version
 ```
 
-You need **Python 3.9 or newer**. If you see an older version or a "command not
+You need **Python 3.12.x**. If you see a different version or a "command not
 found" error, follow the installation steps for your platform below.
 
 ---
@@ -21,7 +21,7 @@ found" error, follow the installation steps for your platform below.
 
 ### Install Python
 
-1. Download Python 3.12+ from [python.org/downloads](https://www.python.org/downloads/)
+1. Download **Python 3.12** from [python.org/downloads](https://www.python.org/downloads/release/python-3129/)
 2. Run the installer. **Check "Add python.exe to PATH"** on the first screen
 3. Click "Install Now"
 4. Open a new terminal (PowerShell or Command Prompt) and verify:
@@ -81,14 +81,14 @@ python scripts/build-package.py --validate-only
 
 ### Install Python
 
-macOS may ship with an older Python. Install a current version with Homebrew:
+macOS may ship with an older Python. Install Python 3.12 with Homebrew:
 
 ```bash
 brew install python@3.12
 ```
 
 If you don't have Homebrew, install it first from [brew.sh](https://brew.sh), or
-download Python directly from [python.org/downloads](https://www.python.org/downloads/).
+download Python 3.12 directly from [python.org](https://www.python.org/downloads/release/python-3129/).
 
 Verify:
 
@@ -122,11 +122,20 @@ python3 scripts/build-package.py --validate-only
 
 ### Install Python
 
-Most distributions include Python 3. If not, or if the version is too old:
+Install Python 3.12 and the venv module:
 
 ```bash
 sudo apt update
-sudo apt install python3 python3-venv
+sudo apt install python3.12 python3.12-venv
+```
+
+If your distribution does not have Python 3.12 in its default repositories, add
+the deadsnakes PPA first (Ubuntu/WSL):
+
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.12 python3.12-venv
 ```
 
 Verify:
@@ -137,9 +146,12 @@ python3 --version
 
 ### Create a Virtual Environment
 
+If `python3 --version` shows 3.12, use `python3`. Otherwise, use `python3.12`
+explicitly:
+
 ```bash
 cd ~/repo/requirements
-python3 -m venv .venv
+python3.12 -m venv .venv
 ```
 
 ### Activate the Virtual Environment
@@ -178,7 +190,7 @@ deactivate
 ## Do I Really Need a Virtual Environment?
 
 The scripts use only standard library modules, so they will run without a virtual
-environment as long as you have Python 3.9+. A virtual environment is recommended
+environment as long as you have Python 3.12. A virtual environment is recommended
 because:
 
 - It keeps your project isolated from system Python
@@ -193,7 +205,11 @@ Use `python` instead of `python3`. Windows installers typically register `python
 without the `3` suffix.
 
 **`No module named venv` (Linux)**
-Install the venv package: `sudo apt install python3-venv`
+Install the venv package: `sudo apt install python3.12-venv`
+
+**`python3 --version` shows a different version (e.g., 3.10)**
+Your system default Python is not 3.12. Use `python3.12` explicitly to create
+the venv. Once activated, `python3` inside the venv will be 3.12.
 
 **PowerShell execution policy error**
 Run: `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
