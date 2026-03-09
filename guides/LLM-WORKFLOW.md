@@ -294,12 +294,21 @@ Typical refinement work:
 
 Goal: catch structural and consistency issues automatically.
 
+**Per-file validation** (run before every commit):
+
 ```bash
 python3 scripts/validate-requirement.py <file>
+```
+
+**Package-level validation** (run before pushing or at milestones):
+
+```bash
 python3 scripts/build-package.py --validate-only
 ```
 
-Do not skip this stage even if the LLM says the requirement is perfect.
+Do not skip this stage even if the LLM says the requirement is perfect. See
+[`scripts/README.md`](../scripts/README.md) for full script documentation and
+the complete publishing workflow.
 
 ## Stage 5: Cross-Check
 

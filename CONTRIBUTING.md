@@ -95,13 +95,53 @@ Coordinate before committing changes that affect:
 
 Use `guides/CROSS-TEAM-COORDINATION.md` for the expected handoff process.
 
+## Validation and Build Pipeline
+
+The publishing workflow has two levels:
+
+**Per-file validation** catches issues in a single requirement. Run this before
+every commit:
+
+```bash
+python3 scripts/validate-requirement.py <file>
+```
+
+**Package-level validation** catches cross-file issues — duplicate REQ-IDs,
+dangling dependency references, and category-wide inconsistencies. Run this
+before pushing or at key milestones:
+
+```bash
+python3 scripts/build-package.py --validate-only
+```
+
+**Building the package** generates the consolidated deliverable in `output/`:
+
+```bash
+python3 scripts/build-package.py
+```
+
+This produces three artifacts:
+
+| File | Purpose |
+|------|---------|
+| `output/requirements-package.md` | Readable Markdown package with table of contents |
+| `output/requirements-package.tex` | LaTeX source for print-ready PDF (compile with `pdflatex`) |
+| `output/requirements-index.json` | Machine-readable index of all requirements |
+
+The `output/` directory is gitignored — each student builds locally to verify
+their work. See [scripts/README.md](scripts/README.md) for full script
+documentation.
+
 ## Recommended Shortcuts
 
 ```bash
 make validate FILE=teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md
-make check
-make build
-make progress
+make check       # validate all requirements
+make build       # generate full package
+make build-md    # Markdown output only
+make build-tex   # LaTeX output only
+make progress    # show coverage dashboard
+make clean       # delete output/
 ```
 
 ## If Something Goes Wrong

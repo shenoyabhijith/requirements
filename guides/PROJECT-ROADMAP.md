@@ -65,15 +65,49 @@ Exit criteria:
 - Most requirements are in `Review` or `Final`
 - The package reads consistently across authors
 
-## Checkpoint 7: Final Assembly
+## Checkpoint 7: Final Assembly and Package Build
 
-- Run `python3 scripts/build-package.py --validate-only`
-- Fix all FAIL items and review all WARN items
-- Build the final package and inspect the outputs
-- Confirm the final package has no obvious gaps
+This is the publishing step that produces the deliverable RFP package.
+
+1. Pull the latest changes and confirm all work is committed:
+
+```bash
+git pull
+git status
+```
+
+2. Run full package validation to catch cross-file issues:
+
+```bash
+python3 scripts/build-package.py --validate-only
+```
+
+3. Fix all FAIL items and review all WARN items in `output/validation-report.md`
+
+4. Build the final package:
+
+```bash
+python3 scripts/build-package.py
+```
+
+5. Inspect the generated outputs in `output/`:
+   - `requirements-package.md` — read through for flow and consistency
+   - `requirements-package.tex` — compile with `pdflatex` for the print-ready PDF
+   - `requirements-index.json` — verify requirement count and metadata
+   - `validation-report.md` — confirm zero failures
+
+6. Check the progress dashboard for coverage gaps:
+
+```bash
+python3 scripts/progress-dashboard.py
+```
+
+7. Confirm the final package has no obvious gaps across the 20 categories
 
 Exit criteria:
-- Final package builds cleanly
+- Final package builds cleanly with zero validation failures
+- All requirements are in `Review` or `Final` status
+- The package reads consistently across all authors and categories
 - Team and instructor review can focus on substance, not format
 
 ## Recommended Working Rhythm
