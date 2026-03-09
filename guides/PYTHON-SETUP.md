@@ -71,7 +71,7 @@ source .venv/Scripts/activate
 ### Verify It Works
 
 ```powershell
-python scripts/validate-requirement.py --help
+python --version
 python scripts/build-package.py --validate-only
 ```
 
@@ -112,7 +112,7 @@ source .venv/bin/activate
 ### Verify It Works
 
 ```bash
-python3 scripts/validate-requirement.py --help
+python3 --version
 python3 scripts/build-package.py --validate-only
 ```
 
@@ -163,7 +163,7 @@ source .venv/bin/activate
 ### Verify It Works
 
 ```bash
-python3 scripts/validate-requirement.py --help
+python3 --version
 python3 scripts/build-package.py --validate-only
 ```
 
