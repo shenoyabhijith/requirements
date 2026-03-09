@@ -26,3 +26,13 @@ Support repeatable cluster scale-out and drift control.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [network-automation-intent.md](../../../research/topics/network-automation-intent.md) — IaC, GitOps, ZTP, drift detection
+- [streaming-telemetry.md](../../../research/topics/streaming-telemetry.md) — gNMI for automated monitoring
+- [oob-management.md](../../../research/topics/oob-management.md) — ZTP via out-of-band network
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

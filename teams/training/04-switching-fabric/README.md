@@ -26,3 +26,13 @@ Emphasize throughput, burst absorption, and collective-traffic efficiency.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer depth, latency, port density
+- [spine-leaf-fabric-design.md](../../../research/topics/spine-leaf-fabric-design.md) — per-tier switch requirements
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC and buffer interactions
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

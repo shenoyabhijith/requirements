@@ -26,3 +26,13 @@ Expect more mixed frontend and service connectivity patterns.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [800g-optics-cabling.md](../../../research/topics/800g-optics-cabling.md) — transceivers, reach classes, structured cabling
+- [power-cooling-network-switches.md](../../../research/topics/power-cooling-network-switches.md) — transceiver power budgets
+- [spine-leaf-fabric-design.md](../../../research/topics/spine-leaf-fabric-design.md) — physical tier implications
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

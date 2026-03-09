@@ -26,3 +26,13 @@ Cover checkpoint throughput and restart windows explicitly; this category is eas
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [storage-networking-checkpoints.md](../../../research/topics/storage-networking-checkpoints.md) — checkpoint bandwidth, NVMe-oF, parallel FS
+- [qos-traffic-classification.md](../../../research/topics/qos-traffic-classification.md) — storage traffic class isolation
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — lossless transport for RoCE storage
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

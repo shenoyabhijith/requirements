@@ -26,3 +26,13 @@ Emphasize keeping long-running jobs from being reset or severely degraded.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [high-availability-convergence.md](../../../research/topics/high-availability-convergence.md) — failure domains, redundancy, hitless upgrades
+- [bgp-fabric-routing.md](../../../research/topics/bgp-fabric-routing.md) — BFD and fast convergence
+- [rail-optimized-topologies.md](../../../research/topics/rail-optimized-topologies.md) — rail failure containment
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

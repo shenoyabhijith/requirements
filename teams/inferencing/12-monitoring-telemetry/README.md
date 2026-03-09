@@ -26,3 +26,13 @@ Measure service-impact indicators such as latency and tail behavior.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [streaming-telemetry.md](../../../research/topics/streaming-telemetry.md) — gNMI, OpenConfig, sampling intervals
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — congestion telemetry for proof
+- [performance-testing-acceptance.md](../../../research/topics/performance-testing-acceptance.md) — monitoring for acceptance validation
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

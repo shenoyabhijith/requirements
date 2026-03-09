@@ -26,3 +26,13 @@ Protect tail latency and per-flow predictability.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [adaptive-routing.md](../../../research/topics/adaptive-routing.md) — ECMP, adaptive routing, flow distribution
+- [bgp-fabric-routing.md](../../../research/topics/bgp-fabric-routing.md) — ECMP path diversity
+- [multi-tenant-gpu-networking.md](../../../research/topics/multi-tenant-gpu-networking.md) — per-tenant bandwidth sharing
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

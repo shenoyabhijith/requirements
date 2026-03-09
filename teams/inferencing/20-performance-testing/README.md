@@ -26,3 +26,13 @@ Test latency, tail behavior, throughput, and time to first token where relevant.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [performance-testing-acceptance.md](../../../research/topics/performance-testing-acceptance.md) — RFC 2544, NCCL benchmarks, JCT
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — lossless fabric validation
+- [high-availability-convergence.md](../../../research/topics/high-availability-convergence.md) — failure resilience testing
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

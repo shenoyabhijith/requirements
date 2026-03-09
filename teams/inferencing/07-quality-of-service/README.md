@@ -26,3 +26,13 @@ Be explicit about latency-sensitive request paths and time-to-first-token impact
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [qos-traffic-classification.md](../../../research/topics/qos-traffic-classification.md) — DSCP mapping, scheduling, PFC scope
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC, ECN, queue isolation
+- [storage-networking-checkpoints.md](../../../research/topics/storage-networking-checkpoints.md) — storage traffic classification
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

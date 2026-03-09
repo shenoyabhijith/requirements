@@ -26,3 +26,13 @@ Consider researcher isolation, job-domain boundaries, and data-path integrity.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [network-security-zero-trust.md](../../../research/topics/network-security-zero-trust.md) — microsegmentation, MACsec, zero trust
+- [multi-tenant-gpu-networking.md](../../../research/topics/multi-tenant-gpu-networking.md) — tenant isolation and encryption
+- [oob-management.md](../../../research/topics/oob-management.md) — management plane hardening
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

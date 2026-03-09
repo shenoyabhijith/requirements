@@ -26,3 +26,13 @@ Emphasize scale-out collective efficiency, rail alignment, and large-fabric grow
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [spine-leaf-fabric-design.md](../../../research/topics/spine-leaf-fabric-design.md) — Clos topology and tier design
+- [rail-optimized-topologies.md](../../../research/topics/rail-optimized-topologies.md) — rail-based network planes
+- [gpu-collective-operations.md](../../../research/topics/gpu-collective-operations.md) — backend/frontend network separation
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

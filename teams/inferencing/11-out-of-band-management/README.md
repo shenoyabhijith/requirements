@@ -26,3 +26,13 @@ Protect always-on service operations from dependence on the data plane.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [oob-management.md](../../../research/topics/oob-management.md) — BMC, Redfish, console servers, physical separation
+- [network-security-zero-trust.md](../../../research/topics/network-security-zero-trust.md) — management plane access controls
+- [network-automation-intent.md](../../../research/topics/network-automation-intent.md) — zero-touch provisioning via OOB
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

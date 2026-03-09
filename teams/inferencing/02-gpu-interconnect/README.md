@@ -26,3 +26,13 @@ Focus on model-serving and model-parallel traffic between GPU compute nodes.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [gpu-collective-operations.md](../../../research/topics/gpu-collective-operations.md) — NVLink, all-reduce, bandwidth requirements
+- [rail-optimized-topologies.md](../../../research/topics/rail-optimized-topologies.md) — rail alignment for GPU connectivity
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — lossless transport for collective operations
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

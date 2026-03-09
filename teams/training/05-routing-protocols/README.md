@@ -26,3 +26,13 @@ Prioritize deterministic behavior during long-running jobs.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [bgp-fabric-routing.md](../../../research/topics/bgp-fabric-routing.md) — eBGP underlay, EVPN-VXLAN, BFD, PIC
+- [adaptive-routing.md](../../../research/topics/adaptive-routing.md) — ECMP and congestion-aware path selection
+- [high-availability-convergence.md](../../../research/topics/high-availability-convergence.md) — fast convergence targets
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

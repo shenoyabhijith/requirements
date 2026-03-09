@@ -26,3 +26,13 @@ Plan for more frontend and service-adjacent address complexity.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [ip-addressing-scale.md](../../../research/topics/ip-addressing-scale.md) — address hierarchy, BGP unnumbered, IPAM
+- [bgp-fabric-routing.md](../../../research/topics/bgp-fabric-routing.md) — eBGP addressing considerations
+- [network-automation-intent.md](../../../research/topics/network-automation-intent.md) — IPAM automation integration
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

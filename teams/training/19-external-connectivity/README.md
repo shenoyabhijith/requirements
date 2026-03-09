@@ -26,3 +26,13 @@ Expect stronger dataset ingress, replication, and inter-site movement concerns.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [external-connectivity-dci.md](../../../research/topics/external-connectivity-dci.md) — DCI, WAN, inference edge, peering
+- [network-security-zero-trust.md](../../../research/topics/network-security-zero-trust.md) — DCI encryption
+- [bgp-fabric-routing.md](../../../research/topics/bgp-fabric-routing.md) — external routing policy
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+

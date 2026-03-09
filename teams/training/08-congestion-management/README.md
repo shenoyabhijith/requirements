@@ -26,3 +26,13 @@ Sustain stable loss-sensitive transport for large collective operations.
 
 Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
+## Relevant Research
+
+Start with these topic briefs for technical background:
+
+- [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC, ECN, DCQCN design
+- [qos-traffic-classification.md](../../../research/topics/qos-traffic-classification.md) — queue isolation and scheduling
+- [streaming-telemetry.md](../../../research/topics/streaming-telemetry.md) — congestion visibility and monitoring
+
+Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
+
