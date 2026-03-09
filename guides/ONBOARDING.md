@@ -30,15 +30,15 @@ teams are separate for authorship, but the final RFP is shared.
 
 Follow this order on day one:
 
-1. `README.md`
-2. `CONTRIBUTING.md`
-3. `guides/GIT-QUICKSTART.md`
-4. `standards/writing-style-guide.md`
-5. `standards/requirement-template.md`
-6. `guides/LLM-WORKFLOW.md`
-7. `guides/CATEGORY-ASSIGNMENTS.md`
-8. `guides/CROSS-TEAM-COORDINATION.md`
-9. `guides/REQUIREMENT-EXAMPLES.md`
+1. [README.md](../README.md)
+2. [CONTRIBUTING.md](../CONTRIBUTING.md)
+3. [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
+4. [standards/writing-style-guide.md](../standards/writing-style-guide.md)
+5. [standards/requirement-template.md](../standards/requirement-template.md)
+6. [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
+7. [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
+8. [guides/CROSS-TEAM-COORDINATION.md](./CROSS-TEAM-COORDINATION.md)
+9. [guides/REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md)
 
 ## First-Day Checklist
 
