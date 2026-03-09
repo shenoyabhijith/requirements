@@ -1,8 +1,34 @@
 # Contributing to the AI Datacenter Network Requirements Package
 
-This document is the definitive contribution workflow for this repository.
+This document is the **repeatable contribution workflow** for this repository.
 
-## Before Your First Requirement
+Use `CONTRIBUTING.md` during normal work sessions after you have already completed
+the one-time orientation in [guides/ONBOARDING.md](./guides/ONBOARDING.md).
+
+If `ONBOARDING.md` answers:
+
+- What is this project?
+- How is the repository organized?
+- What do I need to set up on day one?
+
+Then `CONTRIBUTING.md` answers:
+
+- What exact steps do I follow each time I work?
+- What do I validate before commit?
+- How do I avoid conflicts on `main`?
+- What is the standard check-in process?
+
+## When To Use This Guide
+
+Come back to this file whenever you:
+
+- start a new work session
+- create a new requirement
+- update an existing requirement
+- prepare to validate, commit, or push
+- need to confirm the team’s standard workflow
+
+## Read Once Before Your First Requirement
 
 Read these documents in order:
 
@@ -13,6 +39,9 @@ Read these documents in order:
 5. [guides/LLM-WORKFLOW.md](./guides/LLM-WORKFLOW.md)
 6. [guides/CATEGORY-ASSIGNMENTS.md](./guides/CATEGORY-ASSIGNMENTS.md)
 7. [guides/CROSS-TEAM-COORDINATION.md](./guides/CROSS-TEAM-COORDINATION.md)
+
+After you have read those once, this file becomes the main workflow document you
+should follow repeatedly.
 
 ## Operating Model
 
@@ -32,6 +61,8 @@ and uncertainty about who owns which technical decisions.
   Shared docs are the most likely place for collisions, so they require extra discipline.
 
 ## Standard Contribution Workflow
+
+This is the checklist to follow during normal repository work:
 
 1. `git pull`
 2. Confirm you are working only in your assigned category directories

@@ -4,6 +4,21 @@ Welcome to the SMU Network Engineering Special Topics project. This repository i
 just a file dump for assignments. It is a collaborative authoring environment for a
 single vendor-neutral RFP requirements package.
 
+## How To Use This Guide
+
+This is the **one-time orientation guide** for the project.
+
+Use `ONBOARDING.md` when you are new to the repository and need to understand:
+
+- what the project is
+- how the repository is organized
+- how the teams fit together
+- what the first-day setup steps are
+
+After you finish the initial setup and understand the project structure, switch to
+[CONTRIBUTING.md](../CONTRIBUTING.md) for the **repeatable workflow** you should
+follow every time you create, edit, validate, commit, or push requirements.
+
 ## What You Are Producing
 
 Your class is acting as a network engineering consulting team defining requirements
@@ -51,6 +66,7 @@ Follow this order on day one:
 - Read the research material relevant to your first category
 - Create one requirement from the template
 - Validate it before commit
+- After this initial setup, use [CONTRIBUTING.md](../CONTRIBUTING.md) as your day-to-day workflow guide
 
 ## Repository Layout
 
@@ -117,7 +133,13 @@ This repository intentionally uses a simple workflow:
 Use `guides/GIT-QUICKSTART.md` for the exact commands. If you remember only one rule,
 remember this one: `git pull` before you do anything else.
 
+This section is only the high-level model. For the recurring contribution steps you
+should follow during normal work, use [CONTRIBUTING.md](../CONTRIBUTING.md).
+
 ## Writing Your First Requirement
+
+This section is here so you can get through your **first** contribution. After that,
+use [CONTRIBUTING.md](../CONTRIBUTING.md) as the repeatable checklist for ongoing work.
 
 ### Step 1: Pick the Correct Directory
 
@@ -228,7 +250,7 @@ python3 scripts/progress-dashboard.py
 
 ## Where to Get Help
 
-- Workflow confusion -> `CONTRIBUTING.md`
+- Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
 - Git problems -> `guides/GIT-QUICKSTART.md`
 - Python or script issues -> `guides/PYTHON-SETUP.md`
 - Compiling the PDF -> `guides/LATEX-PDF-SETUP.md`

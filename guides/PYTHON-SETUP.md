@@ -1,8 +1,37 @@
 # Python Environment Setup
 
-The repository scripts use only the Python standard library — no third-party
-packages to install. Everyone on the team should use **Python 3.12** so that
-virtual environments and script behavior are consistent across all machines.
+You need Python for this repository because the project relies on local scripts to:
+
+- validate individual requirement files before commit
+- validate and build the full requirements package
+- generate progress and reporting outputs for the team
+
+In other words, Python is part of the repository workflow, not a separate coding
+assignment. You do **not** need to be a Python programmer to work in this project,
+but you do need a working Python environment so you can run the required checks and
+build steps.
+
+The repository scripts use only the Python standard library, so there are no
+third-party packages to install. Everyone on the team should use **Python 3.12**
+so that virtual environments and script behavior are consistent across all machines.
+
+This guide includes separate setup directions for three platforms:
+
+- **Windows**
+- **macOS**
+- **Linux / WSL**
+
+## Why This Matters
+
+If Python is not set up correctly, students will get blocked on basic repository
+tasks such as:
+
+- `python3 scripts/validate-requirement.py <file>`
+- `python3 scripts/build-package.py --validate-only`
+- `python3 scripts/build-package.py`
+
+That means Python setup is one of the first-day prerequisites for participating in
+the shared workflow.
 
 ## Check Your Python Version
 
