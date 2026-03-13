@@ -701,7 +701,7 @@ def generate_markdown_package(requirements: list[tuple[Path, str]], output_path:
         "",
         f"**Generated:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
         f"**Total Requirements:** {len(requirements)}",
-        "**Scope:** Network infrastructure supporting 150,000+ NVIDIA GPUs",
+        "**Scope:** Network infrastructure supporting 20,000 NVIDIA GPUs",
         "**Prepared by:** SMU Network Engineering Special Topics — Spring 2026",
         "",
         "---",

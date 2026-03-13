@@ -49,7 +49,7 @@ The model cannot read your local files, so you must copy and paste them.
 
 ```text
 I am a graduate student writing vendor-neutral RFP requirements for an AI
-datacenter network supporting 150,000+ NVIDIA GPUs. I need your help drafting
+datacenter network supporting 20,000 NVIDIA GPUs. I need your help drafting
 a requirement. Here is the project context you need.
 
 ## My Assignment
@@ -132,6 +132,18 @@ Claude Code automatically reads [`CLAUDE.md`](../CLAUDE.md) when it starts, so i
 This means you do **not** need to paste context — just tell Claude Code what
 you want and point it to the right files.
 
+#### Slash commands
+
+Claude Code has three slash commands that automate the most common requirement
+tasks. Each command reads all relevant context (template, style guide, glossary,
+category README, existing requirements, and research files) automatically.
+
+| Command | Purpose |
+|---------|---------|
+| `/research-category` | Analyze a category for gaps and get suggested requirements with ready-to-use write commands |
+| `/write-requirement` | Draft and write a complete requirement file |
+| `/validate-requirement` | Run the quality gate and validation script on a requirement |
+
 #### Step-by-step: Drafting your first requirement
 
 1. Open a terminal in the repository root and start Claude Code:
@@ -141,41 +153,36 @@ cd ~/repo/requirements
 claude
 ```
 
-2. Tell Claude Code what you need. Here is an example prompt:
+2. Research your category to see what has been written and what gaps remain:
 
 ```text
-I'm on the Training team working on the RDMA Transport category
-(teams/training/09-rdma-transport/). I need to write REQ-TRN-RDMA-002
-about maximum RDMA latency within a pod for distributed training.
-
-Read the category README at teams/training/09-rdma-transport/README.md,
-the template at standards/requirement-template.md, the style guide at
-standards/writing-style-guide.md, and the lossless ethernet research at
-research/topics/lossless-ethernet.md. Then draft the requirement and
-write it to teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md.
+/research-category training 09-rdma-transport
 ```
 
-Claude Code will read the files, draft the requirement following the CLAUDE.md
-rules, and write the file directly.
+Claude Code will read the category README, existing requirements, and all
+linked research files, then present a numbered list of suggested requirements.
+Each suggestion includes a ready-to-use `/write-requirement` command you can
+copy-paste.
 
-3. Ask Claude Code to validate:
+3. Write a requirement using the suggested command (or compose your own):
 
 ```text
-Run the validation script on the file you just wrote.
+/write-requirement training 09-rdma-transport REQ-TRN-RDMA-002 "Maximum RDMA latency within a pod for distributed training"
 ```
 
-4. Ask Claude Code to review against the quality gate:
+Claude Code will read all context, draft the requirement following the template
+and style guide, check for duplicate REQ-IDs, and write the file directly.
+
+4. Validate the requirement:
 
 ```text
-Read standards/quality-gate-prompt.md and use it to review
-REQ-TRN-RDMA-002.md. Fix any FAIL items.
+/validate-requirement teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
 ```
 
-5. When you are satisfied, commit:
+5. Review the output and ask for adjustments if needed. When satisfied, commit:
 
 ```text
-Stage and commit REQ-TRN-RDMA-002.md with the message
-"Add RDMA pod latency requirement for training"
+commit and push
 ```
 
 Or do it yourself:
@@ -186,7 +193,51 @@ git commit -m "Add RDMA pod latency requirement for training"
 git push
 ```
 
-#### More Claude Code prompt examples
+#### Slash command reference
+
+**Research a category (find gaps and get suggestions):**
+
+```text
+/research-category <team> <category-directory>
+```
+
+Examples:
+
+```text
+/research-category training 08-congestion-management
+/research-category inferencing 12-monitoring-telemetry
+```
+
+**Write a requirement (draft, write, and save):**
+
+```text
+/write-requirement <team> <category-directory> <REQ-ID> "<topic description>"
+```
+
+Examples:
+
+```text
+/write-requirement training 09-rdma-transport REQ-TRN-RDMA-002 "Maximum RDMA latency within a pod"
+/write-requirement inferencing 07-quality-of-service REQ-INF-QOS-003 "DSCP marking preservation across VXLAN encapsulation"
+```
+
+**Validate a requirement (quality gate + script):**
+
+```text
+/validate-requirement <path-to-requirement-file>
+```
+
+Examples:
+
+```text
+/validate-requirement teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+/validate-requirement teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md
+```
+
+#### Free-form prompts still work
+
+You can also use natural-language prompts for tasks the slash commands do not
+cover.
 
 **Review an existing requirement:**
 
@@ -365,22 +416,30 @@ This catches consistency problems earlier than end-of-semester review.
 
 | Task | Best Tool |
 |------|-----------|
-| quick draft from a prompt | ChatGPT / Claude.ai / Gemini |
-| direct file editing and validation | Claude Code / Codex |
+| find gaps and decide what to write next | Claude Code `/research-category` |
+| draft a new requirement end-to-end | Claude Code `/write-requirement` |
+| validate before committing | Claude Code `/validate-requirement` |
+| quick draft from a prompt (no CLI) | ChatGPT / Claude.ai / Gemini |
 | package-wide conflict checking | local scripts plus LLM review |
 | terminology normalization | `Normalize Writing Style` prompt |
 | pre-check-in review | [`standards/quality-gate-prompt.md`](../standards/quality-gate-prompt.md) |
 
 ## Realistic Cadence
 
-For most students, one solid requirement will take:
+**With Claude Code slash commands**, one solid requirement will take:
 
-- 10-20 minutes of research review
+- 2-5 minutes to run `/research-category` and pick a topic
+- 2-5 minutes to run `/write-requirement` and review the draft
+- 2-5 minutes to run `/validate-requirement`, adjust, and commit
+
+**With a web-based LLM**, one solid requirement will take:
+
+- 10-20 minutes of research review and context pasting
 - 10-15 minutes of drafting
 - 5-10 minutes of LLM review/refinement
 - 2-5 minutes of script validation and commit cleanup
 
-That is why the project should move in small, frequent commits rather than large
+Either way, the project should move in small, frequent commits rather than large
 dump uploads.
 
 ## Quick Reference: Which Files to Read
@@ -395,3 +454,11 @@ dump uploads.
 | Understand your category scope | `teams/<team>/<category>/README.md` |
 | Research vendor approaches | `research/blueprints/<vendor>/README.md` |
 | Research a technical topic | `research/topics/<topic>.md` |
+
+## Quick Reference: Claude Code Slash Commands
+
+| Command | What it does |
+|---------|--------------|
+| `/research-category training 08-congestion-management` | Analyze category, show gaps, suggest requirements |
+| `/write-requirement training 08-congestion-management REQ-TRN-CG-002 "PFC watchdog timer"` | Draft and write a requirement file |
+| `/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-002.md` | Run quality gate and validation |

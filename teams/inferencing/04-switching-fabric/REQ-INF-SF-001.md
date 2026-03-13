@@ -10,7 +10,7 @@ The switching fabric **SHALL** provide a minimum non-blocking bisection bandwidt
 
 ## Rationale
 
-Large-scale inferencing deployments serving multiple large language models simultaneously require high aggregate bandwidth to prevent network bottlenecks during batched inference operations. At 150,000+ GPU scale, the switching fabric must sustain full bisection bandwidth to avoid degradation of token-generation throughput during peak demand periods where thousands of inference requests are processed concurrently.
+Large-scale inferencing deployments serving multiple large language models simultaneously require high aggregate bandwidth to prevent network bottlenecks during batched inference operations. At 20,000 GPU scale, the switching fabric must sustain full bisection bandwidth to avoid degradation of token-generation throughput during peak demand periods where thousands of inference requests are processed concurrently.
 
 ## Category
 

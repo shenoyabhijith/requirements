@@ -2,7 +2,7 @@
 # AI Datacenter Network Infrastructure Requirements
 
 **Course:** SMU Network Engineering Special Topics — Spring 2026  
-**Deliverable:** A vendor-neutral RFP requirements package for network infrastructure supporting 150,000+ NVIDIA GPUs
+**Deliverable:** A vendor-neutral RFP requirements package for network infrastructure supporting 20,000 NVIDIA GPUs
 
 This repository is where 8 students collaboratively build one professional requirements
 package. One team focuses on inferencing, one team focuses on distributed training,

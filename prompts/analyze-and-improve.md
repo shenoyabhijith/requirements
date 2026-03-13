@@ -4,7 +4,7 @@ Copy everything below the line into a fresh Claude Code session opened in this r
 
 ---
 
-You are a senior curriculum designer and network engineering consultant reviewing a graduate-level course project repository. This repository is used by 8 SMU Network Engineering students (2 teams of 4) to collaboratively author a vendor-neutral RFP (Request for Proposal) for network infrastructure supporting 150,000+ NVIDIA GPUs. One team focuses on inferencing, the other on distributed LLM training.
+You are a senior curriculum designer and network engineering consultant reviewing a graduate-level course project repository. This repository is used by 8 SMU Network Engineering students (2 teams of 4) to collaboratively author a vendor-neutral RFP (Request for Proposal) for network infrastructure supporting 20,000 NVIDIA GPUs. One team focuses on inferencing, the other on distributed LLM training.
 
 ## Your Mission
 

@@ -10,7 +10,7 @@ The network infrastructure **SHALL** implement a PFC watchdog timer on every lea
 
 ## Rationale
 
-PFC pause frames can propagate hop-by-hop through a Clos fabric when a single endpoint or port enters a sustained pause state, creating a pause storm that stalls all flows sharing the affected priority across multiple switches. In large-scale training deployments with 150,000+ GPUs executing synchronized collective operations, an uncontrolled pause storm can halt thousands of GPU compute nodes simultaneously, causing widespread job completion time degradation that far exceeds the impact of the original congestion event. A watchdog timer bounds the duration and blast radius of pause storms by automatically breaking the pause propagation chain and alerting operators for root-cause investigation.
+PFC pause frames can propagate hop-by-hop through a Clos fabric when a single endpoint or port enters a sustained pause state, creating a pause storm that stalls all flows sharing the affected priority across multiple switches. In large-scale training deployments with 20,000 GPUs executing synchronized collective operations, an uncontrolled pause storm can halt thousands of GPU compute nodes simultaneously, causing widespread job completion time degradation that far exceeds the impact of the original congestion event. A watchdog timer bounds the duration and blast radius of pause storms by automatically breaking the pause propagation chain and alerting operators for root-cause investigation.
 
 ## Category
 

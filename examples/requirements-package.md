@@ -2,7 +2,7 @@
 
 **Generated:** 2026-03-08 23:50:44
 **Total Requirements:** 2
-**Scope:** Network infrastructure supporting 150,000+ NVIDIA GPUs
+**Scope:** Network infrastructure supporting 20,000 NVIDIA GPUs
 **Prepared by:** SMU Network Engineering Special Topics — Spring 2026
 
 ---
@@ -38,7 +38,7 @@ The switching fabric **SHALL** provide a minimum non-blocking bisection bandwidt
 
 ## Rationale
 
-Large-scale inferencing deployments serving multiple large language models simultaneously require high aggregate bandwidth to prevent network bottlenecks during batched inference operations. At 150,000+ GPU scale, the switching fabric must sustain full bisection bandwidth to avoid degradation of token-generation throughput during peak demand periods where thousands of inference requests are processed concurrently.
+Large-scale inferencing deployments serving multiple large language models simultaneously require high aggregate bandwidth to prevent network bottlenecks during batched inference operations. At 20,000 GPU scale, the switching fabric must sustain full bisection bandwidth to avoid degradation of token-generation throughput during peak demand periods where thousands of inference requests are processed concurrently.
 
 ## Category
 
@@ -98,7 +98,7 @@ The network infrastructure **SHALL** support lossless RDMA transport across all 
 
 ## Rationale
 
-Distributed model training at 150,000+ GPU scale relies on tightly synchronized collective communication operations. Any packet loss during all-reduce or all-gather operations causes retransmissions that stall all participating GPUs, leading to exponential degradation of job completion time. The network must guarantee lossless delivery to maintain GPU utilization above 90% during large-scale training runs.
+Distributed model training at 20,000 GPU scale relies on tightly synchronized collective communication operations. Any packet loss during all-reduce or all-gather operations causes retransmissions that stall all participating GPUs, leading to exponential degradation of job completion time. The network must guarantee lossless delivery to maintain GPU utilization above 90% during large-scale training runs.
 
 ## Category
 

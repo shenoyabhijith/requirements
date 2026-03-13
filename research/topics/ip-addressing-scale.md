@@ -2,7 +2,7 @@
 
 ## Why It Matters
 
-A 150,000+ GPU cluster consumes 500,000–600,000 IP addresses across compute,
+A 20,000 GPU cluster consumes 65,000–80,000 IP addresses across compute,
 storage, management, and fabric infrastructure. Without a structured addressing
 hierarchy and automated IPAM, address conflicts, exhaustion, and provisioning
 errors become routine operational failures.

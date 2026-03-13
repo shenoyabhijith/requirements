@@ -22,7 +22,7 @@ follow every time you create, edit, validate, commit, or push requirements.
 ## What You Are Producing
 
 Your class is acting as a network engineering consulting team defining requirements
-for an AI datacenter network that supports more than 150,000 NVIDIA GPUs.
+for an AI datacenter network that supports 20,000 NVIDIA GPUs.
 
 The final deliverable is a professional requirements package that:
 

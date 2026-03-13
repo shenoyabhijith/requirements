@@ -3,7 +3,7 @@
 ## Project Context
 
 This repository contains vendor-neutral RFP requirements for a network infrastructure
-supporting 150,000+ NVIDIA GPUs. Two teams of 4 students each are writing requirements:
+supporting 20,000 NVIDIA GPUs. Two teams of 4 students each are writing requirements:
 
 - **Inferencing Team** → `teams/inferencing/`
 - **Training Team** → `teams/training/`

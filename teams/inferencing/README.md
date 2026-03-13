@@ -1,7 +1,7 @@
 # Inferencing Team Requirements
 
 **Focus:** Network infrastructure requirements for real-time AI inference serving
-at 150,000+ GPU scale.
+at 20,000 GPU scale.
 
 ## Key Considerations for Inferencing Networks
 
@@ -14,15 +14,15 @@ at 150,000+ GPU scale.
 
 ## Student Assignments
 
-| Student | Categories | Directories |
-|---------|-----------|-------------|
-| Student 1 | TBD | TBD |
-| Student 2 | TBD | TBD |
-| Student 3 | TBD | TBD |
-| Student 4 | TBD | TBD |
+| Student | Focus Area | Categories |
+|---------|-----------|------------|
+| Student 1 | Fabric & Topology | 01-network-topology, 02-gpu-interconnect, 03-spine-leaf-architecture, 04-switching-fabric, 13-cabling-optics |
+| Student 2 | Transport & Performance | 05-routing-protocols, 06-load-balancing, 09-rdma-transport, 17-ip-addressing, 20-performance-testing |
+| Student 3 | Traffic & Reliability | 07-quality-of-service, 08-congestion-management, 14-power-cooling, 15-high-availability, 18-storage-networking |
+| Student 4 | Operations & Security | 10-network-security, 11-out-of-band-management, 12-monitoring-telemetry, 16-network-automation, 19-external-connectivity |
 
-Update this table once the inferencing team agrees on category ownership. Keep
-categories grouped so students own directories instead of individual files.
+See [guides/CATEGORY-ASSIGNMENTS.md](../../guides/CATEGORY-ASSIGNMENTS.md) for
+grouping rationale and cross-team coordination pairs.
 
 ## Working Rules
 

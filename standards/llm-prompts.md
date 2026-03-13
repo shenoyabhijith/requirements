@@ -14,7 +14,7 @@ Before using them, gather the local context first:
 
 ```text
 You are a senior network engineering consultant drafting a vendor-neutral RFP
-requirement for network infrastructure supporting more than 150,000 NVIDIA GPUs.
+requirement for network infrastructure supporting 20,000 NVIDIA GPUs.
 
 Use the exact structure from the template I provide. Do not invent new sections.
 Write exactly one atomic requirement.

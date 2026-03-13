@@ -10,7 +10,7 @@ The network infrastructure **SHALL** support lossless RDMA transport across all 
 
 ## Rationale
 
-Distributed model training at 150,000+ GPU scale relies on tightly synchronized collective communication operations. Any packet loss during all-reduce or all-gather operations causes retransmissions that stall all participating GPUs, leading to exponential degradation of job completion time. The network must guarantee lossless delivery to maintain GPU utilization above 90% during large-scale training runs.
+Distributed model training at 20,000 GPU scale relies on tightly synchronized collective communication operations. Any packet loss during all-reduce or all-gather operations causes retransmissions that stall all participating GPUs, leading to exponential degradation of job completion time. The network must guarantee lossless delivery to maintain GPU utilization above 90% during large-scale training runs.
 
 ## Category
 

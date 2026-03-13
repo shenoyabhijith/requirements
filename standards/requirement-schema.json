@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AI Datacenter Network Requirement",
-  "description": "Schema for vendor-neutral network infrastructure requirements supporting 150K+ NVIDIA GPUs",
+  "description": "Schema for vendor-neutral network infrastructure requirements supporting 20K NVIDIA GPUs",
   "type": "object",
   "required": ["requirement_id", "title", "statement", "rationale", "category", "technical_parameters", "compliance_criteria", "dependencies", "references", "metadata"],
   "properties": {

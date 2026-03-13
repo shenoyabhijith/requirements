@@ -3,8 +3,7 @@
 ## Why It Matters
 
 A single switch failure in a 1,024-GPU training job idles all 1,023 remaining GPUs
-until recovery. At 150,000+ GPU scale, hardware failures occur multiple times per
-day. Long-running training jobs (days to weeks) are particularly vulnerable — every
+until recovery. At 20,000 GPU scale, hardware failures occur regularly. Long-running training jobs (days to weeks) are particularly vulnerable — every
 interruption wastes compute, energy, and time.
 
 ## Core Design Elements

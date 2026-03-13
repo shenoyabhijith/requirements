@@ -2,8 +2,8 @@
 
 ## Why It Matters
 
-Manual configuration is categorically infeasible at 150,000+ GPU scale with
-thousands of switches. A single misconfiguration (e.g., wrong DSCP-to-queue
+Manual configuration is categorically infeasible at 20,000 GPU scale with
+hundreds of switches. A single misconfiguration (e.g., wrong DSCP-to-queue
 mapping on one switch) can degrade entire training jobs. Automation ensures
 consistency, enables fast rollback, and supports continuous validation that the
 network matches declared intent.

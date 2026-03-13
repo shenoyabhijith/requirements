@@ -3,7 +3,7 @@
 ## Why It Matters
 
 The physical layer determines maximum reach, port density, power budget, and
-future upgrade path. At 150,000+ GPU scale, fiber count reaches hundreds of
+future upgrade path. At 20,000 GPU scale, fiber count reaches tens of
 thousands of strands, and transceiver power dominates network energy consumption
 (~70% of total network power).
 

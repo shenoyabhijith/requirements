@@ -90,9 +90,9 @@ NVIDIA recommends rail-optimized topology for large GPU clusters:
 - More flexible traffic patterns
 - Higher switch count at scale
 
-## Scale Considerations for 150K+ GPUs
+## Scale Considerations for 20K GPUs
 
-At 150,000+ GPU scale:
+At 20,000 GPU scale:
 - SuperPOD architecture scales through multiple SUs
 - Multi-tier spine networks (super-spine) typically required
 - Rail-optimized topology reduces switch count significantly

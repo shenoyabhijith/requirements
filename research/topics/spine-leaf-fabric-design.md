@@ -2,7 +2,7 @@
 
 ## Why It Matters
 
-At 150,000+ GPU scale, the Clos fabric topology determines GPU utilization,
+At 20,000 GPU scale, the Clos fabric topology determines GPU utilization,
 latency predictability, and failure-domain boundaries. Every percentage point of
 lost bisection bandwidth translates to wasted GPU cycles across the entire cluster.
 
@@ -10,7 +10,7 @@ lost bisection bandwidth translates to wasted GPU cycles across the entire clust
 
 - Clos (spine-leaf) topology provides predictable hop count and uniform latency
 - Two-tier (leaf-spine) scales to ~25,000 endpoints depending on switch radix;
-  three-tier (leaf-spine-super-spine) is required for 150,000+ GPUs
+  three-tier (leaf-spine-super-spine) may be required at 20,000+ GPUs depending on switch radix
 - Non-blocking 1:1 oversubscription at the GPU-to-leaf tier is the consensus baseline
 - Leaf-to-spine oversubscription of 2:1 is acceptable only when workload placement
   confines training runs within pods; spine-to-super-spine may be 2:1 to 4:1
@@ -32,7 +32,7 @@ lost bisection bandwidth translates to wasted GPU cycles across the entire clust
 
 - specifying "non-blocking" without defining the tier and traffic pattern
 - conflating oversubscription at different tiers (GPU-to-leaf vs. leaf-to-spine)
-- ignoring the three-tier requirement at 150,000+ GPU scale
+- ignoring three-tier considerations at 20,000 GPU scale
 - failing to coordinate topology requirements with HA failure-domain containment
 
 ## Categories Most Affected

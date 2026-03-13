@@ -2,7 +2,7 @@
 
 ## Why It Matters
 
-At 150,000+ GPU scale with thousands of switch ports, polling-based monitoring
+At 20,000 GPU scale with thousands of switch ports, polling-based monitoring
 (SNMP) creates unsustainable collector load. Streaming telemetry provides sub-second
 visibility into congestion, PFC storms, and optic degradation — signals that
 directly correlate with GPU utilization drops during collective operations.

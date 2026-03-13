@@ -3,7 +3,7 @@
 ## Why It Matters
 
 The OOB management network is the lifeline for disaster recovery — it must function
-independently when the production data plane is completely down. At 150,000+ node
+independently when the production data plane is completely down. At 20,000 node
 scale, zero-touch provisioning and event-driven monitoring via OOB are essential for
 operational viability.
 
@@ -17,7 +17,7 @@ operational viability.
 - Physical separation is strongly recommended: dedicated management NICs connected
   to a separate management switch infrastructure with no data-plane connectivity
 - OOB network follows its own leaf-spine topology at 1 GbE access speed
-- At 150K nodes: ~3,000–4,000 racks, each with a 48-port 1G management ToR,
+- At 20K nodes: ~400–530 racks, each with a 48-port 1G management ToR,
   aggregating into a 2-tier management fabric
 - Console servers (48-port) aggregate serial access for emergency recovery
 - DHCP/PXE/TFTP infrastructure on OOB for zero-touch provisioning
@@ -38,7 +38,7 @@ operational viability.
 - using logical separation (VLAN/VRF) instead of physical separation at scale —
   a data-plane failure can take down management access
 - relying on IPMI without planning Redfish migration for scalable automation
-- polling 150K+ BMCs individually instead of using Redfish event subscriptions
+- polling 20K BMCs individually instead of using Redfish event subscriptions
 - exposing BMC/IPMI ports to the production network or internet
 
 ## Categories Most Affected
