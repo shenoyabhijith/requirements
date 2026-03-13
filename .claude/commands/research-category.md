@@ -45,7 +45,8 @@ For each suggestion, provide:
 - **RFC 2119 keyword**: Which keyword (SHALL/SHOULD/MAY) is appropriate and why
 - **Key threshold**: At least one measurable parameter with units
 - **Rationale sketch**: Why this matters for the team's workload (inferencing or training)
+- **Write command**: The exact `/write-requirement` slash command the user can copy-paste to draft this requirement, formatted as: `/write-requirement <team> <category-directory> <REQ-ID> "<short topic description>"`
 
 ### Output format
 
-Present the suggestions as a numbered list. After presenting, ask the user which requirement they'd like to write, or if they want to adjust any suggestion before proceeding.
+Present the suggestions as a numbered list. Each suggestion must end with a fenced code block containing the ready-to-use `/write-requirement` command. After presenting, ask the user which requirement they'd like to write, or if they want to adjust any suggestion before proceeding.
