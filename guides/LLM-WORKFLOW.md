@@ -122,7 +122,10 @@ python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN
 
 ### Option B: Claude Code (CLI)
 
-Claude Code automatically reads [`CLAUDE.md`](../CLAUDE.md) when it starts, so it already knows:
+Claude Code is Anthropic's official command-line tool for working with Claude
+directly in your terminal. It reads the repository's [`CLAUDE.md`](../CLAUDE.md)
+automatically when it starts, so it already knows:
+
 - the project structure
 - vendor neutrality rules
 - RFC 2119 requirements
@@ -132,7 +135,100 @@ Claude Code automatically reads [`CLAUDE.md`](../CLAUDE.md) when it starts, so i
 This means you do **not** need to paste context — just tell Claude Code what
 you want and point it to the right files.
 
-#### Slash commands
+#### Installing Claude Code
+
+Claude Code requires **Node.js 18 or later**. You also need Python for the
+validation scripts — see [PYTHON-SETUP.md](./PYTHON-SETUP.md) for that.
+
+##### Ubuntu / WSL
+
+```bash
+# Install Node.js 18+ (if not already installed)
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+sudo apt install -y nodejs
+
+# Install Claude Code globally
+npm install -g @anthropic-ai/claude-code
+
+# Verify
+claude --version
+```
+
+If you prefer not to use the NodeSource script, install Node.js via your
+distro's package manager or [nvm](https://github.com/nvm-sh/nvm):
+
+```bash
+# Alternative: install via nvm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+source ~/.bashrc
+nvm install 22
+npm install -g @anthropic-ai/claude-code
+```
+
+##### macOS
+
+```bash
+# Install Node.js via Homebrew (if not already installed)
+brew install node
+
+# Install Claude Code globally
+npm install -g @anthropic-ai/claude-code
+
+# Verify
+claude --version
+```
+
+If you do not use Homebrew, download the Node.js installer from
+[nodejs.org](https://nodejs.org/).
+
+##### Windows
+
+1. Download and install Node.js 22 LTS from [nodejs.org](https://nodejs.org/).
+   Check **Add to PATH** during installation.
+
+2. Open a new terminal (PowerShell, Command Prompt, or Git Bash) and install
+   Claude Code:
+
+```powershell
+npm install -g @anthropic-ai/claude-code
+```
+
+3. Verify:
+
+```powershell
+claude --version
+```
+
+**Recommended:** Use Git Bash or WSL for the best Claude Code experience on
+Windows. If using WSL, follow the Ubuntu instructions above instead.
+
+##### First launch
+
+After installation, navigate to the repository root and start Claude Code:
+
+```bash
+cd ~/repo/requirements
+claude
+```
+
+On first launch, Claude Code will prompt you to log in to your Anthropic
+account or configure an API key. Follow the on-screen instructions.
+
+Once authenticated, Claude Code reads `CLAUDE.md` and is ready to use. You
+only need to authenticate once — the session persists across restarts.
+
+##### Keeping Claude Code up to date
+
+```bash
+npm update -g @anthropic-ai/claude-code
+```
+
+##### Setting up Python (required for validation)
+
+The validation scripts require Python. If you have not set up Python yet,
+follow [PYTHON-SETUP.md](./PYTHON-SETUP.md) before using `/validate-requirement`.
+
+#### Slash commands (skills)
 
 Claude Code has three slash commands that automate the most common requirement
 tasks. Each command reads all relevant context (template, style guide, glossary,
@@ -234,6 +330,42 @@ Examples:
 /validate-requirement teams/inferencing/04-switching-fabric/REQ-INF-SF-001.md
 ```
 
+#### Example workflow: writing three requirements in one session
+
+Here is a realistic session where a student writes multiple requirements in
+one sitting using the slash commands together:
+
+```text
+> /research-category training 09-rdma-transport
+
+  Claude analyzes the category, reads existing requirements and research,
+  then suggests 5 new requirements with ready-to-use /write-requirement
+  commands.
+
+> /write-requirement training 09-rdma-transport REQ-TRN-RDMA-002 "Maximum RDMA latency within a pod"
+
+  Claude reads all context, drafts the requirement, writes the file,
+  and shows a summary. You review it and ask for changes if needed.
+
+> The latency threshold seems too tight — change it from 5 to 10 microseconds
+
+  Claude edits the file and confirms the change.
+
+> /validate-requirement teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+
+  Claude runs the validation script and quality gate. If anything fails,
+  it fixes the issue automatically and re-validates.
+
+> /write-requirement training 09-rdma-transport REQ-TRN-RDMA-003 "RoCEv2 transport mode"
+
+  Claude writes the next requirement. The flow continues.
+
+> /validate-requirement teams/training/09-rdma-transport/REQ-TRN-RDMA-003.md
+> commit and push
+```
+
+Each cycle (write, review, validate, commit) takes roughly 5 minutes.
+
 #### Free-form prompts still work
 
 You can also use natural-language prompts for tasks the slash commands do not
@@ -270,6 +402,152 @@ Read research/blueprints/nvidia/README.md and research/blueprints/arista/README.
 Summarize what both vendors say about adaptive routing for AI workloads.
 I need this background to write a load-balancing requirement.
 ```
+
+#### How Claude Code skills work
+
+The slash commands above are powered by **skill files** — markdown files stored
+in `.claude/commands/` at the repository root. When you type a slash command,
+Claude Code reads the corresponding skill file and follows its instructions.
+
+The three project skills are:
+
+| File | Command |
+|------|---------|
+| `.claude/commands/research-category.md` | `/research-category` |
+| `.claude/commands/write-requirement.md` | `/write-requirement` |
+| `.claude/commands/validate-requirement.md` | `/validate-requirement` |
+
+Each skill file has the same structure:
+
+1. **Title and description** — what the skill does
+2. **Arguments** — what the user passes (`$ARGUMENTS` is replaced with whatever
+   you type after the command name)
+3. **Instructions** — step-by-step directions Claude follows
+
+Because skills are just markdown files checked into the repo, any student can
+read, improve, or add new skills by editing files in `.claude/commands/`.
+
+#### Creating a new skill
+
+To add a new slash command to the project:
+
+1. Create a new markdown file in `.claude/commands/`. The filename becomes the
+   command name (e.g., `cross-check.md` becomes `/cross-check`).
+
+2. Follow this structure:
+
+```markdown
+# Skill Title
+
+One-sentence description of what this skill does.
+
+## Arguments
+
+- **input**: $ARGUMENTS (format description and example)
+
+## Instructions
+
+Step-by-step instructions for Claude to follow. Be specific:
+
+### Step 1: Read context
+
+Tell Claude which files to read and why.
+
+### Step 2: Do the work
+
+Describe the analysis, drafting, or validation logic.
+
+### Step 3: Present results
+
+Describe the output format the user should see.
+```
+
+3. Commit the file to `main`. The skill is immediately available to all
+   students using Claude Code in this repo.
+
+#### Example: a cross-check skill
+
+Here is an example skill that cross-checks all requirements within a category
+for contradictions and gaps. Save this as `.claude/commands/cross-check.md`:
+
+```markdown
+# Cross-Check a Category
+
+Compare all requirements in a category for contradictions, duplicate
+topics, inconsistent thresholds, and missing dependencies.
+
+## Arguments
+
+- **input**: $ARGUMENTS (format: `<team> <category-directory>`,
+  e.g., `training 09-rdma-transport`)
+
+## Instructions
+
+### Step 1: Read context
+
+Read `standards/glossary.md` and `teams/<team>/<category>/README.md`.
+
+### Step 2: Read all requirements
+
+Glob for `REQ-*.md` in `teams/<team>/<category>/` and read each one.
+
+### Step 3: Analyze
+
+For each pair of requirements, check for:
+- Contradictory thresholds (e.g., one requires X > 100 and another
+  requires X < 50)
+- Overlapping scope (two requirements that test the same thing)
+- Missing cross-dependencies (requirement A assumes something that
+  requirement B defines, but A does not list B as a dependency)
+- Terminology inconsistencies (different terms for the same concept)
+
+### Step 4: Compare against README
+
+Check the category README's "Suggested Requirement Topics" for topics
+that have no matching requirement yet.
+
+### Step 5: Report
+
+Present findings as:
+- **Conflicts**: contradictions or overlaps with specific REQ-IDs
+- **Missing dependencies**: which REQ-IDs should reference each other
+- **Gaps**: topics from the README that are not yet covered
+- **Terminology**: any terms that do not match the glossary
+```
+
+#### Ideas for new skills
+
+Here are skills that would be useful for this project. Any student can create
+them:
+
+| Skill name | What it would do |
+|------------|-----------------|
+| `cross-check` | Compare all requirements in a category for contradictions and gaps (example above) |
+| `progress-report` | Run the progress script and summarize how many requirements each student has completed |
+| `normalize-style` | Read all requirements in a category and fix glossary term inconsistencies |
+| `compare-teams` | Compare training vs. inferencing requirements in the same category to find divergence |
+| `build-package` | Run the full build, report errors, and fix what it can |
+
+#### Improving an existing skill
+
+The three project skills are in `.claude/commands/`. If a skill produces results
+you want to adjust — for example, if `/research-category` should suggest more
+requirements or include additional research sources — edit the skill file
+directly:
+
+1. Read the current skill:
+   ```bash
+   cat .claude/commands/research-category.md
+   ```
+
+2. Edit the instructions in your text editor or ask Claude Code:
+   ```text
+   Read .claude/commands/research-category.md and update it to also
+   read the vendor blueprint files under research/blueprints/ when
+   researching a category.
+   ```
+
+3. Commit and push. The updated behavior applies immediately for all students.
 
 ---
 
