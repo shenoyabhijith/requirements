@@ -57,6 +57,18 @@ git push
 - Using vendor product names in the requirement statement
 - Committing without running the validator
 
+## Claude Code Shortcut
+
+If you use Claude Code, three slash commands handle the full workflow:
+
+```text
+/research-category training 08-congestion-management       # find gaps, get suggestions
+/write-requirement training 08-congestion-management REQ-TRN-CG-001 "ECN threshold config"  # draft the file
+/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-001.md              # validate and fix
+```
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for details on each command.
+
 ## If You Need More Than This
 
 - First-time setup: [guides/ONBOARDING.md](./guides/ONBOARDING.md)

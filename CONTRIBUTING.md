@@ -87,6 +87,51 @@ Use [scripts/README.md](./scripts/README.md) if you need the full command list.
 
 For the full AI-assisted workflow, use [guides/LLM-WORKFLOW.md](./guides/LLM-WORKFLOW.md).
 
+## Claude Code Slash Commands
+
+If you are using Claude Code, three slash commands automate the research-draft-validate
+cycle. Run them from the repository root.
+
+### `/research-category` — Find gaps and suggest requirements
+
+```text
+/research-category training 08-congestion-management
+```
+
+Reads the category README, existing requirements, related research topics, and the
+style guide. Identifies topics not yet covered and suggests 3-5 new requirements with
+REQ-IDs, titles, thresholds, and rationale sketches.
+
+### `/write-requirement` — Draft and write a requirement file
+
+```text
+/write-requirement training 08-congestion-management REQ-TRN-CG-001 "ECN marking threshold configuration"
+```
+
+Reads all project context (template, style guide, glossary, category README, existing
+requirements, research), checks for duplicate REQ-IDs, then drafts and writes a
+complete requirement file following the template.
+
+### `/validate-requirement` — Validate and fix a requirement
+
+```text
+/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-001.md
+```
+
+Runs the validation script, performs a 12-point quality gate review (vendor neutrality,
+RFC 2119 compliance, measurability, atomicity, and more), automatically fixes FAIL
+items, and re-validates until the file passes.
+
+### Typical Claude Code session
+
+```text
+/research-category training 08-congestion-management
+# pick a suggestion from the list
+/write-requirement training 08-congestion-management REQ-TRN-CG-001 "ECN marking threshold configuration"
+/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-001.md
+# review, commit, push
+```
+
 ## Coordinate Across Teams When
 
 - topology assumptions change

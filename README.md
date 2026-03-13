@@ -99,6 +99,19 @@ git push
 - `output/`  
   Local generated files only; this directory is gitignored
 
+## Claude Code Slash Commands
+
+If you use [Claude Code](guides/LLM-WORKFLOW.md), three slash commands automate the
+research-draft-validate cycle:
+
+| Command | Purpose | Example |
+|---------|---------|---------|
+| `/research-category` | Find gaps in a category and suggest new requirements | `/research-category training 08-congestion-management` |
+| `/write-requirement` | Draft and write a complete requirement file | `/write-requirement training 08-congestion-management REQ-TRN-CG-001 "ECN threshold config"` |
+| `/validate-requirement` | Validate a file, fix issues, and re-validate | `/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-001.md` |
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for full usage details and a typical session example.
+
 ## Most Useful Links
 
 - [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md)
