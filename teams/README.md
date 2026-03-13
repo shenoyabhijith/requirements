@@ -34,11 +34,26 @@ These categories exist under both `teams/inferencing/` and `teams/training/`:
 19. `19-external-connectivity`
 20. `20-performance-testing`
 
+## Student Assignments
+
+Each student owns 5 related categories. The same grouping applies to both teams so
+that paired students across teams can coordinate on shared topics.
+
+| Role | Categories | Inferencing | Training |
+|------|-----------|-------------|----------|
+| Fabric & Topology | 01, 02, 03, 04, 13 | Student 1 | Student 1 |
+| Transport & Performance | 05, 06, 09, 17, 20 | Student 2 | Student 2 |
+| Traffic & Reliability | 07, 08, 14, 15, 18 | Student 3 | Student 3 |
+| Operations & Security | 10, 11, 12, 16, 19 | Student 4 | Student 4 |
+
+See [guides/CATEGORY-ASSIGNMENTS.md](../guides/CATEGORY-ASSIGNMENTS.md) for the
+full rationale, cross-team coordination pairs, and rebalancing guidelines.
+
 ## How To Use This Directory
 
 1. Open [inferencing](./inferencing) or [training](./training).
-2. Confirm which categories your team assigned to you.
-3. Go into that category directory under the correct team path.
+2. Find your name in the Student Assignments table above (or in your team README).
+3. Go into your assigned category directories under the correct team path.
 4. Copy [../standards/requirement-template.md](../standards/requirement-template.md) into a new uniquely named requirement file.
 5. Write and validate the requirement there.
 

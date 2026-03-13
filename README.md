@@ -16,13 +16,13 @@ Start with [TLDR.md](TLDR.md).
 
 Choose the team path that matches your assignment. Both teams use the same 20
 category folders, but the requirements you write must stay in the correct team path.
+Each student owns 5 categories — see your team README or [teams](teams) for the
+assignment table.
 
 | Team | Focus | Start Here |
 |------|-------|------------|
 | Inferencing | Real-time AI inference serving network | [teams/inferencing](teams/inferencing) |
 | Training | Large-scale distributed LLM training network | [teams/training](teams/training) |
-
-See [teams](teams) for the shared category map across both teams.
 
 ## First Time Here
 
@@ -116,8 +116,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for full usage details and a typical sess
 
 - [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md)
 - [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md)
-- [teams](teams)
-- [guides/CATEGORY-ASSIGNMENTS.md](guides/CATEGORY-ASSIGNMENTS.md)
+- [teams](teams) — find your student assignment and category directories
+- [guides/CATEGORY-ASSIGNMENTS.md](guides/CATEGORY-ASSIGNMENTS.md) — which 5 categories each student owns, cross-team coordination pairs, and rebalancing guidelines
 - [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md)
 - [guides/FAQ.md](guides/FAQ.md)
 - [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md)
