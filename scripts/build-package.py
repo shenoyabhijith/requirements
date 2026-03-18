@@ -69,7 +69,12 @@ REQ_ID_SEARCH_RE = re.compile(r"REQ-(INF|TRN)-[A-Z]{2,4}-\d{3}")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RFC2119_RE = re.compile(r"\*\*(SHALL NOT|SHALL|SHOULD NOT|SHOULD|MAY)\*\*|\b(SHALL NOT|SHALL|SHOULD NOT|SHOULD|MAY)\b")
 MEASURABLE_RE = re.compile(
-    r"\b\d+(\.\d+)?\s*(Gbps|Tbps|Mbps|Mpps|pps|KB|MB|GB|TB|W|watts|kW|ms|us|µs|ns|%|:1|days|seconds|minutes|hours)\b",
+    r"\b\d+(\.\d+)?\s*"
+    r"(Gbps|Tbps|Mbps|Mpps|pps|KB|MB|GB|TB|W|watts|kW"
+    r"|milliseconds|millisecond|microseconds|microsecond|nanoseconds|nanosecond"
+    r"|ms|us|µs|ns"
+    r"|seconds|minutes|hours|days"
+    r"|%|:1)(?:\b|(?=\s|[,.);\-]|$))",
     re.IGNORECASE,
 )
 STANDARD_REF_RE = re.compile(r"\b(IEEE|IETF|RFC|OCP|DMTF|SNIA|OpenConfig)\b", re.IGNORECASE)
