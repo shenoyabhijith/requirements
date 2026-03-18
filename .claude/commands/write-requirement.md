@@ -61,3 +61,11 @@ Write the completed requirement to `teams/<team>/<category>/<REQ-ID>.md`.
 ### Step 8: Show the user what was written
 
 Display the full path and a summary of the requirement. Ask if they want any adjustments before validation.
+
+Then suggest the exact next step to validate the requirement, formatted as a ready-to-copy slash command:
+
+```
+/validate-requirement teams/<team>/<category>/<REQ-ID>.md
+```
+
+Use the actual team, category, and REQ-ID values from the file that was just written.
