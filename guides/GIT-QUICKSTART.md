@@ -112,6 +112,12 @@ git push
 
 Do not use `git add .` unless you have checked every changed file.
 
+## Know Your Assigned Categories
+
+Before you start writing, check [TOPICS.md](../TOPICS.md) to see which categories
+you are responsible for. You should only create or edit requirement files in your
+assigned category directories.
+
 ## Normal Work Session
 
 ```bash
