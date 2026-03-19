@@ -1,199 +1,130 @@
-# Python Environment Setup
+# Python Setup on Ubuntu 24.04
 
-You need Python in this repository because the project uses local scripts to:
+You need Python to run the project's validation and build scripts. You do not need
+to be a Python programmer — you just need a working install so the scripts run.
 
-- validate one requirement file before commit
-- validate the full package before push
-- build the assembled requirements package
-- generate progress and reporting outputs
+For an overview of what the scripts do and when to run them, see
+[WHY-PYTHON.md](./WHY-PYTHON.md).
 
-You do not need to be a Python programmer for this course, but you do need a working
-Python environment so you can run the required repository checks.
+## Check If Python Is Already Installed
 
-This guide includes setup directions for:
-
-- Windows
-- macOS
-- Linux / WSL
-
-## What Version To Use
-
-Use **Python 3.12** if possible. The repository scripts use only the Python standard
-library, so there are no extra Python packages to install.
-
-Check your version:
+Ubuntu 24.04 ships with Python 3.12 pre-installed. Check first:
 
 ```bash
 python3 --version
 ```
 
-On Windows, use:
+If you see `Python 3.12.x`, skip to [Create a Virtual Environment](#create-a-virtual-environment-optional-but-recommended).
 
-```powershell
-python --version
-```
+## Install Python 3.12
 
-If Python is missing or the version is not 3.12, follow the setup steps for your
-platform below.
-
-## What You Need To Run Successfully
-
-These commands should work on your machine before you start contributing:
-
-```bash
-python3 scripts/validate-requirement.py <file>
-python3 scripts/build-package.py --validate-only
-python3 scripts/build-package.py
-```
-
-On Windows, `python` may be the correct command instead of `python3`.
-
-## Windows
-
-1. Install [Python 3.12 from python.org](https://www.python.org/downloads/release/python-3129/).
-2. During installation, check **Add python.exe to PATH**.
-3. Open a new terminal and verify:
-
-```powershell
-python --version
-```
-
-4. In the repository root, create a virtual environment:
-
-```powershell
-python -m venv .venv
-```
-
-5. Activate it:
-
-PowerShell:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-Command Prompt:
-
-```cmd
-.\.venv\Scripts\activate.bat
-```
-
-Git Bash:
-
-```bash
-source .venv/Scripts/activate
-```
-
-6. Verify the repository scripts run:
-
-```powershell
-python scripts/build-package.py --validate-only
-```
-
-If PowerShell blocks activation, run:
-
-```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-```
-
-## macOS
-
-1. Install Python 3.12:
-
-```bash
-brew install python@3.12
-```
-
-If you do not use Homebrew, install Python 3.12 from
-[python.org](https://www.python.org/downloads/release/python-3129/).
-
-2. Verify:
-
-```bash
-python3 --version
-```
-
-3. In the repository root, create and activate a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-4. Verify the repository scripts run:
-
-```bash
-python3 scripts/build-package.py --validate-only
-```
-
-## Linux / WSL
-
-1. Install Python 3.12 and `venv`:
+If Python 3.12 is missing or you only have an older version:
 
 ```bash
 sudo apt update
-sudo apt install python3.12 python3.12-venv
+sudo apt install -y python3.12 python3.12-venv
 ```
 
-If your distro does not provide Python 3.12 by default, install the closest available
-Python 3 version or add the appropriate repository for your distribution.
-
-2. Verify:
+Verify:
 
 ```bash
-python3 --version
+python3.12 --version
 ```
 
-If `python3` is not 3.12, use `python3.12` explicitly in the next step.
+If your system has multiple Python versions and `python3` points to something other
+than 3.12, use `python3.12` explicitly in all commands below.
 
-3. In the repository root, create and activate a virtual environment:
+## Create a Virtual Environment (Optional but Recommended)
+
+A virtual environment keeps the project isolated from your system Python. The
+repository scripts use only the Python standard library (no extra packages), so a
+venv is not strictly required — but it is good practice and prevents conflicts with
+other Python projects on your machine.
+
+### Create the venv
+
+From the repository root:
+
+```bash
+cd ~/repo/requirements
+python3 -m venv .venv
+```
+
+If `python3` is not 3.12, use the explicit version:
 
 ```bash
 python3.12 -m venv .venv
+```
+
+### Activate the venv
+
+```bash
 source .venv/bin/activate
 ```
 
-4. Verify the repository scripts run:
+Your terminal prompt will show `(.venv)` when the environment is active:
 
-```bash
-python3 scripts/build-package.py --validate-only
+```
+(.venv) student@ubuntu:~/repo/requirements$
 ```
 
-## Daily Use
-
-You create the virtual environment once. After that, activate it whenever you open a
-new terminal for this project.
-
-| Platform | Command |
-|----------|---------|
-| macOS / Linux / WSL | `source .venv/bin/activate` |
-| Windows PowerShell | `.\.venv\Scripts\Activate.ps1` |
-| Windows Command Prompt | `.\.venv\Scripts\activate.bat` |
-| Windows Git Bash | `source .venv/Scripts/activate` |
-
-Your prompt will usually show `(.venv)` when it is active.
-
-To leave the environment:
+### Deactivate when done
 
 ```bash
 deactivate
 ```
 
-## Common Problems
+## Verify the Scripts Work
 
-**`python3: command not found` on Windows**  
-Use `python` instead of `python3`.
+With or without a venv active, these commands should succeed from the repository
+root:
 
-**`No module named venv` on Linux**  
-Install the venv package, such as `python3.12-venv`.
+```bash
+# Validate a single requirement file
+python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-001.md
 
-**PowerShell will not activate the environment**  
-Run:
+# Validate the full package
+python3 scripts/build-package.py --validate-only
 
-```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+# Build the complete package (Markdown, LaTeX, PDF, JSON)
+python3 scripts/build-package.py
 ```
 
-**The scripts fail even though Python is installed**  
-Make sure you are running commands from the repository root, not from inside
-`scripts/`.
+If all three commands run without errors, your Python setup is complete.
+
+## Daily Use
+
+If you created a venv, activate it whenever you open a new terminal for this
+project:
+
+```bash
+cd ~/repo/requirements
+source .venv/bin/activate
+```
+
+If you did not create a venv, the scripts will work with your system Python
+directly — no activation step needed.
+
+## Common Problems
+
+**`python3: command not found`**
+Install Python: `sudo apt install -y python3.12`
+
+**`No module named venv`**
+Install the venv package: `sudo apt install -y python3.12-venv`
+
+**`python3 --version` shows an older version (not 3.12)**
+Use `python3.12` explicitly, or set up an alias:
+
+```bash
+echo 'alias python3=python3.12' >> ~/.bashrc
+source ~/.bashrc
+```
+
+**Scripts fail with `ModuleNotFoundError`**
+Make sure you are running from the repository root (`~/repo/requirements`), not
+from inside `scripts/`. The scripts use relative paths to find project files.
+
+**`Permission denied` when running `sudo apt install`**
+You need administrator access. If you are in WSL, your user should have sudo
+permissions by default. If not, ask the instructor.
