@@ -1,8 +1,12 @@
 # Student Onboarding Guide
 
-Welcome to the SMU Network Engineering Special Topics project. This repository is not
-just a file dump for assignments. It is a collaborative authoring environment for a
-single vendor-neutral RFP requirements package.
+Welcome to the SMU Network Engineering Special Topics project. In this course, you
+and your classmates will work together as a single engineering team to produce a
+vendor-neutral RFP requirements package for an AI datacenter network. This
+repository is the shared workspace where all of that work happens — every
+requirement you write, every validation you run, and every review you perform takes
+place here. The goal is a professional deliverable that reads like it was written by
+one team, not eight individual students.
 
 ## How To Use This Guide
 
