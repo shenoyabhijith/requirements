@@ -1,150 +1,119 @@
-#test
 # AI Datacenter Network Infrastructure Requirements
 
-**Course:** SMU Network Engineering Special Topics — Spring 2026  
-**Deliverable:** A vendor-neutral RFP requirements package for network infrastructure supporting 20,000 NVIDIA GPUs
+**Course:** SMU Network Engineering Special Topics — Spring 2026
+**Deliverable:** Vendor-neutral RFP requirements package for network infrastructure supporting 20,000 NVIDIA GPUs
 
-This repository is where 8 students collaboratively build one professional requirements
-package. One team focuses on inferencing, one team focuses on distributed training,
-and both teams must produce work that reads like one document.
+Eight students collaboratively write one professional requirements package. Each
+student owns the same set of categories across both the inferencing and training
+teams. The final product is a single document that could be sent to network vendors
+for competitive bids.
 
-## If You Only Read One File
+See the [example PDF](examples/requirements-package.pdf) to understand what we are
+building.
 
-Start with [TLDR.md](TLDR.md).
+## Quick Start
 
-## Teams
+**New to the project?** Start here:
 
-Choose the team path that matches your assignment. Both teams use the same 20
-category folders, but the requirements you write must stay in the correct team path.
-Each student owns 5 categories — see your team README or [teams](teams) for the
-assignment table.
+1. Watch the [Zoom overview video](guides/ONBOARDING.md#zoom-overview-video)
+2. Read [ONBOARDING.md](guides/ONBOARDING.md) — one-time setup and orientation
+3. Read [CONTRIBUTING.md](CONTRIBUTING.md) — the workflow you follow every session
 
-| Team | Focus | Start Here |
-|------|-------|------------|
-| Inferencing | Real-time AI inference serving network | [teams/inferencing](teams/inferencing) |
-| Training | Large-scale distributed LLM training network | [teams/training](teams/training) |
+**Already set up?** See [TLDR.md](TLDR.md) for the shortest possible reference.
 
-## First Time Here
+## Your Workflow
 
-Read these in order:
+### With Claude Code (Recommended)
 
-1. [guides/ONBOARDING.md](guides/ONBOARDING.md)  
-   One-time orientation: what the project is, how the repo works, and what to do first.
-2. [CONTRIBUTING.md](CONTRIBUTING.md)  
-   The repeatable workflow for every normal work session.
-3. [guides/GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md)  
-   The git commands students actually need.
-4. [guides/PYTHON-SETUP.md](guides/PYTHON-SETUP.md)  
-   Required so the validation and build scripts work on your machine.
-5. [standards/writing-style-guide.md](standards/writing-style-guide.md) and [standards/requirement-template.md](standards/requirement-template.md)  
-   The writing rules and the required file structure.
-6. [teams](teams), then your team page  
-   Use this to find the correct inferencing or training path and the category list you will work in.
+```text
+git pull
+/research-category training 08-congestion-management
+/write-requirement training 08-congestion-management REQ-TRN-CG-003 "PFC watchdog timer"
+/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-003.md
+commit and push
+```
 
-## Every Time You Work
-
-1. `git pull`
-2. Go to the correct team path and category directory
-   Use `teams/inferencing/...` for inferencing work or `teams/training/...` for training work.
-3. If you are starting a new requirement, copy the template into that directory
-4. Edit the requirement
-5. Validate the file
-6. Validate the full package before pushing
-7. Commit and push
-
-Example:
+### Without Claude Code
 
 ```bash
 git pull
-cp standards/requirement-template.md teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
-
-# make sure this path matches your team and category
-# use one unique file for each requirement
+cp standards/requirement-template.md teams/training/08-congestion-management/REQ-TRN-CG-003.md
 # edit the file
-
-python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
+python3 scripts/validate-requirement.py teams/training/08-congestion-management/REQ-TRN-CG-003.md
 python3 scripts/build-package.py --validate-only
-
-git add teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
-git commit -m "Add training RDMA requirement"
+git add teams/training/08-congestion-management/REQ-TRN-CG-003.md
+git commit -m "Add PFC watchdog timer requirement"
 git push
 ```
 
-## Key Working Rules
+## Teams
 
-- Work directly on `main`
-- Pull before you start
-- Stay in your assigned category directories
-- Use one requirement per file
-- Copy the template before starting a new requirement
-- Do not use vendor product names in the requirement statement
-- Do not commit without validation
+| Team | Focus | Directory |
+|------|-------|-----------|
+| Inferencing | Real-time AI inference serving | [teams/inferencing](teams/inferencing) |
+| Training | Large-scale distributed LLM training | [teams/training](teams/training) |
 
-## Where To Work
+Both teams share the same 20 categories, template, style guide, and validation
+tools. See [TOPICS.md](TOPICS.md) for student-to-category assignments.
 
-- `teams/inferencing/`  
-  Inferencing team requirements. Start with [teams/inferencing](teams/inferencing).
-- `teams/training/`  
-  Training team requirements. Start with [teams/training](teams/training).
-- `standards/`  
-  Template, glossary, prompts, and writing rules
-- `guides/`  
-  Student workflow and setup guides
-- `research/`  
-  Technical background and topic briefs
-- `scripts/`  
-  Validation, build, and tracking tools
-- `examples/`  
-  Example generated outputs
-- `output/`  
-  Local generated files only; this directory is gitignored
+## Repository Structure
 
-## Claude Code Slash Commands
-
-If you use [Claude Code](guides/LLM-WORKFLOW.md), three slash commands automate the
-research-draft-validate cycle:
-
-| Command | Purpose | Example |
-|---------|---------|---------|
-| `/research-category` | Find gaps in a category and suggest new requirements | `/research-category training 08-congestion-management` |
-| `/write-requirement` | Draft and write a complete requirement file | `/write-requirement training 08-congestion-management REQ-TRN-CG-001 "ECN threshold config"` |
-| `/validate-requirement` | Validate a file, fix issues, and re-validate | `/validate-requirement teams/training/08-congestion-management/REQ-TRN-CG-001.md` |
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for full usage details and a typical session example.
-
-## Most Useful Links
-
-- [guides/LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md)
-- [guides/REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md)
-- [teams](teams) — find your student assignment and category directories
-- [guides/CATEGORY-ASSIGNMENTS.md](guides/CATEGORY-ASSIGNMENTS.md) — which 5 categories each student owns, cross-team coordination pairs, and rebalancing guidelines
-- [guides/CROSS-TEAM-COORDINATION.md](guides/CROSS-TEAM-COORDINATION.md)
-- [guides/FAQ.md](guides/FAQ.md)
-- [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md)
-- [scripts/README.md](scripts/README.md)
-- [examples/README.md](examples/README.md)  
-  See the example assembled package and PDF so you can understand how individual requirement files become one submission document.
-
-## Build Outputs
-
-Build the package with:
-
-```bash
-python3 scripts/build-package.py
+```
+requirements/
+├── CONTRIBUTING.md        Day-to-day workflow
+├── TOPICS.md              Student category assignments
+├── TLDR.md                Shortest possible reference
+├── guides/                Setup and workflow guides
+├── standards/             Template, style guide, glossary
+├── research/              Technical background and topic briefs
+├── teams/
+│   ├── inferencing/       Inferencing team requirements
+│   └── training/          Training team requirements
+├── scripts/               Validation, build, and progress tools
+├── examples/              Example outputs including PDF
+└── output/                Generated files (gitignored)
 ```
 
-That generates:
+## Setup Guides
 
-- `output/requirements-package.md`
-- `output/requirements-package.tex`
-- `output/requirements-index.json`
-- `output/validation-report.md`
+Follow these in order on your first day:
 
-To compile the PDF locally, see [guides/LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md).
-To see a finished example package, including the example PDF, see
-[examples/README.md](examples/README.md).
+| Step | Guide |
+|------|-------|
+| 1 | [ONBOARDING.md](guides/ONBOARDING.md) — project overview and orientation |
+| 2 | [GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md) — Ubuntu/WSL Git setup |
+| 3 | [EDITING-FILES-ON-UBUNTU.md](guides/EDITING-FILES-ON-UBUNTU.md) — text editor setup |
+| 4 | [PYTHON-SETUP.md](guides/PYTHON-SETUP.md) — Python 3.12 for validation scripts |
+| 5 | [NODEJS-SETUP.md](guides/NODEJS-SETUP.md) — Node.js for Claude Code |
+| 6 | [CLAUDE-CODE-SETUP.md](guides/CLAUDE-CODE-SETUP.md) — Anthropic account and CLI |
 
-## Research Rule
+Don't want to use AI tools? See [WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md).
 
-Use the material in `research/` to understand the technical landscape. Do not copy
-vendor language into requirement statements.
+## Guides
+
+| Guide | Purpose |
+|-------|---------|
+| [WHY-GIT.md](guides/WHY-GIT.md) | Why we use version control |
+| [WHY-PYTHON.md](guides/WHY-PYTHON.md) | Why we need Python and what the scripts do |
+| [WHY-CLAUDE-CODE.md](guides/WHY-CLAUDE-CODE.md) | How the slash commands and AI workflow work |
+| [WHY-REQUIREMENTS-AS-SEPARATE-FILES.md](guides/WHY-REQUIREMENTS-AS-SEPARATE-FILES.md) | Why one file per requirement |
+| [LLM-WORKFLOW.md](guides/LLM-WORKFLOW.md) | Full Claude Code and web LLM workflow |
+| [REQUIREMENT-EXAMPLES.md](guides/REQUIREMENT-EXAMPLES.md) | Completed requirement examples |
+| [LATEX-PDF-SETUP.md](guides/LATEX-PDF-SETUP.md) | Compiling the PDF locally |
+| [FAQ.md](guides/FAQ.md) | Common student questions |
+
+## Building the Package
+
+```bash
+# Validate only
+python3 scripts/build-package.py --validate-only
+
+# Build everything (Markdown, LaTeX, PDF, JSON index)
+python3 scripts/build-package.py
+
+# Check progress by team and category
+python3 scripts/progress-dashboard.py
+```
+
+Output goes to `output/`. See the [example PDF](examples/requirements-package.pdf)
+for what the assembled package looks like.
