@@ -42,7 +42,7 @@ Verify the requested REQ-ID does not already exist. If it does, suggest the next
 
 Write the requirement following the template exactly. Apply these rules:
 
-- **Requirement Statement**: One atomic statement using SHALL/SHOULD/MAY. Vendor-neutral — no product names. Include measurable thresholds with units and conditions.
+- **Requirement Statement**: Exactly ONE RFC 2119 keyword (SHALL, SHOULD, or MAY) per requirement. The statement MUST contain only a single SHALL, SHOULD, or MAY — never two or more. If the topic needs multiple RFC 2119 statements, keep only the most important one and note the others as separate requirements the user can write later. Vendor-neutral — no product names. Include measurable thresholds with units and conditions.
 - **Rationale**: 2-3 sentences connecting the requirement to workload outcomes (latency, throughput, GPU utilization, job completion time). Explain what degrades if the requirement is not met.
 - **Category**: Domain from the template list, Priority (Critical/High/Medium/Low), Applicability matching the team.
 - **Technical Parameters**: Table with 3-5 measurable parameters, each with units or conditions.
