@@ -12,15 +12,70 @@ setup and project context, use [ONBOARDING.md](./ONBOARDING.md).
 - stay in your assigned category directories
 - keep commits small
 
+## Important: Use Ubuntu, Not Windows Directly
+
+Claude Code does not run natively on Windows. Most students in this class will use
+**Ubuntu 24.04** either through VMware Workstation or Windows WSL (Windows Subsystem
+for Linux). All instructions in this guide and the rest of the project assume you
+are working in an Ubuntu terminal.
+
+**Do not install Git for Windows or try to run Claude Code from PowerShell or
+Command Prompt.** It will not work and will cause confusion when you try to set up
+the rest of the toolchain.
+
+If you are on a Mac, the macOS instructions below will work fine — Claude Code runs
+natively on macOS.
+
+### Setting Up WSL (if you do not already have it)
+
+If you are on Windows and do not have WSL installed:
+
+1. Open PowerShell **as Administrator**
+2. Run:
+
+```powershell
+wsl --install -d Ubuntu-24.04
+```
+
+3. Restart your computer when prompted
+4. Open the **Ubuntu** app from the Start menu
+5. Create a username and password when prompted
+6. You are now in an Ubuntu terminal — do everything else from here
+
+For VMware Workstation users, install Ubuntu 24.04 as a virtual machine and work
+inside it.
+
 ## One-Time Setup
 
 ### 1. Install Git
 
-- Windows: install [Git for Windows](https://git-scm.com/install/windows.html) and use **Git Bash**
-- macOS: run `xcode-select --install`
-- Linux: install `git` with your package manager
+#### Ubuntu 24.04 (WSL or VMware)
 
-If you are on Windows, do the rest of this guide in **Git Bash**, not Command Prompt.
+Git is usually pre-installed on Ubuntu 24.04. Check first:
+
+```bash
+git --version
+```
+
+If Git is not installed or you want to ensure you have the latest version:
+
+```bash
+sudo apt update
+sudo apt install -y git
+git --version
+```
+
+#### macOS
+
+```bash
+xcode-select --install
+```
+
+This installs the Apple Command Line Tools, which include Git. Verify with:
+
+```bash
+git --version
+```
 
 ### 2. Clone the Repository
 
