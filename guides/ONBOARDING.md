@@ -103,7 +103,19 @@ Goal:
 - know which categories you own
 - avoid conflicts with teammates
 
-### 5. Learn the optional LLM workflow
+### 5. Understand the project design
+
+Read:
+
+- [guides/WHY-REQUIREMENTS-AS-SEPARATE-FILES.md](./WHY-REQUIREMENTS-AS-SEPARATE-FILES.md)
+- [guides/WHY-CLAUDE-CODE.md](./WHY-CLAUDE-CODE.md)
+
+Goal:
+
+- understand why each requirement is its own file (merge conflicts, AI context, validation, PDF generation)
+- understand the research-write-validate cycle and the three slash commands
+
+### 6. Learn the full LLM workflow
 
 Read:
 
@@ -111,7 +123,7 @@ Read:
 
 Goal:
 
-- understand how to use AI tools to draft, review, and refine requirements safely
+- understand how to use Claude Code or web-based AI tools to draft, review, and refine requirements
 
 ## First-Day Checklist
 
@@ -316,6 +328,8 @@ python3 scripts/progress-dashboard.py
 - Python installation -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
 - Node.js installation -> [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md)
 - Claude Code setup -> [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md)
+- Why Claude Code and slash commands -> [guides/WHY-CLAUDE-CODE.md](./WHY-CLAUDE-CODE.md)
+- Why separate files -> [guides/WHY-REQUIREMENTS-AS-SEPARATE-FILES.md](./WHY-REQUIREMENTS-AS-SEPARATE-FILES.md)
 - Compiling the PDF -> [guides/LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md)
 - Script documentation -> [scripts/README.md](../scripts/README.md)
 - Style or terminology questions -> [standards/writing-style-guide.md](../standards/writing-style-guide.md)
