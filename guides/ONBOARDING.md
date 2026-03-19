@@ -124,15 +124,16 @@ Goal:
 - understand why each requirement is its own file (merge conflicts, AI context, validation, PDF generation)
 - understand the research-write-validate cycle and the three slash commands
 
-### 6. Learn the full LLM workflow
+### 6. Learn the full LLM workflow (or the manual alternative)
 
-Read:
+Read one of:
 
-- [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
+- [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md) — if you plan to use Claude Code or a web-based LLM
+- [guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md) — if you prefer to work without AI tools
 
 Goal:
 
-- understand how to use Claude Code or web-based AI tools to draft, review, and refine requirements
+- understand how to draft, review, and submit requirements using your preferred workflow
 
 ## First-Day Checklist
 
@@ -345,6 +346,7 @@ python3 scripts/progress-dashboard.py
 - Style or terminology questions -> [standards/writing-style-guide.md](../standards/writing-style-guide.md)
 - Template questions -> [standards/requirement-template.md](../standards/requirement-template.md)
 - LLM usage -> [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
+- Working without an LLM -> [guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md)
 - Category ownership -> [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
 - Cross-team overlap -> `guides/CROSS-TEAM-COORDINATION.md`
 - Common student questions -> `guides/FAQ.md`
