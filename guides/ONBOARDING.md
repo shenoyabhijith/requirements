@@ -52,22 +52,7 @@ the project structure, toolchain, and workflow end-to-end.
 
 ## First-Day Path
 
-Do these in order the first time you work in this repository:
-
-### 1. Understand the project
-
-Read:
-
-- [README.md](../README.md)
-- the rest of this guide
-
-Goal:
-
-- understand what the class is producing
-- understand the difference between the inferencing and training teams
-- understand how the repository is organized
-
-### 2. Get your tools working
+### 1. Get your tools working
 
 Read and follow these setup guides in order:
 
@@ -88,7 +73,7 @@ Goal:
 - install Node.js and Claude Code
 - authenticate Claude Code with your Anthropic Pro account
 
-### 3. Learn the writing rules
+### 2. Learn the writing rules
 
 Read:
 
@@ -101,7 +86,7 @@ Goal:
 - see what a requirement file looks like
 - understand the quality bar before you start writing
 
-### 4. Learn the team workflow
+### 3. Learn the team workflow
 
 Read:
 
@@ -115,7 +100,7 @@ Goal:
 - know which categories you own
 - avoid conflicts with teammates
 
-### 5. Understand the project design
+### 4. Understand the project design
 
 Read:
 
@@ -127,7 +112,7 @@ Goal:
 - understand why each requirement is its own file (merge conflicts, AI context, validation, PDF generation)
 - understand the research-write-validate cycle and the three slash commands
 
-### 6. Learn the full LLM workflow (or the manual alternative)
+### 5. Learn the full LLM workflow (or the manual alternative)
 
 Read one of:
 
