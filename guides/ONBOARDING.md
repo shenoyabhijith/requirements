@@ -41,6 +41,14 @@ The final deliverable is a professional requirements package that:
 Both teams use the same template, style guide, glossary, and validation tools. The
 teams are separate for authorship, but the final RFP is shared.
 
+## Zoom Overview Video
+
+Watch this recorded walkthrough before starting the setup steps below. It covers
+the project structure, toolchain, and workflow end-to-end.
+
+- **Link:** [Project Overview Recording](https://smu.zoom.us/rec/share/YwMoS0E23qvqgcn3HfxT8RO0duBWZOSDlgMIdbshSSQ7yiQSRFWlO9eT_iEmEc3S.euwLFzdOM8eszpNn?startTime=1773877888000)
+- **Passcode:** `xyT1k+P6`
+
 ## First-Day Path
 
 Do these in order the first time you work in this repository:
