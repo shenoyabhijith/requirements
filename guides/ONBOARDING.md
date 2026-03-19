@@ -60,16 +60,20 @@ Goal:
 
 ### 2. Get your tools working
 
-Read:
+Read and follow these setup guides in order:
 
-- [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
-- [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
+- [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) — clone the repo and configure Git
+- [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md) — install Python 3.12 for validation scripts
+- [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md) — install Node.js 22 (required for Claude Code)
+- [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) — set up an Anthropic account and install Claude Code
 
 Goal:
 
 - clone the repository
 - configure Git
 - make sure Python and the validation scripts run on your machine
+- install Node.js and Claude Code
+- authenticate Claude Code with your Anthropic Pro account
 
 ### 3. Learn the writing rules
 
@@ -113,7 +117,9 @@ Goal:
 - Read the **First-Day Path** above
 - Clone the repository
 - Configure your git name and email
-- Set up Python and verify the scripts work — see [Python Environment Setup](./PYTHON-SETUP.md)
+- Set up Python and verify the scripts work — see [Python Setup](./PYTHON-SETUP.md)
+- Set up Node.js — see [Node.js Setup](./NODEJS-SETUP.md)
+- Set up Claude Code and log in — see [Claude Code Setup](./CLAUDE-CODE-SETUP.md)
 - Run `python3 scripts/build-package.py --validate-only`
 - Confirm your team and category ownership
 - Read the research material relevant to your first category
@@ -306,6 +312,8 @@ python3 scripts/progress-dashboard.py
 - Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
 - Git problems -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
 - Python or script issues -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
+- Node.js installation -> [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md)
+- Claude Code setup -> [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md)
 - Compiling the PDF -> [guides/LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md)
 - Script documentation -> [scripts/README.md](../scripts/README.md)
 - Style or terminology questions -> [standards/writing-style-guide.md](../standards/writing-style-guide.md)
