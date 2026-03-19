@@ -12,6 +12,8 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
+import subprocess
 import sys
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -245,6 +247,8 @@ def latex_escape(text: str) -> str:
         "}": r"\}",
         "~": r"\textasciitilde{}",
         "^": r"\textasciicircum{}",
+        "[": r"{[}",
+        "]": r"{]}",
     }
     return "".join(replacements.get(char, char) for char in text)
 
@@ -798,6 +802,35 @@ def generate_latex_package(requirements: list[tuple[Path, str]], output_path: Pa
     print(f"  LaTeX package:    {output_path}")
 
 
+def compile_latex_to_pdf(tex_path: Path) -> None:
+    """Compile a .tex file to PDF using pdflatex (run twice for TOC)."""
+    if not shutil.which("pdflatex"):
+        print("  WARNING: pdflatex not found — skipping PDF generation.")
+        print("  Install texlive (e.g., apt install texlive-latex-base) to enable PDF output.")
+        return
+    output_dir = tex_path.parent
+    cmd = [
+        "pdflatex", "-interaction=batchmode",
+        "-output-directory", str(output_dir), str(tex_path),
+    ]
+    # Two passes: first builds .aux/.toc, second resolves references.
+    for pass_num in (1, 2):
+        try:
+            result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+        except subprocess.TimeoutExpired:
+            print(f"  WARNING: pdflatex pass {pass_num} timed out after 120 seconds — skipping PDF.")
+            return
+        if result.returncode != 0 and pass_num == 2:
+            print(f"  WARNING: pdflatex exited with code {result.returncode}.")
+            print(f"  Check {output_dir / tex_path.stem}.log for details.")
+            return
+    pdf_path = output_dir / tex_path.with_suffix(".pdf").name
+    if pdf_path.exists():
+        print(f"  PDF package:      {pdf_path}")
+    else:
+        print("  WARNING: PDF file was not created. Check the LaTeX log for errors.")
+
+
 def generate_index(records: list[RequirementRecord], output_path: Path) -> None:
     index = {
         "generated": datetime.now().isoformat(),
@@ -925,7 +958,9 @@ def main() -> None:
     if args.format in {"md", "all"}:
         generate_markdown_package(requirements, OUTPUT_DIR / "requirements-package.md")
     if args.format in {"tex", "all"}:
-        generate_latex_package(requirements, OUTPUT_DIR / "requirements-package.tex")
+        tex_path = OUTPUT_DIR / "requirements-package.tex"
+        generate_latex_package(requirements, tex_path)
+        compile_latex_to_pdf(tex_path)
     generate_index(records, OUTPUT_DIR / "requirements-index.json")
 
     print("\nDone!")
