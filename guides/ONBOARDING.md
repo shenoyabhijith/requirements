@@ -2,35 +2,21 @@
 
 Welcome to the SMU Network Engineering Special Topics project. In this course, you
 and your classmates will work together as a single engineering team to produce a
-vendor-neutral RFP requirements package for an AI datacenter network. This
-repository is the shared workspace where all of that work happens — every
-requirement you write, every validation you run, and every review you perform takes
-place here. The goal is a professional deliverable that reads like it was written by
+vendor-neutral RFP requirements package for an AI datacenter network supporting
+20,000 NVIDIA GPUs. This repository is the shared workspace where all of that work
+happens. The goal is a professional deliverable that reads like it was written by
 one team, not eight individual students.
 
-## How To Use This Guide
-
-This is the **one-time orientation guide** for the project.
-
-After you finish the initial setup and understand the project structure, switch to
-[CONTRIBUTING.md](../CONTRIBUTING.md) for the **repeatable workflow** you should
-follow every time you create, edit, validate, commit, or push requirements.
-
-## What You Are Producing
-
-Your class is acting as a network engineering consulting team defining requirements
-for an AI datacenter network that supports 20,000 NVIDIA GPUs.
-
-The final deliverable is a professional requirements package that:
-
-- could be sent to multiple vendors for competitive bids
-- contains roughly 120-200 atomic requirements
-- covers both inferencing and distributed training needs
-- reads like one document, not 8 independent student submissions
-
 See the [example PDF](../examples/requirements-package.pdf) for what the assembled
-package looks like today. This is generated automatically from the individual
-requirement files by `python3 scripts/build-package.py`.
+package looks like. After onboarding, use [CONTRIBUTING.md](../CONTRIBUTING.md) as
+your day-to-day workflow guide.
+
+## Zoom Overview Video
+
+Watch this recorded walkthrough before starting the setup steps below.
+
+- **Link:** [Project Overview Recording](https://smu.zoom.us/rec/share/YwMoS0E23qvqgcn3HfxT8RO0duBWZOSDlgMIdbshSSQ7yiQSRFWlO9eT_iEmEc3S.euwLFzdOM8eszpNn?startTime=1773877888000)
+- **Passcode:** `xyT1k+P6`
 
 ## Two Teams, One Package
 
@@ -39,303 +25,171 @@ requirement files by `python3 scripts/build-package.py`.
 | Inferencing | Real-time AI inference serving | `teams/inferencing/` |
 | Training | Large-scale distributed LLM training | `teams/training/` |
 
-Both teams use the same template, style guide, glossary, and validation tools. The
-teams are separate for authorship, but the final RFP is shared.
+Each student owns the same set of categories across both teams. See
+[TOPICS.md](../TOPICS.md) for your category assignments.
 
-## Zoom Overview Video
+## Step 1: Set Up Your Environment
 
-Watch this recorded walkthrough before starting the setup steps below. It covers
-the project structure, toolchain, and workflow end-to-end.
+You will work in Ubuntu 24.04 (via WSL or VMware). Follow these guides in order:
 
-- **Link:** [Project Overview Recording](https://smu.zoom.us/rec/share/YwMoS0E23qvqgcn3HfxT8RO0duBWZOSDlgMIdbshSSQ7yiQSRFWlO9eT_iEmEc3S.euwLFzdOM8eszpNn?startTime=1773877888000)
-- **Passcode:** `xyT1k+P6`
+| Guide | What You Will Do |
+|-------|-----------------|
+| [WHY-GIT.md](./WHY-GIT.md) | Understand why we use version control |
+| [GIT-QUICKSTART.md](./GIT-QUICKSTART.md) | Install Git, clone the repo, configure your identity |
+| [EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md) | Set up VS Code, nano, or another text editor |
+| [PYTHON-SETUP.md](./PYTHON-SETUP.md) | Install Python 3.12 for the validation scripts |
+| [NODEJS-SETUP.md](./NODEJS-SETUP.md) | Install Node.js 22 (required for Claude Code) |
+| [CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) | Create an Anthropic Pro account and install Claude Code |
 
-## First-Day Path
+If you prefer not to use AI tools, see
+[WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md)
+for an alternative workflow using the GitHub web interface.
 
-### 1. Get your tools working
+After setup, verify everything works:
 
-Read and follow these setup guides in order:
-
-- [guides/WHY-GIT.md](./WHY-GIT.md) — why we use Git and what the key concepts mean
-- [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) — clone the repo and configure Git
-- [guides/EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md) — set up a text editor (VS Code, nano, or vim)
-- [guides/WHY-PYTHON.md](./WHY-PYTHON.md) — why we need Python and what the scripts do
-- [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md) — install Python 3.12 for validation scripts
-- [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md) — install Node.js 22 (required for Claude Code)
-- [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) — set up an Anthropic account and install Claude Code
-- [guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md) — alternative workflow if you prefer not to use AI tools
-
-Goal:
-
-- clone the repository
-- configure Git
-- make sure Python and the validation scripts run on your machine
-- install Node.js and Claude Code
-- authenticate Claude Code with your Anthropic Pro account
-
-### 2. Learn the writing rules
-
-Read:
-
-- [standards/writing-style-guide.md](../standards/writing-style-guide.md)
-- [standards/requirement-template.md](../standards/requirement-template.md)
-- [guides/REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md)
-
-Goal:
-
-- see what a requirement file looks like
-- understand the quality bar before you start writing
-
-### 3. Learn the team workflow
-
-Read:
-
-- [CONTRIBUTING.md](../CONTRIBUTING.md)
-- [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
-- [guides/CROSS-TEAM-COORDINATION.md](./CROSS-TEAM-COORDINATION.md)
-
-Goal:
-
-- understand the day-to-day workflow
-- know which categories you own
-- avoid conflicts with teammates
-
-### 4. Understand the project design
-
-Read:
-
-- [guides/WHY-REQUIREMENTS-AS-SEPARATE-FILES.md](./WHY-REQUIREMENTS-AS-SEPARATE-FILES.md)
-- [guides/WHY-CLAUDE-CODE.md](./WHY-CLAUDE-CODE.md)
-
-Goal:
-
-- understand why each requirement is its own file (merge conflicts, AI context, validation, PDF generation)
-- understand the research-write-validate cycle and the three slash commands
-
-### 5. Learn the full LLM workflow (or the manual alternative)
-
-Read one of:
-
-- [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md) — if you plan to use Claude Code or a web-based LLM
-- [guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md) — if you prefer to work without AI tools
-
-Goal:
-
-- understand how to draft, review, and submit requirements using your preferred workflow
-
-## First-Day Checklist
-
-- Read the **First-Day Path** above
-- Clone the repository
-- Configure your git name and email
-- Set up Python and verify the scripts work — see [Python Setup](./PYTHON-SETUP.md)
-- Set up Node.js — see [Node.js Setup](./NODEJS-SETUP.md)
-- Set up Claude Code and log in — see [Claude Code Setup](./CLAUDE-CODE-SETUP.md)
-- Run `python3 scripts/build-package.py --validate-only`
-- Confirm your team and category ownership
-- Read the research material relevant to your first category
-- Create one requirement from the template
-- Validate it before commit
-- After this initial setup, use [CONTRIBUTING.md](../CONTRIBUTING.md) as your day-to-day workflow guide
-
-## Repository Layout
-
-```text
-requirements/
-├── README.md
-├── CONTRIBUTING.md
-├── guides/
-├── research/
-├── scripts/
-├── standards/
-├── teams/
-└── output/
+```bash
+git pull
+python3 scripts/build-package.py --validate-only
+claude --version
 ```
 
-What each area is for:
+## Step 2: Learn the Writing Rules
 
-- `guides/` -> student workflow, project management, and collaboration guidance
-- `standards/` -> templates, glossary, prompts, and quality gates
-- `research/` -> technical background and topic briefs
-- `teams/` -> your actual requirement files and category guidance
-- `scripts/` -> validation, package build, and progress reporting
-- `output/` -> generated artifacts only
+Every requirement must follow the same template, style, and quality bar.
 
-## Requirement Categories
+| Read This | Why |
+|-----------|-----|
+| [writing-style-guide.md](../standards/writing-style-guide.md) | RFC 2119 keywords, vendor neutrality, measurable thresholds |
+| [requirement-template.md](../standards/requirement-template.md) | The exact structure every requirement file must follow |
+| [glossary.md](../standards/glossary.md) | Preferred terminology — use these terms consistently |
+| [REQUIREMENT-EXAMPLES.md](./REQUIREMENT-EXAMPLES.md) | Completed examples showing what good looks like |
 
-Each team has the same 20 category directories:
+## Step 3: Know Your Categories
 
-| # | Directory | Code | Main Focus |
-|---|-----------|------|------------|
-| 01 | network-topology | TOPO | overall architecture, pods, rails, scale units |
-| 02 | gpu-interconnect | GPU | backend GPU-to-GPU communication network |
-| 03 | spine-leaf-architecture | SL | tiering, fan-out, super-spine decisions |
-| 04 | switching-fabric | SF | forwarding, latency, port density, bandwidth |
-| 05 | routing-protocols | RT | underlay and overlay control plane |
-| 06 | load-balancing | LB | ECMP, adaptive routing, flow distribution |
-| 07 | quality-of-service | QOS | traffic classes, prioritization, scheduling |
-| 08 | congestion-management | CG | ECN, PFC, buffer management |
-| 09 | rdma-transport | RDMA | RDMA transport behavior and guarantees |
-| 10 | network-security | SEC | segmentation, access control, encryption |
-| 11 | out-of-band-management | OOB | dedicated management access |
-| 12 | monitoring-telemetry | MON | observability, alerting, telemetry export |
-| 13 | cabling-optics | CAB | optics, media, labeling, reach |
-| 14 | power-cooling | PWR | network equipment power and thermal constraints |
-| 15 | high-availability | HA | resilience, redundancy, maintenance behavior |
-| 16 | network-automation | AUTO | provisioning, intent validation, IaC |
-| 17 | ip-addressing | IP | addressing, subnetting, IPAM |
-| 18 | storage-networking | STOR | checkpoint, model, and storage traffic |
-| 19 | external-connectivity | EXT | WAN, DCI, internet, north-south connectivity |
-| 20 | performance-testing | PERF | acceptance testing and benchmarks |
+Check [TOPICS.md](../TOPICS.md) for your assigned categories. Each category
+directory has a `README.md` with suggested topics and links to research files.
 
-Each category directory includes a local `README.md` describing what belongs there and
-which topics students should cover.
+Browse the research material for your first category:
 
-## Git Workflow
+- `teams/<team>/<NN-category>/README.md` — what belongs in this category
+- `research/topics/` — technical background briefs
+- `research/blueprints/` — vendor reference architectures (read-only reference)
 
-This repository intentionally uses a simple workflow:
+## Step 4: Write Your First Requirement
 
-- everyone works on `main`
-- everyone pulls before starting work
-- students avoid conflicts by owning category directories
-- commits should be small and specific
-
-Use [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) for the exact commands. If you
-remember only one rule, remember this one: `git pull` before you do anything else.
-
-This section is only the high-level model. For the recurring contribution steps you
-should follow during normal work, use [CONTRIBUTING.md](../CONTRIBUTING.md).
-
-## Writing Your First Requirement
-
-This section is here so you can get through your **first** contribution. After that,
-use [CONTRIBUTING.md](../CONTRIBUTING.md) as the repeatable checklist for ongoing work.
-
-### Step 1: Pick the Correct Directory
-
-Work inside:
+### With Claude Code
 
 ```text
-teams/<inferencing|training>/<category>/
+/research-category training 01-network-topology
 ```
 
-### Step 2: Copy the Template
+Pick a suggestion from the list, then:
+
+```text
+/write-requirement training 01-network-topology REQ-TRN-TOPO-001 "Pod scale-unit size"
+/validate-requirement teams/training/01-network-topology/REQ-TRN-TOPO-001.md
+commit and push
+```
+
+### Without Claude Code
 
 ```bash
 cp standards/requirement-template.md \
-   teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
-```
+   teams/training/01-network-topology/REQ-TRN-TOPO-001.md
 
-### Step 3: Fill It In Completely
+# Edit the file — replace every placeholder with real content
 
-The most common early mistakes are:
+python3 scripts/validate-requirement.py \
+   teams/training/01-network-topology/REQ-TRN-TOPO-001.md
 
-- leaving placeholder text in the file
-- writing more than one requirement in the statement
-- using vendor names in the requirement statement
-- forgetting quantitative thresholds or units
-- forgetting dependencies and references
-
-### Step 4: Validate
-
-```bash
-python3 scripts/validate-requirement.py teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
-```
-
-### Step 5: Commit and Push
-
-```bash
-git add teams/training/09-rdma-transport/REQ-TRN-RDMA-002.md
-git commit -m "Add RDMA latency requirement for training fabric"
+git add teams/training/01-network-topology/REQ-TRN-TOPO-001.md
+git commit -m "Add pod scale-unit requirement"
 git push
 ```
 
-## How LLMs Fit In
+## Step 5: Understand the Project Design
 
-LLMs are optional, but strongly useful for drafting, reviewing, and normalizing
-requirements when used carefully.
+Once you have your first requirement committed, read these to understand why the
+project works the way it does:
 
-Use them to:
+| Guide | What It Explains |
+|-------|-----------------|
+| [WHY-REQUIREMENTS-AS-SEPARATE-FILES.md](./WHY-REQUIREMENTS-AS-SEPARATE-FILES.md) | Why one file per requirement (merge conflicts, AI context, validation, PDF) |
+| [WHY-CLAUDE-CODE.md](./WHY-CLAUDE-CODE.md) | The research-write-validate cycle and the three slash commands |
+| [WHY-PYTHON.md](./WHY-PYTHON.md) | What the Python scripts do and when to run them |
 
-- draft from the template
-- review against the quality gate
-- tighten language and thresholds
-- compare related requirements for gaps or contradictions
+## What Happens Next
 
-Do not use them to:
+After your first requirement is committed, switch to
+[CONTRIBUTING.md](../CONTRIBUTING.md) for the repeatable workflow. The cycle is:
 
-- invent standards references
-- invent vendor claims
-- skip your own review
-- replace validation or peer review
+1. `git pull`
+2. Research your category
+3. Write a requirement
+4. Validate it
+5. Commit and push
+6. Repeat
 
-The full process is documented in `guides/LLM-WORKFLOW.md`.
+## Repository Layout
 
-## Cross-Team Coordination
-
-Some assumptions must line up across both teams, especially:
-
-- topology and scale-unit design
-- shared cabling and optics
-- resilience model
-- external connectivity
-- performance testing methods
-
-Use `guides/CROSS-TEAM-COORDINATION.md` when your category touches shared
-infrastructure or shared evaluation criteria.
-
-## Definition of Done
-
-A requirement is ready for final review when:
-
-- the file passes `validate-requirement.py`
-- the statement is atomic, measurable, and vendor-neutral
-- the rationale ties back to inferencing or training outcomes
-- dependencies and references are explicit
-- the requirement does not contradict related work
-- the author could defend the thresholds in a vendor Q&A
-
-The package is ready for submission when:
-
-- the full repository passes `python3 scripts/build-package.py --validate-only`
-- category coverage is balanced across teams
-- shared assumptions are aligned
-- the built package reads consistently across authors
-
-## Common Commands
-
-```bash
-# Validate one file
-python3 scripts/validate-requirement.py <file>
-
-# Validate the full package
-python3 scripts/build-package.py --validate-only
-
-# Build output artifacts
-python3 scripts/build-package.py
-
-# Show progress by team/category
-python3 scripts/progress-dashboard.py
 ```
+requirements/
+├── CONTRIBUTING.md         Day-to-day workflow
+├── TOPICS.md               Student category assignments
+├── TLDR.md                 Shortest possible reference
+├── guides/                 Setup and workflow guides
+├── standards/              Template, style guide, glossary
+├── research/               Technical background and topic briefs
+├── teams/
+│   ├── inferencing/        Inferencing team requirements
+│   └── training/           Training team requirements
+├── scripts/                Validation, build, and progress tools
+├── examples/               Example outputs including PDF
+└── output/                 Generated files (gitignored)
+```
+
+## 20 Requirement Categories
+
+Both teams share the same category structure:
+
+| # | Category | Code | Focus |
+|---|----------|------|-------|
+| 01 | Network Topology | TOPO | Architecture, pods, rails, scale units |
+| 02 | GPU Interconnect | GPU | Backend GPU-to-GPU communication |
+| 03 | Spine-Leaf Architecture | SL | Tiering, fan-out, super-spine |
+| 04 | Switching Fabric | SF | Forwarding, latency, port density |
+| 05 | Routing Protocols | RT | Underlay and overlay control plane |
+| 06 | Load Balancing | LB | ECMP, adaptive routing |
+| 07 | Quality of Service | QOS | Traffic classes, prioritization |
+| 08 | Congestion Management | CG | ECN, PFC, buffer management |
+| 09 | RDMA Transport | RDMA | Lossless transport behavior |
+| 10 | Network Security | SEC | Segmentation, access control |
+| 11 | Out-of-Band Management | OOB | Dedicated management access |
+| 12 | Monitoring and Telemetry | MON | Observability, alerting |
+| 13 | Cabling and Optics | CAB | Optics, media, reach |
+| 14 | Power and Cooling | PWR | Equipment power and thermal |
+| 15 | High Availability | HA | Resilience, redundancy |
+| 16 | Network Automation | AUTO | Provisioning, IaC |
+| 17 | IP Addressing | IP | Addressing, subnetting, IPAM |
+| 18 | Storage Networking | STOR | Checkpoint, model, storage traffic |
+| 19 | External Connectivity | EXT | WAN, DCI, internet |
+| 20 | Performance Testing | PERF | Acceptance testing, benchmarks |
 
 ## Where to Get Help
 
-- Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
-- Why Git -> [guides/WHY-GIT.md](./WHY-GIT.md)
-- Git commands -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
-- Text editors on Ubuntu -> [guides/EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md)
-- Why Python and script overview -> [guides/WHY-PYTHON.md](./WHY-PYTHON.md)
-- Python installation -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
-- Node.js installation -> [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md)
-- Claude Code setup -> [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md)
-- Why Claude Code and slash commands -> [guides/WHY-CLAUDE-CODE.md](./WHY-CLAUDE-CODE.md)
-- Why separate files -> [guides/WHY-REQUIREMENTS-AS-SEPARATE-FILES.md](./WHY-REQUIREMENTS-AS-SEPARATE-FILES.md)
-- Compiling the PDF -> [guides/LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md)
-- Script documentation -> [scripts/README.md](../scripts/README.md)
-- Style or terminology questions -> [standards/writing-style-guide.md](../standards/writing-style-guide.md)
-- Template questions -> [standards/requirement-template.md](../standards/requirement-template.md)
-- LLM usage -> [guides/LLM-WORKFLOW.md](./LLM-WORKFLOW.md)
-- Working without an LLM -> [guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md)
-- Category ownership -> [guides/CATEGORY-ASSIGNMENTS.md](./CATEGORY-ASSIGNMENTS.md)
-- Cross-team overlap -> `guides/CROSS-TEAM-COORDINATION.md`
-- Common student questions -> `guides/FAQ.md`
+| Topic | Guide |
+|-------|-------|
+| Day-to-day workflow | [CONTRIBUTING.md](../CONTRIBUTING.md) |
+| Git commands | [GIT-QUICKSTART.md](./GIT-QUICKSTART.md) |
+| Text editors | [EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md) |
+| Python setup | [PYTHON-SETUP.md](./PYTHON-SETUP.md) |
+| Node.js setup | [NODEJS-SETUP.md](./NODEJS-SETUP.md) |
+| Claude Code | [CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) |
+| Claude Code workflow | [WHY-CLAUDE-CODE.md](./WHY-CLAUDE-CODE.md) |
+| Full LLM workflow | [LLM-WORKFLOW.md](./LLM-WORKFLOW.md) |
+| Working without an LLM | [WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md) |
+| Writing rules | [writing-style-guide.md](../standards/writing-style-guide.md) |
+| Requirement template | [requirement-template.md](../standards/requirement-template.md) |
+| Compiling the PDF | [LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md) |
+| Script documentation | [scripts/README.md](../scripts/README.md) |
+| Common questions | [FAQ.md](./FAQ.md) |
