@@ -62,6 +62,7 @@ Goal:
 
 Read and follow these setup guides in order:
 
+- [guides/WHY-GIT.md](./WHY-GIT.md) — why we use Git and what the key concepts mean
 - [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) — clone the repo and configure Git
 - [guides/WHY-PYTHON.md](./WHY-PYTHON.md) — why we need Python and what the scripts do
 - [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md) — install Python 3.12 for validation scripts
@@ -323,7 +324,8 @@ python3 scripts/progress-dashboard.py
 ## Where to Get Help
 
 - Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
-- Git problems -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
+- Why Git -> [guides/WHY-GIT.md](./WHY-GIT.md)
+- Git commands -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
 - Why Python and script overview -> [guides/WHY-PYTHON.md](./WHY-PYTHON.md)
 - Python installation -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
 - Node.js installation -> [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md)
