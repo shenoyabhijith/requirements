@@ -155,17 +155,6 @@ Confirm that:
 - [ ] Dependencies and references are populated or marked `None`
 - [ ] The validation script passes
 
-## Coordinate Across Teams When
-
-- Topology assumptions change
-- Shared physical plant or optics are affected
-- Redundancy or failure-domain assumptions change
-- External connectivity is involved
-- Acceptance testing methods need to align
-
-Use [guides/CROSS-TEAM-COORDINATION.md](./guides/CROSS-TEAM-COORDINATION.md)
-when a requirement touches both teams.
-
 ## If Something Goes Wrong
 
 - If `git push` is rejected, run `git pull --rebase` and try again
