@@ -63,6 +63,7 @@ Goal:
 Read and follow these setup guides in order:
 
 - [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) — clone the repo and configure Git
+- [guides/WHY-PYTHON.md](./WHY-PYTHON.md) — why we need Python and what the scripts do
 - [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md) — install Python 3.12 for validation scripts
 - [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md) — install Node.js 22 (required for Claude Code)
 - [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) — set up an Anthropic account and install Claude Code
@@ -311,7 +312,8 @@ python3 scripts/progress-dashboard.py
 
 - Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
 - Git problems -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
-- Python or script issues -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
+- Why Python and script overview -> [guides/WHY-PYTHON.md](./WHY-PYTHON.md)
+- Python installation -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
 - Node.js installation -> [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md)
 - Claude Code setup -> [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md)
 - Compiling the PDF -> [guides/LATEX-PDF-SETUP.md](./LATEX-PDF-SETUP.md)
