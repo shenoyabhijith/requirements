@@ -73,6 +73,7 @@ Read and follow these setup guides in order:
 
 - [guides/WHY-GIT.md](./WHY-GIT.md) — why we use Git and what the key concepts mean
 - [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md) — clone the repo and configure Git
+- [guides/EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md) — set up a text editor (VS Code, nano, or vim)
 - [guides/WHY-PYTHON.md](./WHY-PYTHON.md) — why we need Python and what the scripts do
 - [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md) — install Python 3.12 for validation scripts
 - [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md) — install Node.js 22 (required for Claude Code)
@@ -337,6 +338,7 @@ python3 scripts/progress-dashboard.py
 - Day-to-day contribution workflow -> [CONTRIBUTING.md](../CONTRIBUTING.md)
 - Why Git -> [guides/WHY-GIT.md](./WHY-GIT.md)
 - Git commands -> [guides/GIT-QUICKSTART.md](./GIT-QUICKSTART.md)
+- Text editors on Ubuntu -> [guides/EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md)
 - Why Python and script overview -> [guides/WHY-PYTHON.md](./WHY-PYTHON.md)
 - Python installation -> [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md)
 - Node.js installation -> [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md)

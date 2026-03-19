@@ -122,31 +122,9 @@ source ~/.bashrc
 From now on, every new terminal session will activate the venv automatically. Your
 prompt will show `(.venv)` to confirm it is active.
 
-To remove this later, edit `~/.bashrc` and delete the lines you added.
+To remove this later, open `~/.bashrc` in a text editor and delete the lines you
+added. See [EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md) if you need
+help editing files.
 
 If you did not create a venv, the scripts will work with your system Python
 directly — no activation step needed.
-
-## Common Problems
-
-**`python3: command not found`**
-Install Python: `sudo apt install -y python3.12`
-
-**`No module named venv`**
-Install the venv package: `sudo apt install -y python3.12-venv`
-
-**`python3 --version` shows an older version (not 3.12)**
-Use `python3.12` explicitly, or set up an alias:
-
-```bash
-echo 'alias python3=python3.12' >> ~/.bashrc
-source ~/.bashrc
-```
-
-**Scripts fail with `ModuleNotFoundError`**
-Make sure you are running from the repository root (`~/repo/requirements`), not
-from inside `scripts/`. The scripts use relative paths to find project files.
-
-**`Permission denied` when running `sudo apt install`**
-You need administrator access. If you are in WSL, your user should have sudo
-permissions by default. If not, ask the instructor.
