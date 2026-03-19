@@ -31,6 +31,10 @@ The final deliverable is a professional requirements package that:
 - covers both inferencing and distributed training needs
 - reads like one document, not 8 independent student submissions
 
+See the [example PDF](../examples/requirements-package.pdf) for what the assembled
+package looks like today. This is generated automatically from the individual
+requirement files by `python3 scripts/build-package.py`.
+
 ## Two Teams, One Package
 
 | Team | Focus | Directory |
