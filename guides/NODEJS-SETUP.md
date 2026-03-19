@@ -4,95 +4,62 @@ You need Node.js in this repository because **Claude Code** (the recommended AI
 assistant for this project) is distributed as an npm package. If you are not using
 Claude Code, you can skip this guide.
 
-This guide includes setup directions for:
-
-- Windows
-- macOS
-- Linux / WSL
-
-## What Version To Use
-
-Use **Node.js 22 LTS** or later. Check your version:
+## Check If Node.js Is Already Installed
 
 ```bash
 node --version
 ```
 
-If Node.js is missing or the version is below 18, follow the setup steps for your
-platform below.
+If you see `v22.x.x` or later, skip to [Verify](#verify). Otherwise, follow the
+setup steps below.
 
-## Official Resources
+## Ubuntu 24.04 (WSL or VMware)
 
-- [Node.js Downloads](https://nodejs.org/en/download) — official installers for all platforms
-- [nvm (Node Version Manager)](https://github.com/nvm-sh/nvm) — manage multiple Node.js versions on macOS/Linux/WSL
-- [nvm-windows](https://github.com/coreybutler/nvm-windows) — nvm equivalent for Windows
-- [Homebrew node formula](https://formulae.brew.sh/formula/node) — macOS Homebrew package
+Most students will use this method. Pick one of the two options.
 
-## Windows
+### Option A: nvm (Recommended)
 
-### Option A: Official Installer
+[nvm](https://github.com/nvm-sh/nvm) installs Node.js in your home directory, so
+you never need `sudo` for npm commands. This avoids permission issues when
+installing Claude Code.
 
-1. Download Node.js 22 LTS from [nodejs.org/en/download](https://nodejs.org/en/download).
-2. Run the installer. Check **Add to PATH** during installation.
-3. Open a new terminal and verify:
+```bash
+# Install nvm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
 
-```powershell
+# Reload your shell
+source ~/.bashrc
+
+# Install Node.js 22 LTS
+nvm install 22
+
+# Verify
 node --version
 npm --version
 ```
 
-### Option B: nvm-windows
+### Option B: NodeSource
 
-If you need to manage multiple Node.js versions:
-
-1. Download and install [nvm-windows](https://github.com/coreybutler/nvm-windows/releases).
-2. Open a new terminal:
-
-```powershell
-nvm install 22
-nvm use 22
-node --version
-```
-
-## macOS
-
-### Option A: Homebrew
-
-```bash
-brew install node@22
-node --version
-```
-
-If you do not use Homebrew, download the installer from
-[nodejs.org/en/download](https://nodejs.org/en/download).
-
-### Option B: nvm
-
-```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
-source ~/.bashrc   # or ~/.zshrc on macOS
-nvm install 22
-node --version
-```
-
-## Linux / WSL
-
-### Option A: NodeSource
+If you prefer a system-wide install:
 
 ```bash
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt install -y nodejs
 node --version
+npm --version
 ```
 
-### Option B: nvm
+## macOS
 
 ```bash
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
-source ~/.bashrc
-nvm install 22
-node --version
+# Homebrew
+brew install node@22
+
+# Or use nvm (same steps as Ubuntu above)
 ```
+
+If you do not use Homebrew, download the installer from
+[nodejs.org/en/download](https://nodejs.org/en/download).
 
 ## Verify
 
@@ -103,14 +70,28 @@ node --version    # should be 22.x or later
 npm --version     # should be 10.x or later
 ```
 
+If both commands produce version numbers, you are ready to install Claude Code.
+See [CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) for the next step.
+
+## Official Resources
+
+- [Node.js Downloads](https://nodejs.org/en/download) — official installers
+- [nvm (Node Version Manager)](https://github.com/nvm-sh/nvm) — recommended for Ubuntu/WSL
+- [Homebrew node formula](https://formulae.brew.sh/formula/node) — macOS
+
 ## Common Problems
 
 **`node: command not found` after installing**
-Close and reopen your terminal. The PATH update requires a new shell session.
+Close and reopen your terminal. The PATH update requires a new shell session. If
+you used nvm, run `source ~/.bashrc` first.
 
 **Permission errors with `npm install -g`**
-On macOS/Linux, either use nvm (which installs to your home directory) or fix npm
-permissions per the [npm docs](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally).
+Use nvm instead of the system install. nvm installs to your home directory, so
+`npm install -g` works without `sudo`.
+
+**`nvm: command not found`**
+Run `source ~/.bashrc` (or `source ~/.zshrc` on macOS) after installing nvm. If
+still missing, check that the nvm install script added lines to your shell config.
 
 **Multiple Node.js versions conflicting**
-Use nvm to switch between versions: `nvm use 22`.
+Use nvm to switch: `nvm use 22`.
