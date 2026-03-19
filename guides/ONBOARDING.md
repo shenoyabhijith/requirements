@@ -77,6 +77,7 @@ Read and follow these setup guides in order:
 - [guides/PYTHON-SETUP.md](./PYTHON-SETUP.md) — install Python 3.12 for validation scripts
 - [guides/NODEJS-SETUP.md](./NODEJS-SETUP.md) — install Node.js 22 (required for Claude Code)
 - [guides/CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) — set up an Anthropic account and install Claude Code
+- [guides/WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md](./WHAT-IF-I-DONT-WANT-TO-USE-AN-LLM.md) — alternative workflow if you prefer not to use AI tools
 
 Goal:
 
