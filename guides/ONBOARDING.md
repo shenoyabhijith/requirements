@@ -12,13 +12,6 @@ one team, not eight individual students.
 
 This is the **one-time orientation guide** for the project.
 
-Use `ONBOARDING.md` when you are new to the repository and need to understand:
-
-- what the project is
-- how the repository is organized
-- how the teams fit together
-- what the first-day setup steps are
-
 After you finish the initial setup and understand the project structure, switch to
 [CONTRIBUTING.md](../CONTRIBUTING.md) for the **repeatable workflow** you should
 follow every time you create, edit, validate, commit, or push requirements.
