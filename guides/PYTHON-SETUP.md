@@ -102,6 +102,28 @@ cd ~/repo/requirements
 source .venv/bin/activate
 ```
 
+### Auto-Activate the venv in Your Shell (Optional)
+
+If you want the venv to activate automatically every time you open a terminal, add
+it to your `~/.bashrc`:
+
+```bash
+echo '' >> ~/.bashrc
+echo '# Auto-activate Python venv for requirements project' >> ~/.bashrc
+echo 'if [ -d "$HOME/repo/requirements/.venv" ]; then source "$HOME/repo/requirements/.venv/bin/activate"; fi' >> ~/.bashrc
+```
+
+Then reload your shell:
+
+```bash
+source ~/.bashrc
+```
+
+From now on, every new terminal session will activate the venv automatically. Your
+prompt will show `(.venv)` to confirm it is active.
+
+To remove this later, edit `~/.bashrc` and delete the lines you added.
+
 If you did not create a venv, the scripts will work with your system Python
 directly — no activation step needed.
 
