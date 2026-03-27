@@ -6,20 +6,19 @@ teams. Write requirements in `teams/inferencing/<category>/` and
 
 ## Assignments
 
-### Student 1: Fabric Architecture & Availability
+### ahosmer: Fabric Architecture
 
 | # | Category | Code |
 |---|----------|------|
 | 01 | Network Topology | TOPO |
 | 03 | Spine-Leaf Architecture | SL |
-| 15 | High Availability | HA |
 
-Topology choices define failure domains and redundancy boundaries, making HA a
-natural companion. Start with topology decisions since they constrain everything else.
+Topology choices define failure domains and redundancy boundaries. Start with
+topology decisions since they constrain everything else.
 
 ---
 
-### Student 2: Switching & GPU Interconnect
+### bdunlap: Switching & GPU Interconnect
 
 | # | Category | Code |
 |---|----------|------|
@@ -31,32 +30,31 @@ directly determine GPU-to-GPU bandwidth and latency.
 
 ---
 
-### Student 3: RDMA & Storage Transport
-
-| # | Category | Code |
-|---|----------|------|
-| 09 | RDMA Transport | RDMA |
-| 18 | Storage Networking | STOR |
-
-Both categories deal with specialized transport protocols — lossless RDMA for
-collective operations and storage I/O paths. PFC, ECN, and MTU settings affect both.
-
----
-
-### Student 4: Routing & Load Balancing
+### bgreenlee: Routing & IP Addressing
 
 | # | Category | Code |
 |---|----------|------|
 | 05 | Routing Protocols | RT |
-| 06 | Load Balancing | LB |
 | 17 | IP Addressing | IP |
 
-BGP underlay design, ECMP and adaptive routing, and address planning are tightly
-integrated. Routing decisions directly determine load balancing behavior.
+BGP underlay design and address planning are tightly integrated. Routing decisions
+drive the addressing scheme and vice versa.
 
 ---
 
-### Student 5: Traffic Engineering
+### daveperez: Load Balancing & High Availability
+
+| # | Category | Code |
+|---|----------|------|
+| 06 | Load Balancing | LB |
+| 15 | High Availability | HA |
+
+ECMP, adaptive routing, and redundancy design are tightly coupled — load balancing
+behavior depends on HA topology and failover strategy.
+
+---
+
+### ddauphin: Traffic Engineering
 
 | # | Category | Code |
 |---|----------|------|
@@ -69,7 +67,19 @@ and have many requirements to write.
 
 ---
 
-### Student 6: Security & Management
+### hsreereddi: RDMA & Storage Transport
+
+| # | Category | Code |
+|---|----------|------|
+| 09 | RDMA Transport | RDMA |
+| 18 | Storage Networking | STOR |
+
+Both categories deal with specialized transport protocols — lossless RDMA for
+collective operations and storage I/O paths. PFC, ECN, and MTU settings affect both.
+
+---
+
+### jesus: Security & Management
 
 | # | Category | Code |
 |---|----------|------|
@@ -81,31 +91,51 @@ encryption, and management plane isolation share common concerns.
 
 ---
 
-### Student 7: Automation, Monitoring & Testing
+### kvaddempudi: Monitoring & Automation
 
 | # | Category | Code |
 |---|----------|------|
 | 12 | Monitoring and Telemetry | MON |
 | 16 | Network Automation | AUTO |
-| 20 | Performance Testing | PERF |
 
 The operations lifecycle — automation deploys and configures, telemetry provides
-visibility, and performance testing validates the result. These categories
-cross-reference each other heavily.
+visibility. These categories cross-reference each other heavily.
 
 ---
 
-### Student 8: Physical Infrastructure & External Connectivity
+### mikemartin: Physical Infrastructure
 
 | # | Category | Code |
 |---|----------|------|
 | 13 | Cabling and Optics | CAB |
 | 14 | Power and Cooling | PWR |
+
+The physical layer — cabling runs, optics budgets, power/cooling constraints, and
+facility integration share concerns around physical space and distance limits.
+
+---
+
+### qcheema: External Connectivity
+
+| # | Category | Code |
+|---|----------|------|
 | 19 | External Connectivity | EXT |
 
-The physical layer and the boundary to the outside world — cabling runs, optics
-budgets, power/cooling constraints, and WAN/peering connectivity. These categories
-share concerns around physical space, distance limits, and facility integration.
+The boundary to the outside world — WAN, peering, and upstream connectivity. This is
+a standalone category with significant depth covering border routing, firewall
+integration, and multi-site interconnection.
+
+---
+
+### roberthall: Performance Testing
+
+| # | Category | Code |
+|---|----------|------|
+| 20 | Performance Testing | PERF |
+
+Validating that the network meets design targets — benchmark methodology, acceptance
+criteria, and regression testing. Standalone category with significant depth covering
+throughput, latency, and convergence testing.
 
 ---
 
@@ -113,14 +143,17 @@ share concerns around physical space, distance limits, and facility integration.
 
 | Student | Focus Area | Categories | Count |
 |---------|-----------|-----------|-------|
-| Student 1 | Fabric Architecture & Availability | 01, 03, 15 | 3 |
-| Student 2 | Switching & GPU Interconnect | 02, 04 | 2 |
-| Student 3 | RDMA & Storage Transport | 09, 18 | 2 |
-| Student 4 | Routing & Load Balancing | 05, 06, 17 | 3 |
-| Student 5 | Traffic Engineering | 07, 08 | 2 |
-| Student 6 | Security & Management | 10, 11 | 2 |
-| Student 7 | Automation, Monitoring & Testing | 12, 16, 20 | 3 |
-| Student 8 | Physical Infrastructure & External | 13, 14, 19 | 3 |
+| ahosmer | Fabric Architecture | 01, 03 | 2 |
+| bdunlap | Switching & GPU Interconnect | 02, 04 | 2 |
+| bgreenlee | Routing & IP Addressing | 05, 17 | 2 |
+| daveperez | Load Balancing & High Availability | 06, 15 | 2 |
+| ddauphin | Traffic Engineering | 07, 08 | 2 |
+| hsreereddi | RDMA & Storage Transport | 09, 18 | 2 |
+| jesus | Security & Management | 10, 11 | 2 |
+| kvaddempudi | Monitoring & Automation | 12, 16 | 2 |
+| mikemartin | Physical Infrastructure | 13, 14 | 2 |
+| qcheema | External Connectivity | 19 | 1 |
+| roberthall | Performance Testing | 20 | 1 |
 | **Total** | | **All 20 categories** | **20** |
 
 Each student writes requirements for their categories in both `teams/inferencing/`
