@@ -77,18 +77,64 @@ This installs the Apple Command Line Tools, which include Git. Verify with:
 git --version
 ```
 
-### 2. Clone the Repository
+### 2. Set Up SSH Authentication
+
+GitHub requires authentication to push changes. SSH keys are the simplest method —
+you set them up once and never enter a password for Git operations.
+
+#### Generate an SSH Key
 
 ```bash
-git clone <repository-url>
+ssh-keygen -t ed25519 -C "yourname@mail.smu.edu"
+```
+
+Press Enter to accept the default file location. You can leave the passphrase empty
+or set one for extra security. This creates two files:
+
+- `~/.ssh/id_ed25519` — your private key (never share this)
+- `~/.ssh/id_ed25519.pub` — your public key (you will give this to GitHub)
+
+#### Add the Key to GitHub
+
+1. Copy your public key:
+
+```bash
+cat ~/.ssh/id_ed25519.pub
+```
+
+2. Select and copy the entire output line.
+3. Go to [github.com/settings/keys](https://github.com/settings/keys) in your browser.
+4. Click **New SSH key**.
+5. Give it a title (e.g., "Ubuntu VM") and paste the key into the **Key** field.
+6. Click **Add SSH key**.
+
+See [GitHub's SSH key guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+if you need more detail.
+
+#### Test the Connection
+
+```bash
+ssh -T git@github.com
+```
+
+You should see: `Hi <username>! You've successfully authenticated...`
+
+### 3. Clone the Repository
+
+Use the **SSH** URL (not HTTPS) when cloning:
+
+```bash
+mkdir -p ~/repo
+cd ~/repo
+git clone git@github.com:ltabrook/requirements.git
 cd requirements
 ```
 
-### 3. Set Your Git Identity
+### 4. Set Your Git Identity
 
 ```bash
 git config --global user.name "Your Full Name"
-git config --global user.email "yourname@smu.edu"
+git config --global user.email "yourname@mail.smu.edu"
 git config --global pull.rebase true
 ```
 

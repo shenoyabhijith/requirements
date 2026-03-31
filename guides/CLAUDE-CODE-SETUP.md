@@ -43,7 +43,35 @@ Claude Code requires Node.js 18 or later. If you do not have it, follow
 
 ## Step 3: Install Claude Code
 
-### Ubuntu / WSL
+### Ubuntu / WSL (Recommended: Install Script)
+
+The simplest method uses Anthropic's install script, which downloads a standalone
+binary to `~/.local/bin`:
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+After the script finishes, add `~/.local/bin` to your PATH if the installer did
+not do it automatically:
+
+```bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+```
+
+Verify:
+
+```bash
+claude --version
+```
+
+**Note:** On a fresh Ubuntu 24.04 install, `curl` may not be present. Install it
+first with `sudo apt install -y curl`.
+
+### Ubuntu / WSL (Alternative: npm)
+
+If you prefer installing via npm:
 
 ```bash
 npm install -g @anthropic-ai/claude-code
@@ -53,10 +81,13 @@ claude --version
 ### macOS
 
 ```bash
-# Option A: npm
+# Option A: Install script
+curl -fsSL https://claude.ai/install.sh | bash
+
+# Option B: npm
 npm install -g @anthropic-ai/claude-code
 
-# Option B: Homebrew
+# Option C: Homebrew
 brew install claude-code
 
 # Verify
@@ -154,6 +185,9 @@ setup is complete.
 ## Updating
 
 ```bash
+# Install script (re-run it)
+curl -fsSL https://claude.ai/install.sh | bash
+
 # npm
 npm update -g @anthropic-ai/claude-code
 

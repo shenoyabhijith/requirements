@@ -86,8 +86,17 @@ nano ~/.bashrc
 
 ## vim (Advanced Terminal Editor)
 
-vim is powerful but has a steeper learning curve. It is pre-installed on most Ubuntu
-systems. Only use vim if you are already comfortable with it.
+vim is powerful but has a steeper learning curve. Only use vim if you are already
+comfortable with it.
+
+A fresh Ubuntu 24.04 install may only have `vi` (a minimal version). To get the
+full vim editor:
+
+```bash
+sudo apt install -y vim
+```
+
+Then open files with:
 
 ```bash
 vim ~/.bashrc

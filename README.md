@@ -81,7 +81,7 @@ Follow these in order on your first day:
 | Step | Guide |
 |------|-------|
 | 1 | [ONBOARDING.md](guides/ONBOARDING.md) — project overview and orientation |
-| 2 | [GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md) — Ubuntu/WSL Git setup |
+| 2 | [GIT-QUICKSTART.md](guides/GIT-QUICKSTART.md) — Ubuntu/WSL Git and SSH key setup |
 | 3 | [EDITING-FILES-ON-UBUNTU.md](guides/EDITING-FILES-ON-UBUNTU.md) — text editor setup |
 | 4 | [PYTHON-SETUP.md](guides/PYTHON-SETUP.md) — Python 3.12 for validation scripts |
 | 5 | [NODEJS-SETUP.md](guides/NODEJS-SETUP.md) — Node.js for Claude Code |

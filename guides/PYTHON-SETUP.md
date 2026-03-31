@@ -14,7 +14,7 @@ Ubuntu 24.04 ships with Python 3.12 pre-installed. Check first:
 python3 --version
 ```
 
-If you see `Python 3.12.x`, skip to [Create a Virtual Environment](#create-a-virtual-environment-optional-but-recommended).
+If you see `Python 3.12.x`, skip to [Install the venv Package](#install-the-venv-package).
 
 ## Install Python 3.12
 
@@ -23,6 +23,19 @@ If Python 3.12 is missing or you only have an older version:
 ```bash
 sudo apt update
 sudo apt install -y python3.12 python3.12-venv
+```
+
+Then skip to [Create a Virtual Environment](#create-a-virtual-environment-optional-but-recommended).
+
+## Install the venv Package
+
+Even when Python 3.12 is already installed (the default on Ubuntu 24.04), the
+`python3.12-venv` package is **not** included. Without it, `python3 -m venv` will
+fail. Install it now:
+
+```bash
+sudo apt update
+sudo apt install -y python3.12-venv
 ```
 
 Verify:

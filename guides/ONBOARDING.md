@@ -35,10 +35,10 @@ You will work in Ubuntu 24.04 (via WSL or VMware). Follow these guides in order:
 | Guide | What You Will Do |
 |-------|-----------------|
 | [WHY-GIT.md](./WHY-GIT.md) | Understand why we use version control |
-| [GIT-QUICKSTART.md](./GIT-QUICKSTART.md) | Install Git, clone the repo, configure your identity |
+| [GIT-QUICKSTART.md](./GIT-QUICKSTART.md) | Install Git, set up SSH keys, clone the repo, configure your identity |
 | [EDITING-FILES-ON-UBUNTU.md](./EDITING-FILES-ON-UBUNTU.md) | Set up VS Code, nano, or another text editor |
 | [PYTHON-SETUP.md](./PYTHON-SETUP.md) | Install Python 3.12 for the validation scripts |
-| [NODEJS-SETUP.md](./NODEJS-SETUP.md) | Install Node.js 22 (required for Claude Code) |
+| [NODEJS-SETUP.md](./NODEJS-SETUP.md) | Install Node.js 22+ (required for Claude Code) |
 | [CLAUDE-CODE-SETUP.md](./CLAUDE-CODE-SETUP.md) | Create an Anthropic Pro account and install Claude Code |
 
 If you prefer not to use AI tools, see

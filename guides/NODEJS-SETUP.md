@@ -17,6 +17,16 @@ setup steps below.
 
 Most students will use this method. Pick one of the two options.
 
+### Prerequisites
+
+The install commands below use `curl`. On a fresh Ubuntu 24.04 install, curl may
+not be present. Install it first:
+
+```bash
+sudo apt update
+sudo apt install -y curl
+```
+
 ### Option A: nvm (Recommended)
 
 [nvm](https://github.com/nvm-sh/nvm) installs Node.js in your home directory, so
