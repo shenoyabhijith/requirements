@@ -132,13 +132,17 @@ cd requirements
 
 ### 4. Set Your Git Identity
 
+**You must do this before you can commit.** If you skip this step, Git will reject
+your commits with `Author identity unknown` and `unable to auto-detect email address`.
+
 ```bash
 git config --global user.name "Your Full Name"
 git config --global user.email "yourname@mail.smu.edu"
 git config --global pull.rebase true
 ```
 
-That last line makes `git pull` behave the way this repository expects.
+Use your real name and your SMU email address. The last line makes `git pull` behave
+the way this repository expects.
 
 ## The Commands You Will Use Most
 
