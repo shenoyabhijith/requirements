@@ -37,7 +37,7 @@ When training, storage, management, and external domains share overlapping addre
 ## Dependencies
 
 - REQ-TRN-IP-001
-- REQ-TRN-IP-006
+- REQ-TRN-IP-001
 
 ## References
 
