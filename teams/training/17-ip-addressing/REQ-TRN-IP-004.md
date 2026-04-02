@@ -16,7 +16,7 @@ At 20,000 to 30,000 GPU scale, manual or spreadsheet-based address management le
 
 - **Domain:** IP Addressing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

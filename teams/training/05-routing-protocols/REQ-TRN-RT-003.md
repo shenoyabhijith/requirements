@@ -16,7 +16,7 @@ Training jobs execute collective operations continuously across thousands of GPU
 
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

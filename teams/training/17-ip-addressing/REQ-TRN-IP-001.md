@@ -16,7 +16,7 @@ Distributed training jobs span thousands of GPU compute nodes across hundreds of
 
 - **Domain:** IP Addressing
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

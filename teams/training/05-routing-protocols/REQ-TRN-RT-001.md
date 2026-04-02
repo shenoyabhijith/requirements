@@ -16,7 +16,7 @@ Distributed training jobs rely on lossless collective operations (all-reduce, al
 
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

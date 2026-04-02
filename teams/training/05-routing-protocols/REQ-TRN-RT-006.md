@@ -16,7 +16,7 @@ At 30,000-GPU scale with per-device ASN assignment and potential growth to 60,00
 
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

@@ -16,7 +16,7 @@ A 20,000 to 30,000 GPU training fabric uses a mix of protocols and services with
 
 - **Domain:** IP Addressing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

@@ -16,7 +16,7 @@ AI training workloads grow rapidly as models increase in parameter count and org
 
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

@@ -16,7 +16,7 @@ Training clusters frequently scale up as new GPU compute nodes and racks are add
 
 - **Domain:** IP Addressing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

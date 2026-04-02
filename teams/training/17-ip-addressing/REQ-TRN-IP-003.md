@@ -16,7 +16,7 @@ Inconsistent subnet sizing across hundreds of racks leads to address waste, frag
 
 - **Domain:** IP Addressing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 

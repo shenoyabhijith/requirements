@@ -16,7 +16,7 @@ When training, storage, management, and external domains share overlapping addre
 
 - **Domain:** IP Addressing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both
 
 ## Technical Parameters
 
