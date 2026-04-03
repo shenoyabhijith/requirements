@@ -2,15 +2,30 @@
 
 ## Title
 
-[Concise title that describes one capability or constraint, e.g., Fabric Telemetry Export Interval]
+Bandwidth Requirements - North South (External)
 
 ## Requirement Statement
 
-The network infrastructure **SHALL** [state one atomic requirement in vendor-neutral terms, with a measurable threshold or condition; e.g., export queue occupancy, ECN mark rate, packet discard count, and interface utilization metrics for all leaf and spine ports at intervals of 5 seconds or less].
+The external (north-south) network shall provide high-bandwidth, low-latency, and highly available connectivity between the AI data center and:
+
+End users (internet/API traffic)
+Other data centers / regions
+Cloud storage and data sources
+Peering and transit providers
 
 ## Rationale
 
-[Explain why this requirement matters for inferencing, training, or both. Use 2-3 sentences that connect the requirement to workload outcomes such as latency, throughput, GPU utilization, resiliency, or job completion time. Example: Timely telemetry helps operators detect congestion, packet loss, and hot spots before they reduce application throughput or increase latency. In large inferencing and training environments, delayed visibility can hide issues that lower GPU utilization and slow incident response.]
+Hyperscale AI Data Center
+GPUs: 10,000–100,000+
+External bandwidth:
+1–10+ Tbps
+
+Example (realistic modern AI provider):
+
+Inference-heavy workload:
+2–5 Tbps outbound
+Training-heavy workload:
+0.5–2 Tbps mixed ingress/egress
 
 ## Category
 
