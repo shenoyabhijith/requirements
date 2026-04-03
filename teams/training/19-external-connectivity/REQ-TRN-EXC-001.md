@@ -1,4 +1,4 @@
-# Requirement: [REQ-TRN-EXC-001.md]
+# Requirement: REQ-TRN-EXC-001.md
 
 ## Title
 
