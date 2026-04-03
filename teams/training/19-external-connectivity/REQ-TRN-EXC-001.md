@@ -1,4 +1,4 @@
-# Requirement: [REQ-ID, e.g., REQ-INF-MON-002]
+# Requirement: [REQ-TRN-EXC-001.md]
 
 ## Title
 
