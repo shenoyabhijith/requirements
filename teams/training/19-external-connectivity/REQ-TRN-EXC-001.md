@@ -37,7 +37,9 @@ Training-heavy workload:
 ## Category
 
 Domain: External Connectivity
+
 Priority: Critical
+
 Applicability: Training
 
 ## Technical Parameters
