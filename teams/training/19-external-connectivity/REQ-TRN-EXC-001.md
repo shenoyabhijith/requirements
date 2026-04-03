@@ -6,7 +6,8 @@ Bandwidth Requirements - North South (External)
 
 ## Requirement Statement
 
-The external (north-south) network shall provide high-bandwidth, low-latency, and highly available connectivity between the AI data center and:
+The external (north-south) network shall provide high-bandwidth, low-latency, 
+and highly available connectivity between the AI data center and:
 
 End users (internet/API traffic)
 Other data centers / regions
