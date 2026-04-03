@@ -36,9 +36,9 @@ Training-heavy workload:
 
 ## Category
 
-- **Domain:** [Network Topology | GPU Interconnect | Spine-Leaf Architecture | Switching Fabric | Routing Protocols | Load Balancing | Quality of Service | Congestion Management | RDMA Transport | Network Security | Out-of-Band Management | Monitoring and Telemetry | Cabling and Optics | Power and Cooling | High Availability | Network Automation | IP Addressing | Storage Networking | External Connectivity | Performance Testing; e.g., Monitoring and Telemetry]
-- **Priority:** [Critical | High | Medium | Low; e.g., High]
-- **Applicability:** [Inferencing | Training | Both; e.g., Both]
+Domain: External Connectivity
+Priority: Critical
+Applicability: Training
 
 ## Technical Parameters
 
