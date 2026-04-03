@@ -27,8 +27,11 @@ External bandwidth:
 Example (realistic modern AI provider):
 
 Inference-heavy workload:
+
 2–5 Tbps outbound
+
 Training-heavy workload:
+
 0.5–2 Tbps mixed ingress/egress
 
 ## Category
