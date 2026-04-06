@@ -33,6 +33,7 @@ Start with these topic briefs for technical background:
 - [streaming-telemetry.md](../../../research/topics/streaming-telemetry.md) — gNMI, OpenConfig, sampling intervals
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — congestion telemetry for proof
 - [performance-testing-acceptance.md](../../../research/topics/performance-testing-acceptance.md) — monitoring for acceptance validation
+- [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer utilization metrics, FEC statistics, and ECMP health telemetry
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 

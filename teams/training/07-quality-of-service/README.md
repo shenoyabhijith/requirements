@@ -33,6 +33,7 @@ Start with these topic briefs for technical background:
 - [qos-traffic-classification.md](../../../research/topics/qos-traffic-classification.md) — DSCP mapping, scheduling, PFC scope
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC, ECN, queue isolation
 - [storage-networking-checkpoints.md](../../../research/topics/storage-networking-checkpoints.md) — storage traffic classification
+- [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — DSCP/queue mapping for RoCEv2, DCQCN offload interaction with QoS
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 

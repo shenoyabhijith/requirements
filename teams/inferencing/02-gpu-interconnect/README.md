@@ -9,12 +9,75 @@ The backend network that carries GPU-to-GPU traffic across compute nodes.
 ## Team-Specific Focus
 
 Focus on model-serving and model-parallel traffic between GPU compute nodes.
+Inferencing requirements emphasize **tail-latency predictability** and **per-request
+isolation** over raw aggregate throughput. Model-parallel inference (tensor parallelism
+within a node, pipeline parallelism across nodes) requires consistent per-GPU bandwidth
+without contention from other workloads.
+
+## Key Design Themes
+
+### Per-GPU Bandwidth and NIC Architecture
+
+Current-generation GPU compute nodes (e.g., NVIDIA DGX H100) provide 10 NICs per
+system — 8 backend NICs at 400 Gbps (one per GPU) plus 2 frontend NICs. The 1:1
+backend-NIC-to-GPU ratio is the industry standard because shared NICs introduce
+contention during concurrent model-parallel communication. Next-generation platforms
+target 800 Gbps per GPU via SuperNIC adapters (e.g., ConnectX-8 with PCIe Gen6).
+
+### Backend/Frontend Separation
+
+Physical or logical separation of backend and frontend networks prevents API traffic,
+storage I/O, and scheduling from contending with GPU-to-GPU communication. For
+inferencing, this is critical because frontend traffic bursts (incoming inference
+requests) must not trigger PFC pauses on the backend fabric, which would spike tail
+latency and degrade time-to-first-token.
+
+### Lossless Transport
+
+The backend fabric requires PFC + ECN + DCQCN operating together end-to-end. RDMA
+transport (RoCEv2) is extremely sensitive to packet loss — even very low loss rates
+cause retransmissions that amplify tail latency across distributed inference pipelines.
+All three mechanisms must be deployed together: PFC alone causes pause storms, ECN alone
+allows drops, and DCQCN requires both signals.
+
+### How Inferencing Differs from Training
+
+| Aspect | Inferencing | Training |
+|--------|------------|----------|
+| Traffic pattern | Request-driven, variable | Synchronized, barrier-based |
+| Primary metric | Tail latency (p99), TTFT | Throughput, JCT |
+| Bandwidth demand | Moderate per GPU (400G often sufficient) | Maximum per GPU (800G target) |
+| Incast severity | Moderate (batched responses) | Severe (all-reduce barriers) |
+| NIC-to-GPU ratio | 1:1 required | 1:1 mandatory |
+| Network separation | Physical or logical acceptable | Physical separation strongly preferred |
 
 ## Suggested Requirement Topics
 
 - Minimum backend bandwidth per GPU compute node
 - Separation of backend and frontend traffic domains
 - Support for collective-operation traffic patterns
+- GPU-Direct RDMA support on backend NICs
+- Jumbo frame (9000-byte MTU) support end-to-end
+- Rail-optimized topology alignment
+- Backend fault isolation per rail or pod
+- Lossless Ethernet (PFC + ECN + DCQCN) on backend links
+- Per-GPU interconnect bandwidth hierarchy documentation
+- NIC hardware offload for RDMA and congestion control
+
+## Current Requirements (10)
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-INF-GPU-001 | Minimum Per-GPU Backend NIC Bandwidth | Critical | SHALL |
+| REQ-INF-GPU-002 | Backend and Frontend Network Separation | Critical | SHALL |
+| REQ-INF-GPU-003 | Jumbo Frame Support on Backend Interfaces | High | SHALL |
+| REQ-INF-GPU-004 | One-to-One NIC-to-GPU Backend Connectivity | Critical | SHALL |
+| REQ-INF-GPU-005 | GPU-Direct RDMA Support on Backend NICs | Critical | SHALL |
+| REQ-INF-GPU-006 | Rail-Optimized Topology Alignment | High | SHOULD |
+| REQ-INF-GPU-007 | Backend Network Fault Isolation | High | SHALL NOT |
+| REQ-INF-GPU-008 | Lossless Ethernet on Backend GPU Interconnect | Critical | SHALL |
+| REQ-INF-GPU-009 | Per-GPU Aggregate Interconnect Bandwidth Specification | High | SHALL |
+| REQ-INF-GPU-010 | Backend NIC Hardware Offload for RDMA and Congestion Control | High | SHALL |
 
 ## Related Categories
 
@@ -24,7 +87,9 @@ Focus on model-serving and model-parallel traffic between GPU compute nodes.
 
 ## Writing Reminder
 
-Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
+Write requirements here only when this category is the primary evaluation lens. If a
+requirement overlaps another category, keep it here only if a vendor would naturally
+answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
 ## Relevant Research
 
@@ -33,6 +98,19 @@ Start with these topic briefs for technical background:
 - [gpu-collective-operations.md](../../../research/topics/gpu-collective-operations.md) — NVLink, all-reduce, bandwidth requirements
 - [rail-optimized-topologies.md](../../../research/topics/rail-optimized-topologies.md) — rail alignment for GPU connectivity
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — lossless transport for collective operations
+- [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer depth and latency (cross-reference)
+- [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — RoCEv2, DCQCN, adaptive routing offload, UEC readiness
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 
+## Key Standards References
+
+| Standard | Relevance |
+|----------|-----------|
+| IEEE 802.3bs | 400 Gigabit Ethernet |
+| IEEE 802.3df-2024 | 800 Gigabit Ethernet |
+| IEEE 802.1Qbb | Priority-based Flow Control (PFC) |
+| IETF RFC 3168 | Explicit Congestion Notification (ECN) |
+| IBTA RoCEv2 | RDMA over Converged Ethernet v2 |
+| OCP ESUN v1.0 | Ethernet for Scale-Up Networking |
+| UEC 1.0 | Ultra Ethernet Consortium transport (emerging) |

@@ -15,6 +15,7 @@ Use them when you need to translate research into vendor-neutral requirements.
 - [gpu-collective-operations.md](./gpu-collective-operations.md) — NVLink, all-reduce patterns, backend/frontend separation
 - [spine-leaf-fabric-design.md](./spine-leaf-fabric-design.md) — Clos topology, oversubscription, tier design at scale
 - [switching-fabric-performance.md](./switching-fabric-performance.md) — bisection bandwidth, buffer depth, cut-through latency
+- [nic-hardware-offload.md](./nic-hardware-offload.md) — RoCEv2, DCQCN, GPU-Direct RDMA, adaptive routing offload, UEC readiness
 
 ### Infrastructure Topics
 

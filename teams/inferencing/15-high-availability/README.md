@@ -33,6 +33,7 @@ Start with these topic briefs for technical background:
 - [high-availability-convergence.md](../../../research/topics/high-availability-convergence.md) — failure domains, redundancy, hitless upgrades
 - [bgp-fabric-routing.md](../../../research/topics/bgp-fabric-routing.md) — BFD and fast convergence
 - [rail-optimized-topologies.md](../../../research/topics/rail-optimized-topologies.md) — rail failure containment
+- [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer behavior during convergence and link failures
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 

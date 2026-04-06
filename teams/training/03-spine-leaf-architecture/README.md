@@ -33,6 +33,7 @@ Start with these topic briefs for technical background:
 - [spine-leaf-fabric-design.md](../../../research/topics/spine-leaf-fabric-design.md) — oversubscription, radix, tier tradeoffs
 - [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — per-switch bisection bandwidth
 - [high-availability-convergence.md](../../../research/topics/high-availability-convergence.md) — failure domain containment
+- [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — NIC adaptive routing impacts on spine-tier design
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 

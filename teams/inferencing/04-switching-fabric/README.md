@@ -4,17 +4,98 @@
 
 ## What Belongs Here
 
-Port density, forwarding performance, latency, and aggregate bisection capability of the switching layer.
+Port density, forwarding performance, latency, and aggregate bisection capability of
+the switching layer.
 
 ## Team-Specific Focus
 
-Emphasize tail-latency stability and predictable forwarding behavior.
+Emphasize **tail-latency stability** and **predictable forwarding behavior**. Inference
+serving is latency-sensitive: per-hop switching latency accumulates across the multi-hop
+Clos fabric and directly impacts time-to-first-token and p99 response latency. The
+switching fabric must deliver deterministic, low-latency forwarding even under variable
+load from concurrent model-serving workloads.
+
+## Key Design Themes
+
+### Bisection Bandwidth and Non-Blocking Architecture
+
+At 20,000 GPU scale with 400 Gbps per GPU, the aggregate bisection bandwidth demand is
+approximately 4 Pbps (8 Pbps at 800G). A non-blocking 1:1 oversubscription at the
+leaf-to-spine tier is the consensus baseline, ensuring that inference traffic across
+any pair of leaf switches is not bandwidth-constrained.
+
+### Buffer Depth: The Most Critical Switch Characteristic
+
+Buffer depth determines how well the switch absorbs incast bursts without triggering
+PFC pauses. Inferencing batching creates moderate incast, but insufficient buffers
+still trigger pause propagation that degrades tail latency. Current-generation
+switches offer:
+
+| Switch Platform | Aggregate Capacity | Shared Buffer |
+|----------------|-------------------|--------------|
+| Broadcom Tomahawk 5 | 51.2 Tbps | Not publicly disclosed |
+| NVIDIA Spectrum-4 (SN5000 series) | 51.2 Tbps | 128-160 MB (varies by SKU) |
+| Cisco Silicon One G300 | 102.4 Tbps | 252 MB unified shared |
+| Broadcom Tomahawk Ultra | 51.2 Tbps | Optimized for deterministic latency |
+
+### Cut-Through Latency
+
+Cut-through forwarding reads only the first ~20 bytes of a frame before forwarding,
+achieving 250-800 ns per hop regardless of frame size. This is critical for
+inferencing where per-hop latency accumulates across 3-4 fabric hops. Current-
+generation ASICs:
+
+- Broadcom Tomahawk Ultra: ~250 ns (lowest, optimized for AI/HPC)
+- Broadcom Tomahawk 5: ~500 ns
+- Broadcom Tomahawk 6: ~800 ns (higher radix = more pipeline stages)
+- NVIDIA Spectrum-4: sub-microsecond
+
+### FEC at 400G+ Speeds
+
+IEEE 802.3df specifies Reed-Solomon RS(544,514) FEC with 4-way codeword interleaving
+for 800GbE. The standard post-FEC BER floor is 1 x 10^-12; our requirements ask for
+1 x 10^-13 (more stringent) to reduce uncorrected frame corruption that would trigger
+RDMA retransmissions. FEC adds 50-100 ns latency per hop.
+
+### How Inferencing Switching Fabric Differs from Training
+
+| Aspect | Inferencing | Training |
+|--------|------------|----------|
+| Latency priority | Critical — drives p99 and TTFT | Important but secondary to throughput |
+| Cut-through target | ≤ 800 ns at 50% load | ≤ 800 ns at 80% sustained load |
+| Buffer depth (leaf) | 64 MB minimum | 128 MB minimum (more severe incast) |
+| Buffer depth (spine) | 256 MB minimum | 256 MB minimum (500 MB recommended) |
+| Incast test condition | 128:1 | 128:1 (synchronized all-reduce) |
+| ECMP requirement | 64-way static ECMP | 64-way ECMP + adaptive routing/spraying |
+| Store-and-forward fallback | ≤ 5 µs per hop | Less relevant (throughput focus) |
 
 ## Suggested Requirement Topics
 
-- Minimum bisection bandwidth
-- Minimum per-port line rate
-- Maximum port-to-port latency under load
+- Minimum bisection bandwidth (non-blocking)
+- Minimum per-port line rate (400G baseline, 800G target)
+- Maximum port-to-port latency under load (cut-through)
+- Minimum shared packet buffer depth (leaf and spine)
+- Packet loss under incast conditions
+- Forward error correction and post-FEC BER
+- Spine switch radix and aggregate capacity
+- Line-rate forwarding under full-mesh traffic
+- ECMP path diversity
+- Store-and-forward fallback latency bounds
+
+## Current Requirements (10)
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-INF-SF-001 | Minimum Bisection Bandwidth (400 Tbps) | Critical | SHALL |
+| REQ-INF-SF-002 | Minimum Shared Packet Buffer Depth | Critical | SHALL |
+| REQ-INF-SF-003 | Cut-Through Switching Latency (≤ 800 ns) | High | SHALL |
+| REQ-INF-SF-004 | Maximum Packet Loss Under Incast (≤ 0.001%) | Critical | SHALL |
+| REQ-INF-SF-005 | FEC and Post-FEC BER (≤ 1e-13) | High | SHALL |
+| REQ-INF-SF-006 | Minimum Per-Port Line Rate (400G/800G) | Critical | SHALL |
+| REQ-INF-SF-007 | Spine Switch Radix (64 x 800G, 51.2 Tbps) | High | SHALL |
+| REQ-INF-SF-008 | Line-Rate Forwarding Under Full Mesh | High | SHALL |
+| REQ-INF-SF-009 | ECMP Path Diversity (64-way) | High | SHALL |
+| REQ-INF-SF-010 | Store-and-Forward Fallback Latency (≤ 5 µs) | Medium | SHOULD |
 
 ## Related Categories
 
@@ -24,7 +105,9 @@ Emphasize tail-latency stability and predictable forwarding behavior.
 
 ## Writing Reminder
 
-Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
+Write requirements here only when this category is the primary evaluation lens. If a
+requirement overlaps another category, keep it here only if a vendor would naturally
+answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
 ## Relevant Research
 
@@ -33,6 +116,19 @@ Start with these topic briefs for technical background:
 - [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer depth, latency, port density
 - [spine-leaf-fabric-design.md](../../../research/topics/spine-leaf-fabric-design.md) — per-tier switch requirements
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC and buffer interactions
+- [adaptive-routing.md](../../../research/topics/adaptive-routing.md) — ECMP, congestion-aware path selection
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 
+## Key Standards References
+
+| Standard | Relevance |
+|----------|-----------|
+| IEEE 802.3bs | 400 Gigabit Ethernet |
+| IEEE 802.3df-2024 | 800 Gigabit Ethernet, RS(544,514) FEC |
+| IEEE 802.3dj | 1.6 Tbps Ethernet (expected September 2026) |
+| IEEE 802.1Qbb | Priority-based Flow Control |
+| IEEE 802.1Qaz | Enhanced Transmission Selection |
+| IETF RFC 2544 | Benchmarking Methodology |
+| IETF RFC 2992 | ECMP Analysis |
+| IETF RFC 8239 | Data Center Benchmarking |

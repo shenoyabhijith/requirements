@@ -33,6 +33,7 @@ Start with these topic briefs for technical background:
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — lossless Ethernet for RDMA
 - [gpu-collective-operations.md](../../../research/topics/gpu-collective-operations.md) — collective operation requirements
 - [qos-traffic-classification.md](../../../research/topics/qos-traffic-classification.md) — RDMA traffic class configuration
+- [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — RoCEv2 offload, GPU-Direct RDMA, DCQCN, adaptive routing, UEC
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 

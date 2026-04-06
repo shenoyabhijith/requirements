@@ -4,17 +4,102 @@
 
 ## What Belongs Here
 
-Port density, forwarding performance, latency, and aggregate bisection capability of the switching layer.
+Port density, forwarding performance, latency, and aggregate bisection capability of
+the switching layer.
 
 ## Team-Specific Focus
 
-Emphasize throughput, burst absorption, and collective-traffic efficiency.
+Emphasize **throughput**, **burst absorption**, and **collective-traffic efficiency**.
+Training collective operations generate the most demanding traffic patterns in the
+datacenter: synchronized all-reduce barriers where thousands of flows converge
+simultaneously. The switching fabric must absorb these bursts without triggering PFC
+pause cascades that degrade GPU utilization across the entire training job.
+
+## Key Design Themes
+
+### Bisection Bandwidth and the All-Reduce Bottleneck
+
+Training collectives generate all-to-all traffic patterns that require full bisection
+bandwidth. Any oversubscription at the spine tier directly reduces gradient
+synchronization throughput. At 20,000 GPUs with 400G per GPU, aggregate demand is ~4
+Pbps; at 800G, ~8 Pbps. Non-blocking 1:1 oversubscription at leaf-to-spine is
+mandatory for training because the all-reduce barrier forces every GPU to communicate
+simultaneously — there is no statistical multiplexing benefit.
+
+### Deep Buffers for Training Incast
+
+Training incast is fundamentally different from general datacenter incast. During
+all-reduce barriers, **all** GPUs send simultaneously (not a random subset), creating
+deterministic, severe incast. Current-generation switch buffer capacities:
+
+| Switch Platform | Aggregate Capacity | Shared Buffer | Notes |
+|----------------|-------------------|--------------|-------|
+| Broadcom Tomahawk 5 | 51.2 Tbps | Not publicly disclosed | Scale-out optimized |
+| NVIDIA Spectrum-4 (SN5000 series) | 51.2 Tbps | 128-160 MB (varies by SKU) | Fully shared architecture |
+| Cisco Silicon One G300 | 102.4 Tbps | 252 MB unified shared | Claims 2.5x burst absorption |
+| Broadcom Jericho3-AI | Variable | Multi-GB HBM3 | Deep-buffer/scheduled fabric |
+
+For training, leaf switches need at least 128 MB shared buffer (vs. 64 MB for
+inferencing) because the synchronized nature of all-reduce creates worst-case incast
+at the leaf tier.
+
+### Adaptive Routing for Training Traffic
+
+Static ECMP fails for training workloads due to low entropy in RDMA headers causing
+hash polarization. Training requirements add **adaptive routing** (per-flowlet or
+per-packet path selection based on queue depth) or **packet spraying** on top of 64-way
+ECMP. Research shows adaptive routing improves fabric utilization by up to 33% and
+reduces job completion time by up to 28% compared to static ECMP for all-reduce
+traffic patterns.
+
+### Next-Generation Readiness (1.6 Tbps)
+
+IEEE 802.3dj targets 1.6 Tbps Ethernet with expected ratification in September 2026.
+Next-generation switching ASICs at 102.4 Tbps (Broadcom Tomahawk 6, Cisco G300, NVIDIA
+Spectrum-6) support 64 x 1.6T or 128 x 800G configurations. Designing the fabric to
+accommodate 1.6T ports enables doubling per-GPU bandwidth or halving spine count
+without a full redesign.
+
+### How Training Switching Fabric Differs from Inferencing
+
+| Aspect | Training | Inferencing |
+|--------|----------|------------|
+| Latency priority | Important but secondary to throughput | Critical — drives p99 and TTFT |
+| Cut-through target | ≤ 800 ns at 80% sustained load | ≤ 800 ns at 50% load |
+| Buffer depth (leaf) | 128 MB minimum (severe incast) | 64 MB minimum |
+| Buffer depth (spine) | 256 MB min, 500 MB recommended | 256 MB minimum |
+| Incast pattern | Deterministic, synchronized (all-reduce) | Variable, batch-driven |
+| ECMP requirement | 64-way + adaptive routing/spraying | 64-way static ECMP |
+| Traffic pattern validation | Full mesh AND 128:1 incast | Full mesh and incast |
+| Next-gen readiness | 1.6T per port (IEEE 802.3dj) | Important but less urgent |
 
 ## Suggested Requirement Topics
 
-- Minimum bisection bandwidth
-- Minimum per-port line rate
-- Maximum port-to-port latency under load
+- Minimum bisection bandwidth (non-blocking, 1:1 oversubscription)
+- Minimum per-port line rate (400G baseline, 800G target)
+- Maximum port-to-port latency under sustained load (cut-through)
+- Minimum shared packet buffer depth (leaf and spine, training-grade)
+- Packet loss under incast during all-reduce operations
+- Forward error correction and post-FEC BER
+- Spine switch radix and aggregate capacity (51.2T current, 102.4T next-gen)
+- Line-rate forwarding under full-mesh and incast patterns
+- ECMP path diversity with adaptive routing for training collectives
+- Next-generation 1.6 Tbps fabric readiness
+
+## Current Requirements (10)
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-TRN-SF-001 | Non-Blocking Bisection Bandwidth (400 Tbps) | Critical | SHALL |
+| REQ-TRN-SF-002 | Minimum Shared Packet Buffer Depth (128 MB leaf) | Critical | SHALL |
+| REQ-TRN-SF-003 | Maximum Packet Loss Under Incast (≤ 0.001%) | Critical | SHALL |
+| REQ-TRN-SF-004 | Cut-Through Switching Latency (≤ 800 ns at 80% load) | High | SHALL |
+| REQ-TRN-SF-005 | Minimum Per-Port Line Rate (400G/800G) | Critical | SHALL |
+| REQ-TRN-SF-006 | FEC and Post-FEC BER (≤ 1e-13) | High | SHALL |
+| REQ-TRN-SF-007 | Spine Switch Radix (64 x 800G, design for 102.4T) | High | SHALL |
+| REQ-TRN-SF-008 | Line-Rate Forwarding Under Full Mesh and Incast | Critical | SHALL |
+| REQ-TRN-SF-009 | ECMP Path Diversity + Adaptive Routing (64-way) | High | SHALL |
+| REQ-TRN-SF-010 | Next-Gen Fabric Readiness (1.6 Tbps / 802.3dj) | Medium | SHOULD |
 
 ## Related Categories
 
@@ -24,7 +109,9 @@ Emphasize throughput, burst absorption, and collective-traffic efficiency.
 
 ## Writing Reminder
 
-Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
+Write requirements here only when this category is the primary evaluation lens. If a
+requirement overlaps another category, keep it here only if a vendor would naturally
+answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
 ## Relevant Research
 
@@ -33,6 +120,19 @@ Start with these topic briefs for technical background:
 - [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer depth, latency, port density
 - [spine-leaf-fabric-design.md](../../../research/topics/spine-leaf-fabric-design.md) — per-tier switch requirements
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC and buffer interactions
+- [adaptive-routing.md](../../../research/topics/adaptive-routing.md) — ECMP, congestion-aware path selection
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 
+## Key Standards References
+
+| Standard | Relevance |
+|----------|-----------|
+| IEEE 802.3bs | 400 Gigabit Ethernet |
+| IEEE 802.3df-2024 | 800 Gigabit Ethernet, RS(544,514) FEC |
+| IEEE 802.3dj | 1.6 Tbps Ethernet (expected September 2026) |
+| IEEE 802.1Qbb | Priority-based Flow Control |
+| IEEE 802.1Qaz | Enhanced Transmission Selection |
+| IETF RFC 2544 | Benchmarking Methodology |
+| IETF RFC 2992 | ECMP Analysis |
+| IETF RFC 8239 | Data Center Benchmarking |

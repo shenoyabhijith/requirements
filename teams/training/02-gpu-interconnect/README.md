@@ -8,13 +8,89 @@ The backend network that carries GPU-to-GPU traffic across compute nodes.
 
 ## Team-Specific Focus
 
-Focus on all-reduce, all-gather, and reduce-scatter behavior at scale.
+Focus on all-reduce, all-gather, and reduce-scatter behavior at scale. Training
+requirements emphasize **aggregate throughput**, **burst absorption**, and
+**collective-operation efficiency** over tail-latency predictability. Every GPU
+communicates simultaneously during gradient synchronization barriers, making the
+backend network the critical path for cluster-wide GPU utilization.
+
+## Key Design Themes
+
+### Per-GPU Bandwidth and the 800G Imperative
+
+Training demands approximately 16x more interconnect bandwidth per GPU than inference.
+All-reduce throughput scales directly with per-GPU network bandwidth. Current platforms
+provide 400 Gbps per GPU (ConnectX-7), but next-generation training clusters target
+800 Gbps per GPU (ConnectX-8 SuperNIC with PCIe Gen6) to match growing model sizes.
+The 1:1 backend-NIC-to-GPU ratio is mandatory for training because every GPU must
+independently sustain full bandwidth during collective barriers.
+
+### Physical Network Separation
+
+Training requires **physical** separation between backend and frontend networks (not
+just logical). A single congestion event from storage I/O or scheduling traffic can
+trigger PFC pause storms on the backend fabric, stalling an all-reduce across thousands
+of GPUs. Meta's 16,000-GPU cluster uses strict physical separation with tuned PFC and
+ECN thresholds for 100 GB+ all-reduce operations.
+
+### Hierarchical Collectives
+
+At 20,000 GPU scale, flat ring all-reduce latency scales linearly with GPU count and
+becomes prohibitive. Hierarchical algorithms (tree all-reduce) aggregate gradients
+within the NVLink domain (900 GB/s to 1.8 TB/s per GPU) before traversing the
+inter-node network (400-800 Gbps per GPU), reducing cross-network traffic by 50% or
+more. NCCL automatically selects hierarchical algorithms at scale — the network must
+support this topology-aware behavior.
+
+### Fault Isolation at Scale
+
+At 20,000 GPUs, hardware failures occur approximately every 1-2 hours. Rail-optimized
+topology provides natural failure containment: a switch failure affects only GPUs at
+one rail position, not entire compute nodes. Production clusters target mean time to
+recovery of 12 minutes or less, including node isolation, spare provisioning, and state
+reattachment.
+
+### How Training Differs from Inferencing
+
+| Aspect | Training | Inferencing |
+|--------|----------|------------|
+| Traffic pattern | Synchronized, barrier-based (all-reduce) | Request-driven, variable |
+| Primary metric | Throughput, job completion time (JCT) | Tail latency (p99), TTFT |
+| Bandwidth demand | Maximum per GPU (800G target) | Moderate per GPU (400G often sufficient) |
+| Incast severity | Severe (synchronized all-reduce barriers) | Moderate (batched responses) |
+| NIC-to-GPU ratio | 1:1 mandatory | 1:1 required |
+| Network separation | Physical separation strongly preferred | Physical or logical acceptable |
+| Collective algorithms | Hierarchical (tree all-reduce) essential | Primarily point-to-point |
+| Failure blast radius | Entire multi-node job may restart | Individual requests re-routed |
+| ECN thresholds | Higher (500 KB - 1 MB Kmin for gradient payloads) | Standard thresholds |
 
 ## Suggested Requirement Topics
 
-- Minimum backend bandwidth per GPU compute node
-- Separation of backend and frontend traffic domains
-- Support for collective-operation traffic patterns
+- Minimum backend bandwidth per GPU compute node (400G min, 800G target)
+- Physical separation of backend and frontend traffic domains
+- Support for collective-operation traffic patterns (all-reduce, all-gather)
+- Hierarchical collective operation support (NVLink-local aggregation)
+- GPU-Direct RDMA support on backend NICs
+- Jumbo frame (9000-byte MTU) support end-to-end
+- Rail-optimized topology alignment with 1:1 oversubscription
+- Backend fault isolation with MTTR target
+- Lossless Ethernet (PFC + ECN + DCQCN) with training-tuned thresholds
+- NIC hardware offload with UEC transport readiness
+
+## Current Requirements (10)
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-TRN-GPU-001 | Minimum Per-GPU Backend NIC Bandwidth | Critical | SHALL |
+| REQ-TRN-GPU-002 | Backend and Frontend Network Separation | Critical | SHALL |
+| REQ-TRN-GPU-003 | Jumbo Frame Support on Backend Interfaces | High | SHALL |
+| REQ-TRN-GPU-004 | One-to-One NIC-to-GPU Backend Connectivity | Critical | SHALL |
+| REQ-TRN-GPU-005 | Hierarchical Collective Operation Support | High | SHOULD |
+| REQ-TRN-GPU-006 | GPU-Direct RDMA Support on Backend NICs | Critical | SHALL |
+| REQ-TRN-GPU-007 | Rail-Optimized Topology Alignment | Critical | SHALL |
+| REQ-TRN-GPU-008 | Backend Network Fault Isolation for Training Jobs | Critical | SHALL NOT |
+| REQ-TRN-GPU-009 | Lossless Ethernet on Backend GPU Interconnect | Critical | SHALL |
+| REQ-TRN-GPU-010 | Backend NIC Hardware Offload with UEC Readiness | High | SHALL |
 
 ## Related Categories
 
@@ -24,7 +100,9 @@ Focus on all-reduce, all-gather, and reduce-scatter behavior at scale.
 
 ## Writing Reminder
 
-Write requirements here only when this category is the primary evaluation lens. If a requirement overlaps another category, keep it here only if a vendor would naturally answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
+Write requirements here only when this category is the primary evaluation lens. If a
+requirement overlaps another category, keep it here only if a vendor would naturally
+answer it in this section of the RFP and add the related REQ-ID under `Dependencies`.
 
 ## Relevant Research
 
@@ -33,6 +111,19 @@ Start with these topic briefs for technical background:
 - [gpu-collective-operations.md](../../../research/topics/gpu-collective-operations.md) — NVLink, all-reduce, bandwidth requirements
 - [rail-optimized-topologies.md](../../../research/topics/rail-optimized-topologies.md) — rail alignment for GPU connectivity
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — lossless transport for collective operations
+- [switching-fabric-performance.md](../../../research/topics/switching-fabric-performance.md) — buffer depth and latency (cross-reference)
+- [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — RoCEv2, DCQCN, adaptive routing offload, UEC readiness
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 
+## Key Standards References
+
+| Standard | Relevance |
+|----------|-----------|
+| IEEE 802.3bs | 400 Gigabit Ethernet |
+| IEEE 802.3df-2024 | 800 Gigabit Ethernet |
+| IEEE 802.1Qbb | Priority-based Flow Control (PFC) |
+| IETF RFC 3168 | Explicit Congestion Notification (ECN) |
+| IBTA RoCEv2 | RDMA over Converged Ethernet v2 |
+| OCP ESUN v1.0 | Ethernet for Scale-Up Networking |
+| UEC 1.0 | Ultra Ethernet Consortium transport (emerging) |

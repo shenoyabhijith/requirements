@@ -33,6 +33,7 @@ Start with these topic briefs for technical background:
 - [lossless-ethernet.md](../../../research/topics/lossless-ethernet.md) — PFC, ECN, DCQCN design
 - [qos-traffic-classification.md](../../../research/topics/qos-traffic-classification.md) — queue isolation and scheduling
 - [streaming-telemetry.md](../../../research/topics/streaming-telemetry.md) — congestion visibility and monitoring
+- [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — DCQCN hardware offload and NIC-level congestion control
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
 
