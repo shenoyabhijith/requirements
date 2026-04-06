@@ -8,19 +8,73 @@ Segmentation, access control, encryption, and zero-trust requirements for the ne
 
 ## Team-Specific Focus
 
-Consider tenant isolation and service-facing exposure.
+Consider tenant isolation and service-facing exposure. Inferencing security requirements
+emphasize multi-tenant data-plane isolation, access control for model-serving endpoints,
+and low-latency encryption that does not degrade inference throughput or tail latency.
+
+## Themes
+
+### Link-Layer and Data-in-Transit Encryption
+MACsec at line rate on all 400G/800G fabric links (REQ-INF-SEC-001) protects east-west
+traffic hop-by-hop, while IPsec/PSP on the frontend network (REQ-INF-SEC-010) provides
+end-to-end encryption for API and storage flows via DPU offload.
+
+### Zero Trust and Microsegmentation
+DPU-enforced microsegmentation (REQ-INF-SEC-002) limits lateral movement at the first
+hop, within a NIST SP 800-207 zero-trust framework (REQ-INF-SEC-003) that requires
+per-session authentication for every access request.
+
+### Multi-Tenant Isolation and Policy Scale
+Per-tenant VRF and VXLAN VNI separation (REQ-INF-SEC-005) with 16,000+ ACL entries in
+hardware TCAM (REQ-INF-SEC-009) enables granular tenant-level security policies at line
+rate.
+
+### Authentication, Authorization, and Audit
+Centralized TACACS+ with TLS 1.3 (REQ-INF-SEC-004) provides per-command authorization
+and complete audit trails. Automated TLS certificate rotation (REQ-INF-SEC-006) limits
+key exposure windows.
+
+### Monitoring and Firmware Integrity
+Centralized SIEM integration at 500K+ EPS (REQ-INF-SEC-007) and hardware-rooted
+firmware integrity verification (REQ-INF-SEC-008) complete the defense-in-depth posture.
+
+## Inferencing vs. Training Comparison
+
+| Aspect | Inferencing | Training |
+|--------|------------|----------|
+| Isolation model | Per-tenant VRF/VNI | Per-job/per-researcher VRF/VNI |
+| Encryption focus | Frontend IPsec/PSP for API traffic | Backend MACsec + checkpoint integrity |
+| Logging correlation | Tenant ID | Training job ID |
+| Microsegmentation | DPU-enforced per-tenant | DPU-enforced per-job |
+
+## Requirements
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-INF-SEC-001 | MACsec Line-Rate Encryption for Inferencing Fabric Links | Critical | SHALL |
+| REQ-INF-SEC-002 | East-West Microsegmentation Policy Enforcement | Critical | SHALL |
+| REQ-INF-SEC-003 | Zero-Trust Network Architecture Compliance | Critical | SHALL |
+| REQ-INF-SEC-004 | Centralized AAA for Network Device Access | Critical | SHALL |
+| REQ-INF-SEC-005 | Multi-Tenant Data-Plane Isolation | Critical | SHALL |
+| REQ-INF-SEC-006 | Automated TLS Certificate Lifecycle Management | High | SHOULD |
+| REQ-INF-SEC-007 | Centralized Security Event Logging and SIEM Integration | Critical | SHALL |
+| REQ-INF-SEC-008 | Network Device Firmware Integrity Verification | Critical | SHALL |
+| REQ-INF-SEC-009 | ACL and TCAM Scale for Tenant Policy Enforcement | High | SHALL |
+| REQ-INF-SEC-010 | Frontend Network Data-in-Transit Encryption | High | SHOULD |
 
 ## Suggested Requirement Topics
 
-- East-west isolation policy
-- Management-plane access control and logging
-- Encryption or integrity expectations for sensitive flows
+All suggested topics have been addressed:
+
+- East-west isolation policy → REQ-INF-SEC-002, REQ-INF-SEC-005
+- Management-plane access control and logging → REQ-INF-SEC-004, REQ-INF-SEC-007
+- Encryption or integrity expectations for sensitive flows → REQ-INF-SEC-001, REQ-INF-SEC-010
 
 ## Related Categories
 
-- `11-out-of-band-management`
-- `12-monitoring-telemetry`
-- `19-external-connectivity`
+- `11-out-of-band-management` — OOB access security controls (REQ-INF-OOB-007)
+- `12-monitoring-telemetry` — telemetry complements security event logging
+- `19-external-connectivity` — frontend encryption applies to external traffic paths
 
 ## Writing Reminder
 
@@ -35,4 +89,3 @@ Start with these topic briefs for technical background:
 - [oob-management.md](../../../research/topics/oob-management.md) — management plane hardening
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
-

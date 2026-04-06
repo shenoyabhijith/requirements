@@ -8,19 +8,75 @@ Segmentation, access control, encryption, and zero-trust requirements for the ne
 
 ## Team-Specific Focus
 
-Consider researcher isolation, job-domain boundaries, and data-path integrity.
+Consider researcher isolation, job-domain boundaries, and data-path integrity. Training
+security requirements emphasize protecting long-running jobs from cross-job interference,
+ensuring checkpoint data integrity, and enforcing per-researcher/per-job network isolation.
+
+## Themes
+
+### Link-Layer and Checkpoint Integrity Encryption
+MACsec at line rate on all 400G/800G backend fabric links (REQ-TRN-SEC-001) protects
+gradient traffic hop-by-hop, while IPsec/PSP (REQ-TRN-SEC-010) provides cryptographic
+integrity verification for checkpoint traffic between training nodes and storage.
+
+### Zero Trust and Job-Domain Microsegmentation
+DPU-enforced per-job microsegmentation (REQ-TRN-SEC-002) prevents cross-job traffic
+leakage within a NIST SP 800-207 zero-trust framework (REQ-TRN-SEC-003) that requires
+per-session authentication for all training job network flows.
+
+### Researcher and Job Isolation
+Per-research-group VRF and per-job VXLAN VNI boundaries (REQ-TRN-SEC-005) with 16,000+
+ACL entries and dynamic per-job provisioning (REQ-TRN-SEC-009) enable granular,
+automated isolation that follows job scheduling lifecycle.
+
+### Authentication, Authorization, and Audit
+Centralized TACACS+ with TLS 1.3 (REQ-TRN-SEC-004) provides per-command authorization
+with audit trails correlated to operator identity. Automated TLS certificate rotation
+(REQ-TRN-SEC-006) limits key exposure.
+
+### Monitoring and Firmware Integrity
+Job-correlated security event logging at 500K+ EPS (REQ-TRN-SEC-007) and hardware-
+rooted firmware integrity with OCP S.A.F.E. compliance (REQ-TRN-SEC-008) protect the
+training infrastructure from firmware-level and supply-chain attacks.
+
+## Inferencing vs. Training Comparison
+
+| Aspect | Training | Inferencing |
+|--------|----------|------------|
+| Isolation model | Per-job/per-researcher VRF/VNI | Per-tenant VRF/VNI |
+| Encryption focus | Backend MACsec + checkpoint integrity | Frontend IPsec/PSP for API traffic |
+| Logging correlation | Training job ID | Tenant ID |
+| Microsegmentation | DPU-enforced per-job | DPU-enforced per-tenant |
+| ACL lifecycle | Dynamic per-job provisioning/removal | Static per-tenant |
+
+## Requirements
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-TRN-SEC-001 | MACsec Line-Rate Encryption for Training Backend Fabric | Critical | SHALL |
+| REQ-TRN-SEC-002 | Job-Domain Microsegmentation for Training Workloads | Critical | SHALL |
+| REQ-TRN-SEC-003 | Zero-Trust Architecture for Training Infrastructure | Critical | SHALL |
+| REQ-TRN-SEC-004 | Centralized AAA with Per-Command Authorization | Critical | SHALL |
+| REQ-TRN-SEC-005 | Researcher and Job Isolation Boundaries | Critical | SHALL |
+| REQ-TRN-SEC-006 | Automated TLS Certificate Lifecycle Management | High | SHOULD |
+| REQ-TRN-SEC-007 | Security Event Logging for Training Operations | Critical | SHALL |
+| REQ-TRN-SEC-008 | Network Firmware Integrity and Secure Boot | Critical | SHALL |
+| REQ-TRN-SEC-009 | ACL Capacity for Job-Level Policy Enforcement | High | SHALL |
+| REQ-TRN-SEC-010 | Checkpoint and Model Data Integrity Protection | High | SHOULD |
 
 ## Suggested Requirement Topics
 
-- East-west isolation policy
-- Management-plane access control and logging
-- Encryption or integrity expectations for sensitive flows
+All suggested topics have been addressed:
+
+- East-west isolation policy → REQ-TRN-SEC-002, REQ-TRN-SEC-005
+- Management-plane access control and logging → REQ-TRN-SEC-004, REQ-TRN-SEC-007
+- Encryption or integrity expectations for sensitive flows → REQ-TRN-SEC-001, REQ-TRN-SEC-010
 
 ## Related Categories
 
-- `11-out-of-band-management`
-- `12-monitoring-telemetry`
-- `19-external-connectivity`
+- `11-out-of-band-management` — OOB access authentication (REQ-TRN-OOB-007)
+- `12-monitoring-telemetry` — telemetry complements security event logging
+- `19-external-connectivity` — encryption applies to external traffic paths
 
 ## Writing Reminder
 
@@ -35,4 +91,3 @@ Start with these topic briefs for technical background:
 - [oob-management.md](../../../research/topics/oob-management.md) — management plane hardening
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
-

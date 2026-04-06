@@ -8,19 +8,74 @@ Dedicated management-network requirements that stay separate from production tra
 
 ## Team-Specific Focus
 
-Support lifecycle control at large cluster scale.
+Support lifecycle control at large cluster scale. Training OOB requirements emphasize
+non-disruptive management operations that do not interrupt long-running jobs, emergency
+recovery when the training fabric fails, and bulk provisioning for large-scale node
+deployment.
+
+## Themes
+
+### Physical Separation and Availability
+Physical separation (REQ-TRN-OOB-001) ensures management access survives training fabric
+failures. Redundant management leaf-spine with 99.99% availability (REQ-TRN-OOB-004)
+and dedicated bandwidth (REQ-TRN-OOB-006) provide an independent operational foundation.
+
+### BMC Lifecycle and Redfish API
+Redfish API with SSE eventing (REQ-TRN-OOB-002) replaces IPMI polling at 20K-node scale.
+Non-disruptive rolling firmware updates (REQ-TRN-OOB-009) avoid interrupting active
+training jobs during maintenance.
+
+### Console Access and Emergency Recovery
+Console servers at 48+ ports per 1U (REQ-TRN-OOB-003) provide last-resort access.
+Full emergency recovery via OOB (REQ-TRN-OOB-010) enables node power cycling, console
+access, and OS re-provisioning without any data-plane dependency.
+
+### Provisioning and Infrastructure Services
+Zero-touch provisioning with ≤15 min commissioning time (REQ-TRN-OOB-005) supports bulk
+node deployment. DHCP/DNS at 25K+ lease scale (REQ-TRN-OOB-008) handles the full
+management population.
+
+### OOB Security
+MFA, bastion hosts, management VRF isolation, and full audit logging (REQ-TRN-OOB-007)
+protect privileged BMC access and create forensic trails for incident investigation.
+
+## Inferencing vs. Training Comparison
+
+| Aspect | Training | Inferencing |
+|--------|----------|------------|
+| OOB priority | Non-disruptive to long-running jobs | Always-on serving availability |
+| ZTP focus | Bulk commissioning (≤15 min/node) | Fast node replacement for serving SLA |
+| Firmware updates | Non-disruptive rolling updates | Parallel updates during maintenance |
+| Emergency recovery | Full OOB recovery, no data-plane dependency | Rapid service restoration |
+
+## Requirements
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-TRN-OOB-001 | Physical Separation of Management Network from Training Fabric | Critical | SHALL |
+| REQ-TRN-OOB-002 | Redfish API for BMC Lifecycle Management | Critical | SHALL |
+| REQ-TRN-OOB-003 | Console Server Coverage for Training Infrastructure | High | SHALL |
+| REQ-TRN-OOB-004 | OOB Management Network Availability | Critical | SHALL |
+| REQ-TRN-OOB-005 | Zero-Touch Provisioning for Training Nodes | High | SHALL |
+| REQ-TRN-OOB-006 | Management Network Bandwidth and Topology | High | SHALL |
+| REQ-TRN-OOB-007 | OOB Access Authentication and Authorization | Critical | SHALL |
+| REQ-TRN-OOB-008 | DHCP and DNS Scale for Training Cluster | High | SHALL |
+| REQ-TRN-OOB-009 | Non-Disruptive BMC Firmware Update at Scale | High | SHOULD |
+| REQ-TRN-OOB-010 | Emergency Recovery via Out-of-Band Network | Critical | SHALL |
 
 ## Suggested Requirement Topics
 
-- Physical and logical separation from the production fabric
-- Console and BMC reachability requirements
-- Redundancy and recovery expectations for management access
+All suggested topics have been addressed:
+
+- Physical and logical separation from the production fabric → REQ-TRN-OOB-001
+- Console and BMC reachability requirements → REQ-TRN-OOB-002, REQ-TRN-OOB-003
+- Redundancy and recovery expectations for management access → REQ-TRN-OOB-004, REQ-TRN-OOB-010
 
 ## Related Categories
 
-- `10-network-security`
-- `12-monitoring-telemetry`
-- `16-network-automation`
+- `10-network-security` — OOB access authentication (REQ-TRN-SEC-004), firmware integrity (REQ-TRN-SEC-008)
+- `12-monitoring-telemetry` — management network telemetry complements data-plane monitoring
+- `16-network-automation` — zero-touch provisioning integrates with automation workflows
 
 ## Writing Reminder
 
@@ -35,4 +90,3 @@ Start with these topic briefs for technical background:
 - [network-automation-intent.md](../../../research/topics/network-automation-intent.md) — zero-touch provisioning via OOB
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
-

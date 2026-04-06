@@ -8,19 +8,74 @@ Dedicated management-network requirements that stay separate from production tra
 
 ## Team-Specific Focus
 
-Protect always-on service operations from dependence on the data plane.
+Protect always-on service operations from dependence on the data plane. Inferencing OOB
+requirements emphasize rapid node recovery for serving availability, low-latency
+management response, and security controls that protect BMC access for multi-tenant
+environments.
+
+## Themes
+
+### Physical Separation and Availability
+Physical separation (REQ-INF-OOB-001) ensures management access survives data-plane
+failures. Redundant management leaf-spine with 99.99% availability (REQ-INF-OOB-004)
+and dedicated bandwidth (REQ-INF-OOB-006) provide a reliable operational foundation.
+
+### BMC Lifecycle and Redfish API
+Redfish API (REQ-INF-OOB-002) replaces legacy IPMI polling with SSE-based eventing at
+20K-node scale. Parallel firmware updates (REQ-INF-OOB-009) enable fleet-wide BMC
+maintenance within planned windows.
+
+### Console Access and Emergency Recovery
+Console servers at 48+ ports per 1U (REQ-INF-OOB-003) provide last-resort access to
+every device. Management network monitoring (REQ-INF-OOB-010) detects OOB failures
+before they are needed for production incidents.
+
+### Provisioning and Infrastructure Services
+Zero-touch provisioning via iPXE/UEFI HTTP Boot (REQ-INF-OOB-005) enables rapid node
+replacement. DHCP/DNS at 25K+ lease scale (REQ-INF-OOB-008) supports the full
+management endpoint population.
+
+### OOB Security
+MFA, bastion hosts, and SSH public-key authentication (REQ-INF-OOB-007) protect the
+most privileged management interfaces from unauthorized access.
+
+## Inferencing vs. Training Comparison
+
+| Aspect | Inferencing | Training |
+|--------|------------|----------|
+| OOB priority | Always-on serving availability | Non-disruptive to long-running jobs |
+| ZTP focus | Fast node replacement for serving SLA | Bulk commissioning of training nodes |
+| Firmware updates | Parallel updates during maintenance windows | Non-disruptive rolling updates |
+| Emergency recovery | Rapid service restoration | Preserve job state, avoid checkpoint loss |
+
+## Requirements
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-INF-OOB-001 | Physical Separation of Management Network | Critical | SHALL |
+| REQ-INF-OOB-002 | Redfish API for BMC Lifecycle Management | Critical | SHALL |
+| REQ-INF-OOB-003 | Console Server Port Density and Serial Access | High | SHALL |
+| REQ-INF-OOB-004 | OOB Management Network Availability | Critical | SHALL |
+| REQ-INF-OOB-005 | Zero-Touch Provisioning via OOB Network | High | SHALL |
+| REQ-INF-OOB-006 | Management Network Bandwidth per Node | High | SHALL |
+| REQ-INF-OOB-007 | OOB Access Security Controls | Critical | SHALL |
+| REQ-INF-OOB-008 | DHCP and DNS Infrastructure Scale | High | SHALL |
+| REQ-INF-OOB-009 | Parallel BMC Firmware Update Capability | High | SHOULD |
+| REQ-INF-OOB-010 | Management Network Monitoring and Alerting | Medium | SHOULD |
 
 ## Suggested Requirement Topics
 
-- Physical and logical separation from the production fabric
-- Console and BMC reachability requirements
-- Redundancy and recovery expectations for management access
+All suggested topics have been addressed:
+
+- Physical and logical separation from the production fabric → REQ-INF-OOB-001
+- Console and BMC reachability requirements → REQ-INF-OOB-002, REQ-INF-OOB-003
+- Redundancy and recovery expectations for management access → REQ-INF-OOB-004, REQ-INF-OOB-010
 
 ## Related Categories
 
-- `10-network-security`
-- `12-monitoring-telemetry`
-- `16-network-automation`
+- `10-network-security` — OOB access security (REQ-INF-SEC-004), firmware integrity (REQ-INF-SEC-008)
+- `12-monitoring-telemetry` — management network telemetry complements data-plane monitoring
+- `16-network-automation` — zero-touch provisioning integrates with automation workflows
 
 ## Writing Reminder
 
@@ -35,4 +90,3 @@ Start with these topic briefs for technical background:
 - [network-automation-intent.md](../../../research/topics/network-automation-intent.md) — zero-touch provisioning via OOB
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
-
