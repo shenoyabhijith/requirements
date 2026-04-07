@@ -4,23 +4,53 @@
 
 ## What Belongs Here
 
-Acceptance tests, benchmarks, and evidence needed to prove the network meets the RFP.
+Acceptance tests, benchmarks, and evidence needed to prove the network meets the RFP for inferencing workloads.
 
 ## Team-Specific Focus
 
-Test latency, tail behavior, throughput, and time to first token where relevant.
+Test latency, tail behavior, throughput, and time to first token (TTFT). Inferencing requirements emphasize P99/P999 tail latency, TTFT network budget, multi-tenant performance isolation, and continuous availability under link and switch failures.
 
-## Suggested Requirement Topics
+## Design Themes
 
-- Latency, loss, and throughput acceptance tests
-- Failure-and-recovery benchmark criteria
-- Category-specific validation tied to workload outcomes
+- **Per-device baseline first:** RFC 2544 per-switch validation anchors all higher-level results to individual device specifications.
+- **Tail latency over averages:** P99 latency and TTFT budget requirements reflect the SLA metrics that matter for LLM API services.
+- **Multi-tenant isolation:** Shared inferencing infrastructure must demonstrate that tenant traffic does not degrade neighbors.
+- **Failure resilience:** Continuous inference serving requires bounded reconvergence and throughput recovery under realistic fault scenarios.
+- **Auditability:** Every acceptance criterion requires documented methodology, tooling, and raw data — not just pass/fail claims.
+
+## Training vs. Inferencing Comparison
+
+| Aspect | Inferencing (this team) | Training |
+|--------|------------------------|---------|
+| Primary latency metric | P99 TTFT network contribution ≤ 500 µs | N/A |
+| Primary throughput metric | Frontend aggregate ≥ 90% rated bandwidth | NCCL all-reduce ≥ 90% bus bandwidth |
+| Incast test ratio | 32:1 | 128:1 |
+| Stability test duration | 24 hours | 72 hours |
+| Link failure recovery target | ≤ 1 s reconvergence, ≥ 95% throughput within 5 s | ≤ 5 s, ≥ 90% throughput |
+| Switch failure test | REQ-INF-PERF-005 (link only for INF) | REQ-TRN-PERF-009 (full switch) |
+| Multi-tenant isolation | Required (≥ 4 tenants, ≤ 5% degradation) | N/A |
+| Benchmark suite | RFC 2544, RFC 2889 | NCCL tests, MLPerf Training |
+
+## Requirement Inventory
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-INF-PERF-001 | RFC 2544 Per-Switch Forwarding Acceptance Test | Critical | SHALL |
+| REQ-INF-PERF-002 | End-to-End Fabric P99 Latency Acceptance Test | Critical | SHALL |
+| REQ-INF-PERF-003 | Network Contribution to Time-to-First-Token Latency Budget | Critical | SHALL NOT exceed |
+| REQ-INF-PERF-004 | Multi-Tenant Inference Throughput Isolation Acceptance Test | High | SHALL NOT exceed |
+| REQ-INF-PERF-005 | Single Link Failure Recovery During Active Inference Serving | Critical | SHALL |
+| REQ-INF-PERF-006 | Frontend Aggregate Bandwidth Throughput Acceptance Test | Critical | SHALL |
+| REQ-INF-PERF-007 | Zero Packet Loss Under Incast Acceptance Test | Critical | SHALL |
+| REQ-INF-PERF-008 | Post-FEC Bit Error Rate Acceptance Test | High | SHALL |
+| REQ-INF-PERF-009 | 24-Hour Sustained Inference Load Stability Acceptance Test | High | SHALL |
+| REQ-INF-PERF-010 | Inferencing Acceptance Test Documentation and Pass/Fail Matrix | High | SHALL |
 
 ## Related Categories
 
-- `04-switching-fabric`
-- `09-rdma-transport`
-- `15-high-availability`
+- `04-switching-fabric` — switching latency and buffer depth design requirements (not acceptance tests)
+- `09-rdma-transport` — lossless transport configuration (PFC/ECN thresholds)
+- `15-high-availability` — failover design, BFD timers, and redundancy requirements
 
 ## Writing Reminder
 
@@ -37,4 +67,3 @@ Start with these topic briefs for technical background:
 - [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — GPU-Direct RDMA throughput and NIC offload acceptance criteria
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
-

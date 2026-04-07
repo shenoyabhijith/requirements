@@ -4,23 +4,53 @@
 
 ## What Belongs Here
 
-Acceptance tests, benchmarks, and evidence needed to prove the network meets the RFP.
+Acceptance tests, benchmarks, and evidence needed to prove the network meets the RFP for distributed training workloads.
 
 ## Team-Specific Focus
 
-Test job completion time impact, GPU utilization, and collective-operation stability.
+Test job completion time (JCT) impact, GPU utilization, and collective-operation stability. Training requirements emphasize NCCL bus bandwidth efficiency, JCT network overhead, long-duration sustained stability, and job continuity under link and switch failures.
 
-## Suggested Requirement Topics
+## Design Themes
 
-- Latency, loss, and throughput acceptance tests
-- Failure-and-recovery benchmark criteria
-- Category-specific validation tied to workload outcomes
+- **Collective performance first:** NCCL all-reduce, all-gather, and reduce-scatter bus bandwidth tests verify the fabric can sustain gradient synchronization at scale.
+- **JCT as the ultimate metric:** Network overhead as a fraction of compute-only JCT captures the combined effect of bandwidth, latency, and congestion on training economics.
+- **Long-duration stability:** 72-hour sustained NCCL tests surface thermal, software, and link-quality issues that short benchmarks miss.
+- **Job continuity under failure:** Training jobs represent days of sunk compute; acceptance tests must verify no job termination under link or switch failures.
+- **Auditability:** Every acceptance criterion requires MLPerf Training logs, NCCL benchmark data, and methodology documentation — not just pass/fail claims.
+
+## Training vs. Inferencing Comparison
+
+| Aspect | Training (this team) | Inferencing |
+|--------|---------------------|------------|
+| Primary latency metric | N/A | P99 TTFT network contribution ≤ 500 µs |
+| Primary throughput metric | NCCL all-reduce ≥ 90% bus bandwidth | Frontend aggregate ≥ 90% rated bandwidth |
+| Incast test ratio | 128:1 | 32:1 |
+| Stability test duration | 72 hours | 24 hours |
+| Link failure recovery | ≤ 5 s, ≥ 90% throughput, no job termination | ≤ 1 s reconvergence, ≥ 95% throughput within 5 s |
+| Switch failure test | REQ-TRN-PERF-009 (job continuity, ≥ 80% within 30 s) | Link failure only |
+| Multi-tenant isolation | N/A | Required (≥ 4 tenants, ≤ 5% degradation) |
+| Benchmark suite | NCCL tests, MLPerf Training | RFC 2544, RFC 2889 |
+
+## Requirement Inventory
+
+| REQ-ID | Title | Priority | Keyword |
+|--------|-------|----------|---------|
+| REQ-TRN-PERF-001 | NCCL All-Reduce Bus Bandwidth Acceptance Test at Pod Scale | Critical | SHALL |
+| REQ-TRN-PERF-002 | Job Completion Time Network Overhead Acceptance Test | Critical | SHALL NOT exceed |
+| REQ-TRN-PERF-003 | 72-Hour Sustained NCCL Stability Acceptance Test | Critical | SHALL |
+| REQ-TRN-PERF-004 | Training Job Continuity Under Single Link Failure | Critical | SHALL |
+| REQ-TRN-PERF-005 | GPU Utilization Acceptance Test During Distributed Training Collective Load | High | SHALL |
+| REQ-TRN-PERF-006 | NCCL All-Gather and Reduce-Scatter Bus Bandwidth Acceptance Test | High | SHALL |
+| REQ-TRN-PERF-007 | Zero Packet Loss Under Training Incast Acceptance Test | Critical | SHALL |
+| REQ-TRN-PERF-008 | Post-FEC Bit Error Rate Acceptance Test for Backend Fabric Links | High | SHALL |
+| REQ-TRN-PERF-009 | Switch Failure Recovery Without Training Job Termination | High | SHALL |
+| REQ-TRN-PERF-010 | Training Acceptance Test Documentation and Pass/Fail Matrix | High | SHALL |
 
 ## Related Categories
 
-- `04-switching-fabric`
-- `09-rdma-transport`
-- `15-high-availability`
+- `04-switching-fabric` — switching latency and buffer depth design requirements (not acceptance tests)
+- `09-rdma-transport` — lossless transport configuration (PFC/ECN thresholds, RDMA transport design)
+- `15-high-availability` — failover design, BFD timers, and redundancy requirements
 
 ## Writing Reminder
 
@@ -37,4 +67,3 @@ Start with these topic briefs for technical background:
 - [nic-hardware-offload.md](../../../research/topics/nic-hardware-offload.md) — GPU-Direct RDMA throughput and NIC offload acceptance criteria
 
 Also review the [vendor blueprints](../../../research/blueprints/) for cross-vendor implementation patterns.
-
