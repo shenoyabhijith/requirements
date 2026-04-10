@@ -1,54 +1,30 @@
-# Requirement: REQ-TRN-CAB-002
+\# REQ-TRN-CAB-002
 
-## Title
 
-Modular Cabling Growth Without Widespread Cable Replacement
 
-## Requirement Statement
+\## Title
 
-The cabling infrastructure **SHALL** support modular, incremental capacity growth such that adding GPU compute nodes to the fabric does not require replacement of more than 10% of existing installed cables in any affected zone or pod.
+Cable plant design for training pod expansion and maintenance
 
-## Rationale
 
-Replacing large portions of installed cabling during expansion introduces extended maintenance windows, increases risk of damaging adjacent active circuits, and disrupts running training jobs. A modular cabling architecture allows new capacity to be brought online by adding cables rather than replacing them, preserving GPU utilization and minimizing operational disruption during growth phases.
 
-## Category
+\## Requirement
 
-- **Domain:** Cabling and Optics
-- **Priority:** High
-- **Applicability:** Both (Inferencing and Training)
+The training network cable plant shall support repeatable pod expansion, structured cable routing, and maintenance access without requiring disruptive recabling of existing production fabric links.
 
-## Technical Parameters
 
-| Parameter | Specification |
-|-----------|--------------|
-| Maximum cable replacement during expansion | Shall not exceed 10% of existing cables per zone |
-| Modular growth unit | Pod or row level |
-| Pre-provisioned patch panel ports | Minimum 50% spare capacity per patch field at initial build |
-| Connector standardization | Uniform connector type within each cabling tier |
 
-## Compliance Criteria
+\## Rationale
 
-Describe how a vendor response will be evaluated:
+Training clusters expand in dense, repeatable patterns and usually depend on large numbers of high-speed links. The cabling design must support growth while minimizing operational disruption and preserving serviceability.
 
-1. **Full Compliance:** Vendor demonstrates a modular cabling design where expansion within any zone or pod requires adding new cables only, with no more than 10% replacement of existing cables, and patch panels have documented spare capacity.
-2. **Partial Compliance:** Vendor's design limits cable replacement to 20% or less per zone during expansion but requires some reconfiguration of existing patch fields.
-3. **Non-Compliance:** Vendor's expansion approach requires widespread cable replacement exceeding 20% of installed cables or complete re-patching of existing pods.
 
-## Dependencies
 
-- REQ-TRN-CAB-001
-- REQ-TRN-CAB-004
+\## Dependencies
 
-## References
+\- 01-network-topology
 
-- TIA-568 Structured Cabling Standard
-- TIA-606 Administration Standard for Telecommunications Infrastructure
+\- 03-spine-leaf-architecture
 
----
+\- 14-power-cooling
 
-*Author: Claude Code Draft*
-*Team: Training*
-*Date Created: 2026-04-16*
-*Last Updated: 2026-04-16*
-*Status: Draft*
