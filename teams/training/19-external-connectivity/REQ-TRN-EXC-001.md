@@ -10,7 +10,7 @@ The external network shall provide a minimum of 5 Tbps sustained and 10 Tbps bur
 
 ## Rationale
 
-Your document states that hyperscale GPU clusters require 1–10+ Tbps of external bandwidth.
+hyperscale GPU clusters require 1–10+ Tbps of external bandwidth.
 “Hyperscale AI Data Center GPUs: 10,000–100,000+ External bandwidth: 1–10+ Tbps”
 
 A 20,000‑GPU training cluster requires high‑volume dataset ingestion and multi‑region synchronization.
