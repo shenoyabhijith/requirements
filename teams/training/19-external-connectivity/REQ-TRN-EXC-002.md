@@ -10,10 +10,9 @@ The system shall export real‑time telemetry for all external‑facing ports at
 
 ## Rationale
 
-Your document specifies:
-“e.g., 5 seconds or less”
-
 Training workloads require rapid detection of congestion and packet loss.
+
+“e.g., 5 seconds or less”
 
 ## Category
 
