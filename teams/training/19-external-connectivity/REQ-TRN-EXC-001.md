@@ -2,20 +2,11 @@
 
 ## Title
 
-Bandwidth Requirements - North South (External)
+North–South External Bandwidth Capacity
 
 ## Requirement Statement
 
-The external (north-south) network shall provide high-bandwidth, low-latency, 
-and highly available connectivity between the AI data center and:
-
-End users (internet/API traffic)
-
-Other data centers / regions
-
-Cloud storage and data sources
-
-Peering and transit providers
+The external network shall provide a minimum of 5 Tbps sustained and 10 Tbps burst north–south bandwidth to support continuous AI training data ingestion and model synchronization.
 
 ## Rationale
 
