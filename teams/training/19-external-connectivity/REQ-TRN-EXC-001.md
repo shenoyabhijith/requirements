@@ -10,53 +10,44 @@ The external network shall provide a minimum of 5 Tbps sustained and 10 Tbps bur
 
 ## Rationale
 
-Hyperscale AI Data Center
-GPUs: 10,000–100,000+
-External bandwidth:
-1–10+ Tbps
+Your document states that hyperscale GPU clusters require 1–10+ Tbps of external bandwidth.
+“Hyperscale AI Data Center GPUs: 10,000–100,000+ External bandwidth: 1–10+ Tbps”
 
-Example (realistic modern AI provider):
-
-Inference-heavy workload:
-
-2–5 Tbps outbound
-
-Training-heavy workload:
-
-0.5–2 Tbps mixed ingress/egress
+A 20,000‑GPU training cluster requires high‑volume dataset ingestion and multi‑region synchronization.
 
 ## Category
 
 Domain: External Connectivity
-
 Priority: Critical
-
 Applicability: Training
 
 ## Technical Parameters
 
-| Parameter | Specification |
-|-----------|--------------|
-| [Metric 1, e.g., Telemetry interval] | [Value, threshold, or range with units; e.g., 5 seconds or less] |
-| [Metric 2, e.g., Port coverage] | [Measurement condition or coverage expectation; e.g., 100% of leaf and spine data-plane ports] |
-| [Metric 3, e.g., Required metrics] | [Operational constraint, limit, or test condition; e.g., queue occupancy, ECN marks, packet discards, and interface utilization] |
+Minimum 5 Tbps sustained throughput
+
+10 Tbps burst capacity
+
+Scalable to 20+ Tbps
+
+Sub‑millisecond metro latency
 
 ## Compliance Criteria
 
 Describe how a vendor response will be evaluated:
 
-1. **Full Compliance:** [What fully meets the requirement, including testable evidence; e.g., vendor demonstrates streaming export of all required metrics for all required ports at intervals of 5 seconds or less.]
-2. **Partial Compliance:** [What partially meets the requirement and what gap remains; e.g., vendor exports only some required metrics, or exports them at intervals greater than 5 seconds.]
-3. **Non-Compliance:** [What clearly fails the requirement; e.g., vendor cannot provide the required metrics, or relies only on manual polling or device-local logs.]
+Full: Demonstrated ability to sustain 5 Tbps and burst to 10 Tbps
+
+Partial: Sustained <5 Tbps or burst <10 Tbps
+
+Non‑Compliance: Cannot meet minimum throughput
 
 ## Dependencies
 
-- [List related REQ-IDs, or write `None`; e.g., REQ-INF-CG-001]
+REQ‑INF‑CG‑001
 
 ## References
 
-- [Relevant IEEE/IETF/OCP or other vendor-neutral standards/specifications; e.g., OpenConfig telemetry models or IETF streaming telemetry references]
-- [Research brief or blueprint summary used to justify the threshold; e.g., `research/topics/streaming-telemetry.md`]
+IETF, OCP, OpenConfig telemetry models
 
 ---
 
