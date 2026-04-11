@@ -43,9 +43,4 @@ Backbone routing
 IETF BGP standards
 
 ---
-
-*Author: [Student Name, e.g., Jane Smith]*  
-*Team: [Inferencing | Training; e.g., Inferencing]*  
-*Date Created: [YYYY-MM-DD, e.g., 2026-03-09]*  
-*Last Updated: [YYYY-MM-DD, e.g., 2026-03-09]*  
-*Status: [Draft | Review | Final; e.g., Draft]*
+*Author: Qasim Cheema *Team: Training *Date Created: 2026-4-8 *Last Updated: 2026-4-11 *Status: Final
