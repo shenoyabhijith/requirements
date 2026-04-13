@@ -6,25 +6,27 @@ NAT Prohibition on Backend Training Fabric
 
 ## Requirement Statement
 
-The training backend network **SHALL NOT** use network address translation (NAT) between GPU compute nodes participating in collective operations.
+The backend network **SHALL NOT** use network address translation (NAT) between GPU compute nodes participating in collective operations or distributed inference. NAT **MAY** be permitted at the external connectivity boundary where client traffic enters the inference fabric.
 
 ## Rationale
 
-RDMA over Converged Ethernet (RoCEv2) transport relies on end-to-end IP address consistency for connection management and memory registration. NAT modifies packet headers in ways that break RDMA queue pair associations, invalidate memory region keys, and add per-packet processing latency that degrades collective operation throughput. At 20,000 to 30,000 GPU scale, even microseconds of additional per-packet latency from NAT devices compound across thousands of flows during all-reduce operations, directly increasing job completion time and reducing GPU utilization.
+RDMA over Converged Ethernet (RoCEv2) transport relies on end-to-end IP address consistency for connection management and memory registration. NAT modifies packet headers in ways that break RDMA queue pair associations, invalidate memory region keys, and add per-packet processing latency that degrades collective operation throughput. This applies equally to training collective operations and distributed inference tensor-parallel communication. At 20,000 to 30,000 GPU scale, even microseconds of additional per-packet latency from NAT devices compound across thousands of flows, directly increasing job completion time and reducing GPU utilization. However, client-facing inference API endpoints often require NAT at the external boundary to translate between public or corporate addresses and internal service VIPs, which is acceptable because that traffic does not use RDMA transport.
 
 ## Category
 
 - **Domain:** IP Addressing
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 
 | Parameter | Specification |
 |-----------|--------------|
-| NAT restriction scope | All links and paths between GPU compute nodes on the backend training fabric |
-| Affected traffic | RoCEv2, GPU-Direct RDMA, and all collective operation traffic |
+| NAT restriction scope | All links and paths between GPU compute nodes on the backend fabric (training and inference) |
+| Affected traffic | RoCEv2, GPU-Direct RDMA, collective operation traffic, and distributed inference tensor-parallel traffic |
 | Address consistency | Source and destination IP addresses unchanged end-to-end across the backend fabric |
+| External boundary NAT | Permitted at the external connectivity boundary for client-facing inference traffic |
+| NAT boundary documentation | Clear identification of which interfaces perform NAT and which do not |
 | Applicable address families | IPv4 and IPv6 |
 
 ## Compliance Criteria

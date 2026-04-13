@@ -16,7 +16,7 @@ Without a structured test documentation package, individual benchmark results ca
 
 - **Domain:** Performance Testing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

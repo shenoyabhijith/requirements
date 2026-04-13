@@ -16,7 +16,7 @@ Backend fabric links carry RDMA traffic for gradient synchronization during dist
 
 - **Domain:** Performance Testing
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

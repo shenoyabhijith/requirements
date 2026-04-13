@@ -35,7 +35,7 @@ Distributed training collective operations and inferencing fan-out queries gener
 
 ## Dependencies
 
-- None
+- REQ-TRN-RT-002
 
 ## References
 

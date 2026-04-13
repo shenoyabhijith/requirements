@@ -6,7 +6,7 @@ Multipath Forwarding Preservation During Single Link Failure
 
 ## Requirement Statement
 
-The training fabric underlay **SHALL** maintain equal-cost multipath forwarding across all remaining paths within 50 milliseconds of a single link failure, independent of the number of prefixes in the routing table.
+The training fabric underlay **SHALL** support BGP Prefix-Independent Convergence (PIC) and maintain equal-cost multipath forwarding across all remaining paths within 50 milliseconds of a single link failure, independent of the number of prefixes in the routing table.
 
 ## Rationale
 
@@ -22,10 +22,12 @@ Training jobs execute collective operations continuously across thousands of GPU
 
 | Parameter | Specification |
 |-----------|--------------|
-| Local failover time | 50 milliseconds or less after single link failure |
+| Local PIC failover time | 50 milliseconds or less after single link failure or next-hop unreachable detection |
+| Remote PIC failover time | 500 milliseconds or less for prefixes whose backup next-hop must be learned via BGP update propagation |
 | ECMP path reduction | At most one path removed (the failed link) |
 | Convergence scaling | Independent of prefix count in the routing table |
-| Failure detection mechanism | BFD or equivalent hardware-offloaded detection with intervals of 50 milliseconds and a detection multiplier of 3 (150 ms detection time) |
+| Backup path pre-computation | Platform shall maintain pre-computed backup paths for all ECMP and non-ECMP prefixes |
+| Failure detection mechanism | BFD or equivalent hardware-offloaded detection with intervals of 50 milliseconds and a detection multiplier of 3 (150 ms detection time); PIC failover triggered by BFD session-down events without waiting for BGP hold-timer expiry |
 | Traffic loss during failover | No sustained packet loss beyond the detection interval |
 
 ## Compliance Criteria
