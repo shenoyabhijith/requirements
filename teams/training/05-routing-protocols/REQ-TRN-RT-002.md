@@ -16,7 +16,7 @@ Distributed training collective operations such as all-reduce and all-gather gen
 
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Both
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 
