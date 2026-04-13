@@ -64,6 +64,7 @@ CATEGORY_CODE_TO_DOMAIN = {code: domain for _, code, domain in CATEGORY_INFO}
 
 VALID_PRIORITIES = {"Critical", "High", "Medium", "Low"}
 VALID_APPLICABILITY = {"Inferencing", "Training", "Both"}
+APPLICABILITY_ALIASES = {"Both (Inferencing and Training)": "Both"}
 VALID_STATUS = {"Draft", "Review", "Final"}
 
 REQ_ID_RE = re.compile(r"^REQ-(INF|TRN)-([A-Z]{2,4})-(\d{3})$")
@@ -388,6 +389,7 @@ def validate_requirement_md(file_path: Path) -> ValidationResult:
     domain = category.get("domain", "")
     priority = category.get("priority", "")
     applicability = category.get("applicability", "")
+    applicability = APPLICABILITY_ALIASES.get(applicability, applicability)
     expected_domain = CATEGORY_DIR_TO_DOMAIN.get(file_path.parent.name)
     if not domain:
         result.error("Category Domain is missing")
@@ -499,8 +501,9 @@ def validate_requirement_json(file_path: Path) -> ValidationResult:
             result.error(f"Category domain '{category.get('domain')}' does not match directory '{file_path.parent.name}'")
         if category.get("priority") not in VALID_PRIORITIES:
             result.error(f"Invalid priority value: '{category.get('priority')}'")
-        if category.get("applicability") not in VALID_APPLICABILITY:
-            result.error(f"Invalid applicability value: '{category.get('applicability')}'")
+        raw_applicability = category.get("applicability", "")
+        if APPLICABILITY_ALIASES.get(raw_applicability, raw_applicability) not in VALID_APPLICABILITY:
+            result.error(f"Invalid applicability value: '{raw_applicability}'")
 
     parameters = data.get("technical_parameters", [])
     if not isinstance(parameters, list) or not parameters:
