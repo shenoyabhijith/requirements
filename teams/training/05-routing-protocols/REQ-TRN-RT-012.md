@@ -16,7 +16,7 @@ At 20,000 to 30,000 GPU scale, a software bug or misconfiguration on a single sw
 
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Both
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

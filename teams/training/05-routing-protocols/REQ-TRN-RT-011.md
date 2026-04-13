@@ -16,7 +16,7 @@ A hierarchical address plan is only effective if the routing layer enforces it. 
 
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Both
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

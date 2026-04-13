@@ -16,7 +16,7 @@ During planned control-plane restarts such as software upgrades or process resta
 
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Both
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

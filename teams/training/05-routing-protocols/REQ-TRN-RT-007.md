@@ -16,7 +16,7 @@ BFD is the primary failure detection mechanism that triggers fast convergence in
 
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Both
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 
