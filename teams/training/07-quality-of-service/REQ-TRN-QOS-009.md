@@ -6,7 +6,7 @@ End-to-End QoS Marking Preservation
 
 ## Requirement Statement
 
-QoS markings **SHALL** be preserved or appropriately translated across the full data path, with DSCP values verified as intact at each hop from source NIC to destination NIC.
+QoS markings **SHALL** be preserved or appropriately translated across the full data path, with DSCP values verified as intact at each hop from source NIC to destination NIC. Intermediate devices **SHALL NOT** overwrite, ignore, or inconsistently reinterpret traffic markings in a way that defeats end-to-end QoS policy intent.
 
 ## Rationale
 
@@ -23,9 +23,13 @@ If any device in the path overwrites, strips, or remaps a DSCP value, downstream
 | Parameter | Specification |
 |-----------|--------------|
 | Marking preservation | DSCP values unchanged from source NIC to destination NIC on all intra-fabric paths |
+| DSCP trust | All switch ports carrying classified traffic SHALL trust incoming DSCP markings |
+| Reclassification prohibition | No device SHALL reclassify traffic to a different DSCP or queue unless explicitly documented in the QoS policy |
+| Default DSCP override | Devices SHALL NOT apply a default DSCP of zero to classified traffic |
 | Verification coverage | 100% of device roles (host NIC, leaf, spine, super-spine) verified |
 | Translation documentation | Any intentional DSCP translation at a boundary device documented with source and destination values |
 | Verification method | Packet capture or marking-aware telemetry confirming DSCP at ingress and egress of each hop |
+| Audit capability | Configuration auditable to confirm DSCP trust state on 100% of ports |
 
 ## Compliance Criteria
 

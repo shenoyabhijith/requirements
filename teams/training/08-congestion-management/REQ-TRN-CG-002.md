@@ -16,7 +16,7 @@ PFC pause frames can propagate hop-by-hop through a Clos fabric when a single en
 
 - **Domain:** Congestion Management
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

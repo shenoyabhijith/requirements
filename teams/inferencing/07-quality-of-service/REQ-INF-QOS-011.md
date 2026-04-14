@@ -6,7 +6,7 @@ Per-Class Queue and Latency Monitoring for Inference Traffic
 
 ## Requirement Statement
 
-The operator **SHALL** monitor queue occupancy, latency, drop events, and class utilization for inference traffic classes, with per-class counters exported at intervals of 5 seconds or less.
+The operator **SHALL** monitor queue occupancy, latency, drop events, and class utilization for inference traffic classes, with per-class counters exported at intervals of 5 seconds or less on every port that implements QoS policies.
 
 ## Rationale
 
@@ -27,6 +27,8 @@ Without per-class monitoring, operators cannot determine whether a latency spike
 | Coverage | 100% of inference-path leaf and spine switches |
 | Historical retention | Minimum 24 hours of per-class monitoring data |
 | Alerting | Threshold-based alerts per class (e.g., real-time inference queue above 60% for 30 seconds) |
+| Class identification | Counters labeled by traffic class name or DSCP/priority value |
+| Export format | Counters exportable via gNMI, SNMP, or REST API |
 
 ## Compliance Criteria
 

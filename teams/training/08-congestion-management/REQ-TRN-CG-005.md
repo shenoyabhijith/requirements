@@ -16,7 +16,7 @@ ECN marking on switches (REQ-TRN-CG-001) is effective only when senders react to
 
 - **Domain:** Congestion Management
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

@@ -16,7 +16,7 @@ Operators cannot verify that ECN thresholds, PFC watchdog timers, and buffer all
 
 - **Domain:** Congestion Management
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

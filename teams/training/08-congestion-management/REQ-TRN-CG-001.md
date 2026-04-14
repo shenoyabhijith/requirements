@@ -16,7 +16,7 @@ Distributed training collective operations generate synchronized traffic bursts 
 
 - **Domain:** Congestion Management
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 
