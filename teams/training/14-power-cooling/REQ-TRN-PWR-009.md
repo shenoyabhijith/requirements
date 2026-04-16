@@ -27,6 +27,8 @@ Large-scale AI training jobs run continuously for days or weeks at near-maximum 
 | Maximum rack inlet humidity | 60% relative humidity per ASHRAE A1 recommended envelope |
 | Cooling capacity per GPU rack | Matched to rack power rating (minimum 1:1 kW electrical to kW thermal rejection) |
 | Ambient design temperature | Cooling plant sized for local 0.4% annual dry-bulb design temperature |
+| Cooling headroom | Minimum 15% above measured peak thermal output |
+| Design conditions | Worst-case ASHRAE 0.4% design dry-bulb temperature, not average conditions |
 
 ## Compliance Criteria
 

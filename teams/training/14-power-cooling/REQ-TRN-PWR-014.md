@@ -28,6 +28,7 @@ Uncontained airflow in high-density GPU environments leads to hot-air recirculat
 | Maintenance bypass valves | Installed on all CDU and cooling unit connections |
 | Service access clearance | Minimum 1.2 m (4 ft) on serviceable sides of cooling equipment |
 | Blanking panels | Required in all unused rack unit positions |
+| Coolant temperature tolerance | Supply coolant temperature maintained within ±1°C of setpoint for liquid-cooled systems |
 
 ## Compliance Criteria
 

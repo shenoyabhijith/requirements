@@ -29,6 +29,7 @@ As-built documentation is essential for safe operation, troubleshooting, and fut
 | Fault-domain maps | Visual mapping of each rack to its power and cooling fault domain |
 | Delivery timeline | Within 30 days of commissioning completion per phase |
 | Document formats | Native-editable (e.g., DWG, Visio) and PDF |
+| Capacity forecasting | Documentation includes 18-month capacity forecast updated every 30 days |
 
 ## Compliance Criteria
 

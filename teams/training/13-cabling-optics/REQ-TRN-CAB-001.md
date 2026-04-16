@@ -26,6 +26,7 @@ Large-scale GPU deployments grow incrementally as workload demand increases. A s
 | Expansion GPU count supported | 30,000 GPUs minimum |
 | Backbone fiber capacity at initial build | Sized for 30,000-GPU buildout |
 | Pathway fill ratio at initial deployment | Shall not exceed 60% of rated pathway capacity |
+| Spare fiber strands | Minimum 40% spare dark fiber strands on backbone routes |
 
 ## Compliance Criteria
 

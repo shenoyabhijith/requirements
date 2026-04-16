@@ -26,6 +26,7 @@ A cabling plant sized only for current production needs cannot absorb the simult
 | Minimum spare copper port capacity at patch panels | 20% above production requirements |
 | Concurrent maintenance capacity | At least 1 backbone segment serviceable without reducing production below N+1 redundancy |
 | Expansion fiber pre-provisioning | Dark fibers installed for 30,000-GPU buildout |
+| Spare patch panel positions | Minimum 25% spare patch panel positions at each patching field |
 
 ## Compliance Criteria
 

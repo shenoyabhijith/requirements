@@ -28,6 +28,7 @@ GPU interconnect and spine-leaf fabrics require high-bandwidth optical links wit
 | Fiber types | Single-mode (OS2) and multimode (OM4/OM5) as required by reach |
 | Minimum link availability | 99.999% per optical circuit |
 | Maximum insertion loss budget | Per IEEE 802.3df link budget tables |
+| Digital Diagnostic Monitoring | All transceivers SHALL support DDM/DOM for Tx power, Rx power, temperature, voltage, and bias current |
 
 ## Compliance Criteria
 

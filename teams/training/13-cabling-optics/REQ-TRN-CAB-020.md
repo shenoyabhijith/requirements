@@ -28,6 +28,8 @@ Accurate as-built documentation is essential for ongoing operations, capacity pl
 | Printable format | PDF at minimum 1:100 scale for floor plans |
 | Test result documentation | Optical loss test results for every fiber link per TIA-568 |
 | Record update requirement | Updated within 30 days of any subsequent change |
+| Machine-readable format | Cable records available in CSV, JSON, or API-queryable database |
+| Ownership mapping | Each cable and pathway mapped to operational ownership boundary |
 
 ## Compliance Criteria
 

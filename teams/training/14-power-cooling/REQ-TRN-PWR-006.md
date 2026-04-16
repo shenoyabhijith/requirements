@@ -27,6 +27,7 @@ Large-scale AI training jobs span thousands of GPUs across multiple racks and ro
 | Fault domain capacity fraction | No single fault domain exceeds 12.5% of total cluster capacity |
 | Minimum number of independent power fault domains | 8 |
 | Minimum number of independent cooling fault domains | 8 |
+| Maximum GPU impact per fault domain | No single fault domain failure affects more than 5% of total GPU population |
 
 ## Compliance Criteria
 

@@ -28,6 +28,7 @@ Visibility into power and cooling performance is essential for capacity planning
 | Liquid cooling metrics | Coolant flow rate (L/min), supply/return temperature (°C), pressure (kPa) |
 | Supported protocols | Modbus TCP, BACnet/IP, or SNMP v2c/v3 |
 | Data retention | Minimum 90 days at full resolution |
+| Alert thresholds | Automated alerts when utilization exceeds 80% of rated capacity per circuit or cooling loop |
 
 ## Compliance Criteria
 

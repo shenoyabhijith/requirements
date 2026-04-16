@@ -27,6 +27,7 @@ In a facility with tens of thousands of optical and copper connections, the abse
 | Database update latency | Within 24 hours of any change |
 | Label durability | Shall remain legible for a minimum of 10 years under data center conditions |
 | Information per label | Port ID, destination, cable type, network plane |
+| Machine-readable labels | Labels include machine-readable encoding (barcode or QR code) for automated scanning |
 
 ## Compliance Criteria
 
