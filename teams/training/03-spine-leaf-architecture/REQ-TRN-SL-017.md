@@ -6,7 +6,7 @@ Maintenance, Replacement, and Technology Refresh with Controlled Impact
 
 ## Requirement Statement
 
-The fabric **SHALL** support maintenance, replacement, and technology refresh of switches, optics, and cabling with controlled impact to live operations, ensuring that no single maintenance event reduces aggregate fabric bandwidth by more than 1/N (where N is the number of spine switches) and that affected traffic reconverges within 1 second.
+The fabric **SHALL** support maintenance, replacement, and technology refresh of switches, optics, and cabling with controlled impact to live operations, ensuring that no single maintenance event reduces aggregate fabric bandwidth by more than 1/N (where N is the number of spine switches) and that affected traffic reconverges within 1 second, with no more than 5% throughput reduction and traffic drained within 30 seconds before maintenance begins.
 
 ## Rationale
 

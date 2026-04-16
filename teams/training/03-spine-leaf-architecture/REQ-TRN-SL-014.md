@@ -26,6 +26,7 @@ Mixing production GPU collective traffic with storage, management, or out-of-ban
 | Separation mechanism | Dedicated leaf switches, VRFs, VLANs, or physically independent networks |
 | Cross-domain traffic | Permitted only through defined firewall or policy enforcement points |
 | Out-of-band management | Physically independent network (not shared with production fabric) |
+| Security enforcement | ACLs or firewall policies at interconnection points between traffic domains |
 
 ## Compliance Criteria
 

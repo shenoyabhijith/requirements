@@ -27,6 +27,7 @@ Determining whether a network congestion event, power fluctuation, or cooling an
 | Correlation capability | Infrastructure events linkable to training job performance metrics by timestamp |
 | Supported data sources | Network switches, power distribution, cooling systems, GPU compute nodes, job schedulers |
 | Timestamp format | UTC with sub-second precision (millisecond or better) |
+| Inference correlation | Infrastructure events correlated with inference application latency and error rates |
 
 ## Compliance Criteria
 

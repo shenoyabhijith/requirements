@@ -26,6 +26,7 @@ Distributed training relies on tightly synchronized collective operations across
 | Detectable conditions | Link failure, congestion threshold breach, PFC storm, ECN saturation, thermal exceedance, power anomaly, cooling failure |
 | Alert delivery | Automated notification to operations team and event management system |
 | False positive rate | Shall not exceed 1% of total alerts per 24-hour period |
+| Inference detection latency | 30 seconds for partial failures affecting user-facing services |
 
 ## Compliance Criteria
 

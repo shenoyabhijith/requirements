@@ -28,6 +28,7 @@ Training workloads generate sustained, bursty collective communication patterns 
 | Power metrics | Per-rack and per-PDU power loading in kW |
 | Thermal metrics | Inlet and outlet air temperature per rack, coolant supply and return temperature |
 | Cooling metrics | Cooling unit delivery status, fan speed, and capacity utilization percentage |
+| Inference export interval | 10 seconds for inference infrastructure telemetry |
 
 ## Compliance Criteria
 

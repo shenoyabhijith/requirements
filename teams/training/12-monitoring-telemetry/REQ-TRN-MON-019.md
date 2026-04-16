@@ -27,6 +27,7 @@ Different teams require different views of the same underlying telemetry data. O
 | Capacity planning views | Utilization trends, growth projections, headroom analysis, power and cooling forecasts |
 | Customization | User-configurable dashboard layouts and saved views |
 | Access control | Role-based access to dashboards and underlying data |
+| Dashboard refresh | Real-time dashboards with refresh interval of 10 seconds or less |
 
 ## Compliance Criteria
 

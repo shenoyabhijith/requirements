@@ -16,7 +16,7 @@ A monitoring system that reports inaccurate data, fails to deliver alarms, or ap
 
 - **Domain:** Monitoring and Telemetry
 - **Priority:** High
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 

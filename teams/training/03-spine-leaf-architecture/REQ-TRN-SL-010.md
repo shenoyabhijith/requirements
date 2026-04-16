@@ -6,7 +6,7 @@ Structured Expansion Without Widespread Production Recabling
 
 ## Requirement Statement
 
-The network architecture **SHALL** permit structured expansion from the initial 20,000-GPU deployment to 30,000 GPUs without widespread recabling of active production environments, limiting physical cable changes to new leaf switch uplinks and new compute node connections only.
+The network architecture **SHALL** permit structured expansion from the initial 20,000-GPU deployment to 30,000 GPUs without widespread recabling of active production environments, limiting physical cable changes to new leaf switch uplinks and new compute node connections only, with less than 5% throughput impact to existing production traffic during expansion activities.
 
 ## Rationale
 

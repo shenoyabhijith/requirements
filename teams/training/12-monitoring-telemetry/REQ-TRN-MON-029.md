@@ -16,7 +16,7 @@ If the monitoring system itself fails silently, operators lose visibility into i
 
 - **Domain:** Monitoring and Telemetry
 - **Priority:** Critical
-- **Applicability:** Training
+- **Applicability:** Both (Inferencing and Training)
 
 ## Technical Parameters
 
