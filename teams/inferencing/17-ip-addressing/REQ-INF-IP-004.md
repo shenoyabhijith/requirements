@@ -30,6 +30,8 @@ Inference workloads scale dynamically — orchestrators add GPU compute instance
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** New instances receive addresses within 30 seconds; deallocation within 60 seconds; allocation is API-driven; pool is sized for 2x max instances; no duplicate addresses.
 2. **Partial Compliance:** Allocation occurs but exceeds 30 seconds (up to 60 seconds), or pool sizing is less than 2x, or some allocations are manual.
 3. **Non-Compliance:** Address allocation is manual, or allocation time exceeds 60 seconds, or duplicate addresses are possible.

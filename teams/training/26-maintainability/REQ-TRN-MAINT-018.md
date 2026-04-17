@@ -28,6 +28,8 @@ Expansion from 20,000 to 30,000 GPUs involves construction activities adjacent t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Expansion plans demonstrate that no existing service access point is obstructed for more than 24 hours, with temporary alternative access documented for any period of obstruction.
 2. **Partial Compliance:** Most service access points are preserved during expansion but specific points are obstructed for more than 24 hours with documented mitigation plans.
 3. **Non-Compliance:** Expansion plans do not address service access preservation, or multiple access points are obstructed indefinitely during construction.

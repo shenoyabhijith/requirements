@@ -30,6 +30,8 @@ Inferencing services operate continuously to serve user-facing requests. Even br
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Detection, suppression, and barrier integrity in operational inference zones are preserved during adjacent expansion; modifications are completed within 2 hours; temporary protection is deployed within 15 minutes; and no inference service disruption results from fire protection modifications.
 2. **Partial Compliance:** Fire protection is generally maintained but modifications exceed the 2-hour window, or temporary protection deployment exceeds 15 minutes.
 3. **Non-Compliance:** Adjacent construction degrades fire protection in operational inference zones without compensating measures.

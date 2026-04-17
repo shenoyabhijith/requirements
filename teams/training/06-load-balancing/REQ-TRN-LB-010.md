@@ -29,6 +29,8 @@ Front-end load balancing handles bursty, connection-oriented north-south traffic
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates logical or physical separation between front-end load balancing and RDMA transport domains; no shared forwarding path exists; separate QoS policies are applied to each domain; a failure in the front-end load balancing infrastructure does not impact RDMA transport availability.
 2. **Partial Compliance:** Vendor separates the domains but shares some infrastructure components (e.g., common management plane or shared uplinks) that could create partial contention or correlated failures.
 3. **Non-Compliance:** Front-end load-balanced traffic and RDMA transport traffic share the same forwarding infrastructure and load balancing devices without separation.

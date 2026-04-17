@@ -28,6 +28,8 @@ AI datacenter operations depend on the coordinated function of multiple infrastr
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Documentation includes dedicated records for all eight required disciplines, each containing design drawings, equipment schedules, and operational descriptions, with cross-references at discipline boundaries.
 2. **Partial Compliance:** Documentation covers at least six of eight disciplines with the required content, with a plan to complete remaining disciplines within 30 days.
 3. **Non-Compliance:** Fewer than six disciplines are documented, or any discipline lacks both design drawings and equipment schedules.

@@ -30,6 +30,8 @@ Inferencing clusters serving multiple tenants must detect and respond to securit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates centralized security event log export from all network devices to a SIEM platform at 500,000+ EPS peak with log delivery latency at or below 30 seconds. Logs are in structured, machine-parseable format with 90-day online retention.
 2. **Partial Compliance:** Vendor exports security logs but peak ingestion capacity is below 500,000 EPS, or log delivery latency exceeds 30 seconds, or some device types (e.g., DPUs) are not included as log sources.

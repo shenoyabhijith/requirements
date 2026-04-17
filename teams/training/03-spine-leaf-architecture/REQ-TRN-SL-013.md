@@ -30,6 +30,8 @@ At 20,000-GPU scale, the leaf-to-spine tier can require thousands of high-speed 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a cable management design with structured pathways, TIA-606 compliant labeling, documented bend-radius compliance, tray fill ratios at or below 50% at initial deployment, and physical segregation of data and power cabling.
 2. **Partial Compliance:** Vendor provides structured pathways and labeling but tray fill exceeds 50% at initial deployment, or segregation between data and power cabling is incomplete.
 3. **Non-Compliance:** Vendor does not provide a structured cable management plan, or cables are routed without defined pathways, labeling, or bend-radius controls.

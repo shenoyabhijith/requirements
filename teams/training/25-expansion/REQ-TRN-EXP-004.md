@@ -28,6 +28,8 @@ GPU compute facilities supporting inferencing and training workloads must mainta
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a phased work sequence that avoids any full facility shutdown, limits individual production impact events to 4 hours or less, and includes written risk assessments for work near live production equipment.
 2. **Partial Compliance:** Vendor avoids full facility shutdowns but cannot limit individual production impact events to 4 hours, or does not provide risk assessments for all work near live equipment.
 3. **Non-Compliance:** Vendor expansion plan requires one or more full facility shutdowns, or does not address production impact sequencing.

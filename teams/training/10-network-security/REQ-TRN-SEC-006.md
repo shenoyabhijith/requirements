@@ -30,6 +30,8 @@ Training clusters contain hundreds of switches whose management and control-plan
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates automated TLS certificate provisioning and renewal via ACME or equivalent on all switches, with 90-day maximum validity and revocation within 4 hours. Both management and control-plane sessions are covered.
 2. **Partial Compliance:** Vendor supports automated certificate management but with validity periods exceeding 90 days, or revocation exceeds 4 hours, or only management interfaces are covered without control-plane sessions.

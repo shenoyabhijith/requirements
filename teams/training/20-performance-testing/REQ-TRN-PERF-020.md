@@ -31,6 +31,8 @@ Contaminated fiber endfaces are the leading cause of optical link problems in da
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** 100% of connectors inspected before initial mating; acceptance per IEC 61300-3-35; failed connectors cleaned and re-inspected; results documented per connector; re-inspection after any disconnection.
 2. **Partial Compliance:** Inspection covers less than 100% (but at least 80%), or acceptance criteria are applied but not per IEC 61300-3-35, or re-inspection after disconnection is not enforced.
 3. **Non-Compliance:** Connector inspection is not performed, or connectors are mated without inspection, or contaminated connectors are knowingly placed into service.

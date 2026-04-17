@@ -28,6 +28,8 @@ Monolithic deployment models require all subsystems to be ready simultaneously, 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a modular deployment architecture where compute, network, storage, power, and cooling modules can each be deployed, commissioned, and tested independently, with module sizes not exceeding 2,500 GPUs.
 2. **Partial Compliance:** Vendor supports modular deployment for some but not all subsystem types, or module sizes exceed 2,500 GPUs.
 3. **Non-Compliance:** Vendor requires monolithic deployment of all subsystems simultaneously, or modules cannot be commissioned independently.

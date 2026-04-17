@@ -30,6 +30,8 @@ Inferencing environments frequently serve multiple models, customers, or busines
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates EVPN-VXLAN with both Type-2 and Type-5 routes; supports at least 64 VRF instances and 4,000 VNIs concurrently; symmetric IRB is operational for inter-subnet routing; MTU accommodates VXLAN overhead without fragmenting 9,000-byte payloads.
 2. **Partial Compliance:** Vendor supports EVPN-VXLAN but only Type-5 (IP-VRF), or supports fewer than 64 VRFs or 4,000 VNIs, or does not support symmetric IRB.
 3. **Non-Compliance:** Vendor does not support EVPN-VXLAN, or tenant isolation relies solely on ACLs without overlay encapsulation.

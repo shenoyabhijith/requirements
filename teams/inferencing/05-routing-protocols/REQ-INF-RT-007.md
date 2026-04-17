@@ -30,6 +30,8 @@ Inference service VIPs and anycast addresses are advertised into the routing dom
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Prefix filters enforced inbound and outbound on 100% of inference BGP sessions; authorized prefixes documented and version-controlled; max-prefix limits configured; unapproved prefixes denied by default.
 2. **Partial Compliance:** Prefix filters exist but are not applied on all sessions, or max-prefix limits are not configured, or the prefix list is not version-controlled.
 3. **Non-Compliance:** No prefix filtering on inference BGP sessions, or all prefixes are accepted without filtering.

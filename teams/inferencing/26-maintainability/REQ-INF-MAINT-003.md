@@ -28,6 +28,8 @@ Inference workloads serve latency-sensitive user requests. When a service zone d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design demonstrates service access paths that avoid active service zones and support restoration of any single service zone within 30 minutes, verified through timed restoration tests during commissioning.
 2. **Partial Compliance:** Most service zones can be restored within 30 minutes but specific zones require longer or involve traversal of active zones with documented mitigations.
 3. **Non-Compliance:** Restoration times routinely exceed 30 minutes, or service access paths require traversal of active service zones.

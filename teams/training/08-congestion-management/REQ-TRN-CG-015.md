@@ -29,6 +29,8 @@ Distributed training collective operations require full bisection bandwidth — 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Backend GPU interconnect tier is non-blocking (1:1 or better oversubscription); oversubscription ratios are documented per tier with workload justification; any tier exceeding 1:1 has documented analysis showing collective performance is not materially impaired.
 2. **Partial Compliance:** Backend oversubscription slightly exceeds 1:1 (up to 1.2:1) with documented justification and performance validation.
 3. **Non-Compliance:** Backend GPU interconnect fabric is oversubscribed beyond 1.2:1 without justification, or oversubscription ratios are not documented.

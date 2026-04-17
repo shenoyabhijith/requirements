@@ -29,6 +29,8 @@ In a Clos fabric, leaf switches connect to spine switches to reach the rest of t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Every leaf switch uplinks to at least 4 spine switches (or the full spine count); loss of any single spine does not isolate any node or pod; bandwidth reduction is bounded to 1/N; ECMP rebalances within 50 milliseconds.
 2. **Partial Compliance:** Leaf switches uplink to multiple spines but some leaf switches connect to fewer than 4, or rebalancing exceeds 50 milliseconds.
 3. **Non-Compliance:** Any leaf switch uplinks to a single spine switch, or the failure of one spine switch isolates one or more training nodes.

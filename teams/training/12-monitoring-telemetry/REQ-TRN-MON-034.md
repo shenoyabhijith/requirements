@@ -30,6 +30,8 @@ A monitoring system that reports inaccurate data, fails to deliver alarms, or ap
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides a commissioning plan that addresses all four validation areas with defined acceptance criteria, and commits to delivering documented test results before production handoff.
 2. **Partial Compliance:** Vendor addresses some but not all validation areas, or commissioning plan lacks specific acceptance criteria or documented deliverables.

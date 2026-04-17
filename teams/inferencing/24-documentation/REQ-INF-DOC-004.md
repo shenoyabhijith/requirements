@@ -29,6 +29,8 @@ Inference infrastructure requires as-built records that serve multiple operation
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** As-built records support all four use cases, include current configuration, capacity utilization, and revision history, and are updated within 10 business days of infrastructure changes.
 2. **Partial Compliance:** Records support at least three of four use cases, or the 10-business-day update target is met for most but not all record types.
 3. **Non-Compliance:** Records support fewer than three use cases, or no structured update process exists for inference as-built records.

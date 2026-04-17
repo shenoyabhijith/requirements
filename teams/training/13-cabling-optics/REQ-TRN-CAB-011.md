@@ -31,6 +31,8 @@ Excessive variety in optic types, connector styles, and fiber classes increases 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor uses three or fewer transceiver form factors, standardizes on LC and MPO/MTP connectors, specifies OS2 and OM4/OM5 fiber classes matched to reach, implements a documented polarity management scheme, and meets IEC 61300-3-35 endface quality criteria.
 2. **Partial Compliance:** Vendor meets most standardization requirements but uses four transceiver form factors, or does not document a polarity management scheme.
 3. **Non-Compliance:** Vendor uses more than four transceiver form factors, mixes incompatible connector types, or does not specify fiber classes aligned with reach requirements.

@@ -30,6 +30,8 @@ Inference environments carry two distinct traffic profiles: east-west traffic fo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates physically distinct east-west and north-south optical pathways, east-west capacity at or above 80% of bisection bandwidth, north-south capacity at or above planned client rate plus 30%, and all links at 400 Gbps minimum.
 2. **Partial Compliance:** Vendor provides logically distinct but partially shared physical pathways, or north-south headroom is between 15% and 30%.
 3. **Non-Compliance:** Vendor does not separate east-west and north-south pathways, or north-south headroom is below 15%, or per-link rate is below 400 Gbps.

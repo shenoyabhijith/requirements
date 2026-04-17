@@ -32,6 +32,8 @@ GPU compute infrastructure depends on the coordinated reliability of multiple di
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a commissioning plan that explicitly includes all seven listed disciplines with defined test procedures for each.
 2. **Partial Compliance:** Vendor includes most disciplines but omits one or more from the commissioning scope.
 3. **Non-Compliance:** Vendor limits commissioning to fewer than half of the listed disciplines or does not define discipline-specific test procedures.

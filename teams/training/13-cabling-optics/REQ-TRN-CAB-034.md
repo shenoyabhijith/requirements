@@ -30,6 +30,8 @@ In a training fabric with thousands of optical links, a single failed strand, di
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates fault isolation to strand level within 15 minutes, provides visual fault locator access at all patch panels, supports optical power monitoring with threshold alarms on all transceivers, and labels per TIA-606 with logical mapping.
 2. **Partial Compliance:** Vendor achieves fault isolation within 15-30 minutes, or visual fault locator access is available at 80% or more of patch panels, or optical power monitoring covers at least 90% of transceivers.
 3. **Non-Compliance:** Vendor cannot isolate faults within 30 minutes, lacks visual fault locator access, or does not provide optical power monitoring on active transceivers.

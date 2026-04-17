@@ -29,6 +29,8 @@ When congestion occurs, operators must quickly determine where it is (which rail
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Per-port, per-queue congestion counters (queue depth, ECN marks, PFC pauses, drops, retransmissions) are available on 100% of leaf and spine switches; counters are correlated to rail/pod/rack/service; export interval is 5 seconds or less.
 2. **Partial Compliance:** Congestion counters are available but only at per-port granularity (not per-queue), or correlation to failure domains is not automated.
 3. **Non-Compliance:** Congestion visibility is limited to device-level aggregates, or counters are not available on all switches.

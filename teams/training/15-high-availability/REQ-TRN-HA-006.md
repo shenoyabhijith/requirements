@@ -29,6 +29,8 @@ When a link or switch fails, only flows that were using the failed path should b
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates zero packet loss on surviving flows during a single component failure; resilient ECMP hashing preserves unaffected flow mappings; PFC pauses do not propagate to unaffected ports; no microloops or transient blackholes are observed on surviving paths.
 2. **Partial Compliance:** Surviving flows experience brief disruption (less than 50 milliseconds) during reconvergence, or PFC containment is not fully verified.
 3. **Non-Compliance:** Surviving flows experience sustained packet loss, or ECMP rehashing disrupts all flows regardless of whether they traverse the failed component.

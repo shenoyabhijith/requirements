@@ -29,6 +29,8 @@ Inferencing workloads transferring model activations and intermediate tensors be
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 9000-byte MTU on all backend NICs and 9216-byte MTU on all backend switch interfaces, with end-to-end jumbo frame forwarding verified across the full fabric path without fragmentation.
 2. **Partial Compliance:** NIC and switch MTU meet the minimum values, but end-to-end MTU consistency is not verified across all paths, or path MTU discovery is not supported.
 3. **Non-Compliance:** Any backend NIC interface supports less than 9000-byte MTU, or any backend switch interface supports less than 9216-byte MTU.

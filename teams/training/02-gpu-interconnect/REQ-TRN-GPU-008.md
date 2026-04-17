@@ -30,6 +30,8 @@ At 20,000 GPU scale, hardware failures occur approximately every 1-2 hours. Trai
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that a single switch or link failure does not propagate beyond the affected rail or pod, and recovery completes within 12 minutes, verified by injecting failures during sustained all-reduce traffic.
 2. **Partial Compliance:** Failure containment is achieved but MTTR is between 12 and 20 minutes, or brief transient disruption (less than 1 second) is observed in adjacent domains during convergence.
 3. **Non-Compliance:** Failures propagate beyond the affected rail or pod, or MTTR exceeds 20 minutes, or PFC pause storms spread to unaffected domains.

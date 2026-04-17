@@ -30,6 +30,8 @@ Each of these equipment categories presents distinct fire hazards: high-density 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire protection measures address all four hazard categories with detection, suppression, and containment appropriate to each; liquid cooling leak detection and isolation operates within 60 seconds; cable pathways have 100% detection coverage; and battery rooms meet NFPA 855 requirements.
 2. **Partial Compliance:** Fire protection addresses some hazard categories but omits specific measures for one or more (e.g., cable pathways lack detection, or battery rooms lack gas monitoring).
 3. **Non-Compliance:** Fire protection design does not differentiate hazard types, or high-density electrical and battery spaces lack tailored protection.

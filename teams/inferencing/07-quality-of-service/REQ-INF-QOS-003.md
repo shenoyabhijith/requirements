@@ -29,6 +29,8 @@ Not all inference clients have the same SLA. A premium customer paying for guara
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** At least 3 service tiers with distinct scheduling priority and bandwidth allocation; premium guaranteed 40%+ bandwidth; background capped at 20%; each tier has a distinct DSCP marking.
 2. **Partial Compliance:** Fewer than 3 tiers, or bandwidth guarantees are not enforced, or tiers share a DSCP value.
 3. **Non-Compliance:** No service tier differentiation exists, or all clients receive identical treatment.

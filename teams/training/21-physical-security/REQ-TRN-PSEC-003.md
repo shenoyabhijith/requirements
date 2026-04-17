@@ -29,6 +29,8 @@ Unrestricted physical access to areas containing GPU compute nodes, network swit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates electronic access control with role-based policies for all critical areas, real-time credential validation, quarterly access reviews, and 100% logging of denied attempts.
 2. **Partial Compliance:** Vendor provides electronic access control but lacks role-based enforcement, automated logging, or regular access reviews.

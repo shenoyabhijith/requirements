@@ -29,6 +29,8 @@ QoS validation with only one traffic class active proves nothing about how the Q
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QoS is validated with all traffic classes active at designed capacity; real-time inference P99 latency meets targets; per-class metrics are documented; testing at 50% and 100% load.
 2. **Partial Compliance:** Mixed-load testing is performed but with fewer than all traffic classes, or only at one load level.
 3. **Non-Compliance:** QoS validation uses single-class traffic only, or mixed-load testing is not performed.

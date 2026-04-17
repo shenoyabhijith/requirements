@@ -32,6 +32,8 @@ Insertion loss testing (Tier 2) confirms the total end-to-end loss but does not 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** 100% of single-mode runs characterized with bidirectional OTDR at 1310/1550 nm; per-connector loss within 0.5 dB; per-splice loss within 0.3 dB; OTDR traces stored as baseline; all events documented.
 2. **Partial Compliance:** OTDR performed on less than 100% of runs (but at least 90%), or tested unidirectionally only, or per-connector loss exceeds 0.5 dB on some connectors without remediation.
 3. **Non-Compliance:** OTDR testing is not performed on single-mode runs, or fewer than 90% of runs are tested, or OTDR traces are not retained.

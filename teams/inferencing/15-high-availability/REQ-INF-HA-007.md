@@ -29,6 +29,8 @@ If fault domains are too large, a single failure can remove a significant fracti
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No fault domain contains more than 10% of total inference capacity; domains are aligned to physical and network boundaries; each domain is documented with blast-radius analysis; domains share no single points of failure.
 2. **Partial Compliance:** Fault domains are defined but one or more domains contain between 10% and 20% of capacity, or domains share some infrastructure.
 3. **Non-Compliance:** Fault domains are not defined, or a single domain contains more than 20% of inference capacity.

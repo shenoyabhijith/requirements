@@ -30,6 +30,8 @@ At 20,000 GPU scale with tens of thousands of telemetry points, inconsistent nam
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented naming standard applied consistently across all telemetry points, sensors, racks, and locations, with hierarchy encoding, unique identifiers, and published documentation.
 2. **Partial Compliance:** Vendor applies a naming convention to some but not all telemetry elements, or the convention is not formally documented.
 3. **Non-Compliance:** Vendor uses ad hoc naming with no documented standard, or names are inconsistent across infrastructure domains.

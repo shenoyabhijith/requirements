@@ -31,6 +31,8 @@ Distributed model training at 20,000 GPU scale relies on tightly synchronized co
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates zero packet loss during sustained all-reduce operations across 1,000+ GPU compute nodes at full line rate, with RDMA latency under 5 microseconds intra-pod.
 2. **Partial Compliance:** Vendor achieves zero packet loss at 80%+ of line rate, or RDMA latency under 10 microseconds intra-pod with documented congestion management mechanisms.
 3. **Non-Compliance:** Any measurable packet loss during steady-state collective operations, or RDMA latency exceeding 10 microseconds intra-pod.

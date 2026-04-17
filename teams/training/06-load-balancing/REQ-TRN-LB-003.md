@@ -29,6 +29,8 @@ Load balancers sit in the critical path of all north-south application traffic. 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor deploys load balancers in a redundant configuration (active-active or active-standby) with no single point of failure; failover completes within 1 second; redundant instances reside in separate physical chassis or fault domains.
 2. **Partial Compliance:** Vendor supports redundant deployment but failover exceeds 1 second, or redundant instances share a common failure domain (same chassis, same power feed).
 3. **Non-Compliance:** Vendor deploys a single load balancer instance with no redundancy, or the design contains an identified single point of failure in the load balancing path.

@@ -30,6 +30,8 @@ Large-scale distributed training jobs span hundreds or thousands of GPU compute 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All five documentation types are provided for 100% of training infrastructure, with specific values for power capacity, cooling capacity, pathway utilization, and telemetry coverage.
 2. **Partial Compliance:** At least four of five documentation types are provided, or coverage is at least 90% of training infrastructure, with a completion plan within 30 days.
 3. **Non-Compliance:** Fewer than four documentation types are provided, or coverage falls below 90% of training infrastructure.

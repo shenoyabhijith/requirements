@@ -30,6 +30,8 @@ Unsealed or improperly sealed penetrations compromise the integrity of fire-rate
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All penetrations through rated assemblies are sealed with listed firestop systems matching the assembly rating; a firestop management log is maintained with location, seal type, rating, installation date, and photographs; inspections occur within 30 days of installation and annually thereafter.
 2. **Partial Compliance:** Firestop seals are installed but the management log is incomplete, or annual inspections are not documented.
 3. **Non-Compliance:** Penetrations through rated assemblies are unsealed or sealed with non-listed materials, or no firestop management program exists.

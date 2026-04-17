@@ -31,6 +31,8 @@ Accurate time synchronization is foundational to multiple network functions: BFD
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All devices synchronized via NTP or PTP with drift under 1 millisecond; at least 2 redundant time sources; clock offset monitored and alerted; 100% coverage.
 2. **Partial Compliance:** Time synchronization is deployed but drift exceeds 1 millisecond (up to 10 milliseconds), or monitoring is not in place, or coverage is below 100%.
 3. **Non-Compliance:** No time synchronization is deployed, or clock drift exceeds 10 milliseconds, or time sources are not redundant.

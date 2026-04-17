@@ -30,6 +30,8 @@ Commissioning confirms that fire protection systems perform as designed under re
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Commissioning report documents end-to-end testing of all detection, alarm, suppression, and life safety systems; all integration points verified functional; deficiencies resolved before occupancy; and report signed by the engineer of record.
 2. **Partial Compliance:** Commissioning is performed but does not cover all zones or integration points, or unresolved deficiencies remain at occupancy.
 3. **Non-Compliance:** No formal commissioning process, or fire protection systems placed in service without functional testing.

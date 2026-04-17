@@ -31,6 +31,8 @@ In a facility with 20,000 GPUs, the cabling infrastructure consists of tens of t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Cable, patching, optic, and pathway records cover 100% of installed infrastructure, each record includes all required fields, and a documented update process ensures changes are recorded within 5 business days.
 2. **Partial Compliance:** Records cover at least 95% of installed infrastructure, or update process exists but exceeds the 5-business-day target.
 3. **Non-Compliance:** Records cover less than 95% of installed infrastructure, or no structured update process is defined.

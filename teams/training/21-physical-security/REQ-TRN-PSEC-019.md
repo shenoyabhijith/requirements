@@ -30,6 +30,8 @@ GPU interconnect fabric patching zones are single points of failure for distribu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates locked enclosures with electronic access control and continuous 1080p surveillance covering 100% of training interconnect and patching zones, with full access logging.
 2. **Partial Compliance:** Vendor encloses most patching zones but some remain open, or surveillance resolution is below 1080p, or access logging is incomplete.

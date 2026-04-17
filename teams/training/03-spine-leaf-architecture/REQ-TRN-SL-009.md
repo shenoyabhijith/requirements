@@ -29,6 +29,8 @@ Retrofitting cable pathways and patching fields in a live data center is disrupt
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides pathway, tray, and patching field designs sized for the full 30,000-GPU buildout plus 30% margin, with tray fill ratios not exceeding 70% at full build, documented in construction drawings.
 2. **Partial Compliance:** Vendor sizes pathways for the full buildout but provides less than 30% margin, or tray fill exceeds 70% at full build with documented mitigation.
 3. **Non-Compliance:** Vendor sizes pathways only for the initial 20,000-GPU deployment, requiring construction rework for expansion.

@@ -29,6 +29,8 @@ Inferencing workloads require predictable backend network behavior for model-par
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates physically separate or logically isolated backend and frontend networks with no shared links, forwarding paths, or buffer pools between the two domains, verified under simultaneous backend and frontend traffic load.
 2. **Partial Compliance:** Vendor provides logical separation via VRFs or DSCP markings on shared physical infrastructure, but can demonstrate that frontend traffic cannot trigger PFC pauses or consume buffer allocated to backend traffic.
 3. **Non-Compliance:** Backend and frontend traffic share links, buffer pools, or forwarding paths without isolation mechanisms, or frontend congestion measurably impacts backend GPU-to-GPU communication latency.

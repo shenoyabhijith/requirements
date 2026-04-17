@@ -29,6 +29,8 @@ A QoS policy change — such as adjusting DWRR weights, modifying ECN thresholds
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QoS policy changes are validated in a non-production or isolated environment before full deployment; validation includes representative traffic load; rollback is available within 60 seconds; changes are documented with justification and validation results.
 2. **Partial Compliance:** Changes are validated but without representative load, or rollback exceeds 60 seconds, or documentation is incomplete.
 3. **Non-Compliance:** QoS policy changes are deployed directly to production without prior validation, or no rollback mechanism exists.

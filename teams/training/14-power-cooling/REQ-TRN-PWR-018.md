@@ -31,6 +31,8 @@ Commissioning validates that installed systems perform as designed under realist
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented IST procedure, commits to completing commissioning before production load and re-commissioning for each expansion phase, performs load bank testing at minimum 80% capacity for 4 hours, and delivers a commissioning report with deficiency log and sign-off.
 2. **Partial Compliance:** Vendor commits to initial commissioning but does not include re-commissioning for expansion phases, or load bank testing is below 80% capacity or less than 4 hours.
 3. **Non-Compliance:** Vendor does not include a commissioning plan, or production load is permitted before commissioning is complete.

@@ -30,6 +30,8 @@ Large-scale AI training clusters grow incrementally as business demand and GPU a
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a capacity plan demonstrating that the initial electrical and cooling infrastructure supports 20,000 GPUs at full load and includes documented, field-expandable provisions (spare breaker positions, pre-sized piping, modular cooling capacity) for growth to 30,000 GPUs without replacing primary switchgear, transformers, or central cooling plant.
 2. **Partial Compliance:** Vendor supports 20,000 GPUs but the expansion path to 30,000 GPUs requires partial replacement or significant modification of primary electrical or cooling equipment.
 3. **Non-Compliance:** Vendor cannot demonstrate support for 20,000 GPUs at full load, or the expansion path requires complete redesign of core utility infrastructure.

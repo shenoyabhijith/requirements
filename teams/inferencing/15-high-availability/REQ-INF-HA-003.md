@@ -29,6 +29,8 @@ When a GPU compute node, rack, or pod fails, in-flight requests to that componen
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Inference requests are redistributed to healthy backends within 5 seconds of failure detection; health checks run at 1-second intervals; failed backends are removed within 3 seconds; redistribution works for node, rack, and pod failures.
 2. **Partial Compliance:** Redistribution occurs but takes 5-15 seconds, or health checks run at intervals greater than 1 second.
 3. **Non-Compliance:** No automatic redistribution mechanism exists, or redistribution takes more than 15 seconds.

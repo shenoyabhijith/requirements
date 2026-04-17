@@ -29,6 +29,8 @@ Recabling active production links carries a high risk of accidental disconnectio
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates an expansion procedure that requires zero changes to existing production cables, with all growth accommodated by activating pre-provisioned spine ports and installing new leaf uplinks and compute connections.
 2. **Partial Compliance:** Vendor requires relocation of fewer than 5% of existing cables during expansion, with documented risk mitigation and maintenance window planning.
 3. **Non-Compliance:** Expansion requires widespread recabling of existing production links or relocation of more than 5% of existing cables.

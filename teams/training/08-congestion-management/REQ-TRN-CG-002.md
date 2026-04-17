@@ -30,6 +30,8 @@ PFC pause frames can propagate hop-by-hop through a Clos fabric when a single en
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates PFC watchdog enabled on all lossless-priority ports, with detection interval configurable in 10 ms increments across the specified range, automatic remediation (PFC disable or queue drain) completing within 100 ms of detection, and event alerts delivered to a management system within 1 second. Compliance is verified by inducing a sustained PFC pause condition and confirming the watchdog triggers, remediates, and alerts within the specified time bounds.
 2. **Partial Compliance:** Vendor supports PFC watchdog but with a fixed (non-configurable) detection interval, coarser granularity than 10 ms, remediation latency exceeding 100 ms, or alerts that require manual log inspection rather than automatic event notification.
 3. **Non-Compliance:** Vendor does not support a PFC watchdog timer, or the switch has no mechanism to automatically detect and break sustained PFC pause conditions on lossless-priority ports.

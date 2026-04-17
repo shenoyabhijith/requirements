@@ -29,6 +29,8 @@ AI training facilities must continuously optimize resource allocation, plan for 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates telemetry capabilities that support all four use cases (capacity planning, failure analysis, trend evaluation, and operational decision-making) with specific tools, reports, or APIs for each.
 2. **Partial Compliance:** Vendor supports some but not all four use cases, or provides raw data without analytical tools for one or more areas.
 3. **Non-Compliance:** Vendor telemetry is limited to real-time display with no support for historical analysis, capacity planning, or decision support.

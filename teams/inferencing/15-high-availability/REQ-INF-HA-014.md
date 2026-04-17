@@ -29,6 +29,8 @@ Inference services must remain available during maintenance. Unlike training wor
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Planned maintenance causes no more than 5% aggregate throughput reduction; traffic is drained within 60 seconds; post-maintenance validation is performed before returning to service.
 2. **Partial Compliance:** Throughput reduction is between 5% and 15%, or traffic draining exceeds 60 seconds, or post-maintenance validation is not performed.
 3. **Non-Compliance:** Planned maintenance causes more than 15% throughput reduction, or maintenance requires full service interruption.

@@ -30,6 +30,8 @@ Multi-tenant inference deployments run many model instances concurrently on each
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates 50,000 concurrent RDMA queue pairs on a single GPU compute node with P99 latency increase of 5% or less compared to a 1,000 queue pair baseline, and documents per-queue-pair memory overhead.
 2. **Partial Compliance:** Vendor supports 25,000 to 49,999 concurrent queue pairs with acceptable latency, or meets the 50,000 target but with latency degradation between 5% and 10%.

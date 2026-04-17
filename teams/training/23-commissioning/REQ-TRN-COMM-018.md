@@ -30,6 +30,8 @@ Training clusters are organized into fault domains so that a failure in one doma
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates integrated fault domain testing with at least 3 scenarios per domain, zero cross-domain propagation, and documented recovery within objectives.
 2. **Partial Compliance:** Vendor tests fault domains but with fewer than 3 scenarios, or does not monitor adjacent domains during testing.
 3. **Non-Compliance:** Vendor does not test fault domain behavior during commissioning, or fault domain boundaries are not defined.

@@ -30,6 +30,8 @@ Inferencing workloads serve real-time user-facing requests where service interru
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire protection design documents demonstrate life safety as the primary objective; power, HVAC, and suppression responses are zone-limited; adjacent inference zones are not disrupted by fire events in neighboring zones; and service restoration in unaffected zones is achievable within 15 minutes.
 2. **Partial Compliance:** Fire protection responses are generally zone-limited but some interlocks (power or HVAC) extend beyond the affected zone.
 3. **Non-Compliance:** Fire protection responses cause facility-wide or multi-zone disruption without justification, or life safety is subordinated to service continuity.

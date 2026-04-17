@@ -30,6 +30,8 @@ Training checkpoints represent hours or days of GPU computation and are the prim
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates IPsec or PSP encryption on checkpoint and model data traffic at 400 Gbps per node with DPU hardware offload, zero host CPU utilization for encryption, and verified data integrity between training nodes and storage systems.
 2. **Partial Compliance:** Vendor supports encryption but throughput falls below 400 Gbps with encryption enabled, or host CPU is partially consumed, or integrity verification covers only some storage paths.

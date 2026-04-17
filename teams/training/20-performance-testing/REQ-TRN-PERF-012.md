@@ -31,6 +31,8 @@ Combining all test types into a single undifferentiated pass makes it impossible
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Test plan defines all five phases with documented entry and exit criteria for each; phases are sequentially gated so that each must pass before the next begins; Phase 1 baseline results are documented before any performance or stress testing.
 2. **Partial Compliance:** Test plan includes all five test types but they are not sequentially gated, or entry/exit criteria are not defined for one or more phases.
 3. **Non-Compliance:** Test plan omits one or more of the five required phases, or all testing is conducted as a single undifferentiated pass.

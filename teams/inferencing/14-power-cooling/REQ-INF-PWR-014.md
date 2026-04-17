@@ -31,6 +31,8 @@ Inferencing services are latency-sensitive and user-facing, making rapid fault d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates automated fault detection within 60 seconds, automated isolation within 120 seconds, documented restoration procedures for all critical components with target restoration under 15 minutes, and automated operations notification.
 2. **Partial Compliance:** Vendor provides automated detection but isolation requires manual intervention, or restoration procedures exist but target times exceed 15 minutes for some component types.

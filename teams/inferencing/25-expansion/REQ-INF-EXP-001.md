@@ -29,6 +29,8 @@ Inference endpoints serve real-time user requests where availability and latency
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that expansion activities maintain 99.99% or higher inference endpoint availability, produce zero expansion-attributable error rate increase, limit p99 latency increase to 5% or less, and include continuous monitoring during expansion.
 2. **Partial Compliance:** Vendor can limit service impact but cannot guarantee zero expansion-attributable errors, or monitoring is not continuous.
 3. **Non-Compliance:** Vendor expansion plan does not address impact on user-facing inference services, or permits uncontrolled service degradation.

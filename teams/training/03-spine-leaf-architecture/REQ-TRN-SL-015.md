@@ -30,6 +30,8 @@ Network switches at scale consume significant power and generate substantial hea
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides equipment space designs with power, cooling, rack space, and clearance sized for the full 30,000-GPU buildout plus 20% reserve, documented in facility drawings with load calculations.
 2. **Partial Compliance:** Vendor sizes equipment spaces for the full buildout but provides less than 20% reserve, or clearance is below 1200 mm in some locations with documented justification.
 3. **Non-Compliance:** Vendor sizes equipment spaces only for the initial 20,000-GPU deployment, requiring facility modifications for expansion.

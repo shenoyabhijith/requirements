@@ -29,6 +29,8 @@ Inference environments are typically organized into service blocks and zones wit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Documentation is structured to align with service blocks, zones, ownership boundaries, and availability domains, covers 100% of inference infrastructure, and includes a structural mapping index.
 2. **Partial Compliance:** Documentation covers at least 90% of inference infrastructure and aligns with at least three of four structural elements, with a completion plan within 30 days.
 3. **Non-Compliance:** Documentation covers less than 90% of inference infrastructure, or alignment with service architecture is absent.

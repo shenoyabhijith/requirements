@@ -30,6 +30,8 @@ Training workloads run continuously and cannot tolerate unplanned interruptions 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Detection, suppression, and barrier integrity in operational training zones are unaffected by adjacent expansion; fire protection modifications are completed within 4-hour planned windows; and temporary protection is deployed within 15 minutes of any impairment.
 2. **Partial Compliance:** Fire protection in operational zones is generally maintained but some modifications exceed the 4-hour window, or temporary protection deployment exceeds 15 minutes.
 3. **Non-Compliance:** Adjacent construction degrades detection or suppression in operational training zones without temporary protection.

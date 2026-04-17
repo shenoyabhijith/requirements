@@ -29,6 +29,8 @@ Large-scale inferencing deployments serving multiple large language models simul
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates non-blocking fabric architecture with measured bisection bandwidth meeting or exceeding 400 Tbps at full load, with port-to-port latency under 2 microseconds.
 2. **Partial Compliance:** Fabric achieves 80-99% of specified bisection bandwidth under full load, or latency marginally exceeds 2 microseconds under sustained congestion.
 3. **Non-Compliance:** Fabric cannot sustain 80% of specified bisection bandwidth, or exhibits oversubscription above 1.2:1 at the leaf-to-spine tier.

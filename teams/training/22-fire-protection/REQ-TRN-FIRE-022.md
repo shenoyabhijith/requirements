@@ -30,6 +30,8 @@ Training cluster operations, capacity planning, and incident response rely on fa
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire protection zones are named using pod and hall identifiers; zone maps are cross-referenced with fault-domain documentation; drawings are integrated with cluster layout; records are updated within 30 days of changes; and documentation is available in electronic format.
 2. **Partial Compliance:** Fire protection records exist but do not use pod/hall naming conventions, or cross-referencing with fault-domain documentation is incomplete.
 3. **Non-Compliance:** Fire protection documentation is not organized by pod or hall, and no cross-reference to fault-domain strategy exists.

@@ -29,6 +29,8 @@ Localized power bottlenecks create stranded rack capacity and prevent uniform de
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates uniform power density across all rack positions with no position below 95% of design, feeder utilization under 80%, transformer balance within 10%, and spare feeder capacity for 50% expansion.
 2. **Partial Compliance:** Vendor meets rack-level density targets but cannot demonstrate feeder headroom or transformer balance within specified limits.

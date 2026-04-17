@@ -30,6 +30,8 @@ Distributed training collective operations are sensitive to timing skew between 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that all links within each tier are within 20% of the tier's median length, no link exceeds 150% of the median, and provides OTDR or equivalent measurements for verification.
 2. **Partial Compliance:** Vendor meets the 20% variation target for at least three of four tiers, or individual outlier links are between 150% and 175% of the median.
 3. **Non-Compliance:** Vendor's design results in distance variation exceeding 30% of the median within any tier, or individual links exceed 175% of the tier median.

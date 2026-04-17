@@ -29,6 +29,8 @@ Not all congestion is equal. Transient microbursts lasting microseconds to milli
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Congestion telemetry provides 1-second resolution; transient and sustained congestion are distinguishable based on duration thresholds; sustained events trigger escalated alerting; 24 hours of counter history is retained.
 2. **Partial Compliance:** Telemetry resolution exceeds 1 second but is 5 seconds or less, or transient/sustained classification is not automated.
 3. **Non-Compliance:** Congestion telemetry does not support time-series analysis, or resolution is coarser than 5 seconds, or there is no mechanism to distinguish transient from sustained congestion.

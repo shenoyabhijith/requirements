@@ -30,6 +30,8 @@ Distributed training generates sustained, high-bandwidth flows that are sensitiv
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Queue scheduling operates at 400 Gbps line rate in hardware; RDMA queue receives at least 80% bandwidth guarantee; buffer assignment is documented per device role with guaranteed minimums; scheduling supports high-throughput training without software bottlenecks.
 2. **Partial Compliance:** Scheduling operates at line rate but RDMA bandwidth guarantee is below 80%, or buffer assignment lacks guaranteed minimums.
 3. **Non-Compliance:** Queue scheduling requires software intervention, or no bandwidth guarantees are provided for any traffic class.

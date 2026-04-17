@@ -31,6 +31,8 @@ A design basis document serves as the single source of truth for all infrastruct
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers a version-controlled design basis document with per-rack and aggregate load assumptions for all equipment classes, explicit redundancy strategy per component class, step-by-step capacity planning methodology, documented diversity factors with sources, and phased growth assumptions with timeline.
 2. **Partial Compliance:** Vendor provides load assumptions and redundancy strategy but the capacity planning methodology is not step-by-step, or diversity factors lack documented sources.
 3. **Non-Compliance:** Vendor does not provide a design basis document, or the document lacks load assumptions, redundancy strategy, or capacity planning methodology.

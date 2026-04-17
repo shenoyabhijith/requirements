@@ -30,6 +30,8 @@ Training clusters depend on continuous environmental and infrastructure monitori
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 100% telemetry point verification, alarm routing within 60 seconds for all configured alarms, and successful execution of all maintenance procedures by operations personnel.
 2. **Partial Compliance:** Vendor verifies most telemetry and alarms but does not achieve 100% coverage, or maintenance procedures are documented but not executed during commissioning.
 3. **Non-Compliance:** Vendor does not verify telemetry, alarming, or maintenance procedures during commissioning.

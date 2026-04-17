@@ -30,6 +30,8 @@ The control plane manages routing adjacencies, route computation, and forwarding
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates continued forwarding during control-plane failure; control-plane recovery within 30 seconds; BGP graceful restart preserves adjacencies; dual supervisor or equivalent redundancy is deployed where the platform supports it.
 2. **Partial Compliance:** Forwarding continues during control-plane failure but recovery exceeds 30 seconds, or BGP graceful restart is not supported on all sessions.
 3. **Non-Compliance:** Control-plane failure causes forwarding disruption, or no mechanism exists to preserve forwarding state during control-plane recovery.

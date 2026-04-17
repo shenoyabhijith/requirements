@@ -31,6 +31,8 @@ GPU compute racks at densities above 40 kW typically require liquid or hybrid co
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor identifies the cooling architecture for each rack class, provides infrastructure sized for full buildout with 20% piping margin, includes N+1 CDU redundancy per zone, and installs leak detection on all liquid distribution paths.
 2. **Partial Compliance:** Vendor identifies the cooling architecture and provides initial infrastructure but piping or CDU capacity is not sized for full buildout, or leak detection coverage is incomplete.
 3. **Non-Compliance:** Vendor does not identify the cooling architecture per rack class, or does not provide the infrastructure required for the selected architecture.

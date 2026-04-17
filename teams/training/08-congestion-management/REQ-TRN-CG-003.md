@@ -29,6 +29,8 @@ Distributed training generates traffic patterns unlike traditional data center w
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a congestion management design that addresses synchronized collectives, elephant flows, and high-ratio incast at 20,000-GPU scale with 400 Tbps bisection bandwidth; ECN, PFC, transport congestion control, and buffer management operate as an integrated system with documented interactions.
 2. **Partial Compliance:** Vendor provides congestion management mechanisms but they are not validated for AI traffic patterns, or the design does not scale to 20,000 GPUs.
 3. **Non-Compliance:** Vendor does not address congestion management for GPU workloads, or relies solely on tail-drop queuing with no ECN, PFC, or transport-level congestion control.

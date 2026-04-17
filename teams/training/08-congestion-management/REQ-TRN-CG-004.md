@@ -29,6 +29,8 @@ Each of these congestion pathologies degrades training performance differently: 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates microburst absorption at 100 microseconds at line rate without loss; PFC HOL blocking contained to one hop and one traffic class; no flow receives less than 50% fair-share under congestion; ECN-based rate reduction prevents PFC activation under normal congestion.
 2. **Partial Compliance:** Vendor addresses some but not all four pathologies, or flow starvation exceeds the 50% fair-share threshold, or microburst absorption capacity is below 100 microseconds.
 3. **Non-Compliance:** Vendor does not address microburst loss, HOL blocking, or flow starvation, or congestion management relies solely on tail-drop.

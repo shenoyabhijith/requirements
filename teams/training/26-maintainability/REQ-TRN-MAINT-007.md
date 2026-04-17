@@ -28,6 +28,8 @@ GPU compute nodes, power distribution units, cooling equipment, and network swit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design documents and floor plans show dedicated service routes in all production and expansion areas, rated for 500 kg loads and 2-meter equipment dimensions, with no permanent obstructions along any route.
 2. **Partial Compliance:** Service routes exist for production areas but expansion areas lack defined routes, or weight/dimension ratings are below specified thresholds.
 3. **Non-Compliance:** No dedicated service routes are defined, or routes are obstructed by permanent installations.

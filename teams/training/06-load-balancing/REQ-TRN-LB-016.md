@@ -30,6 +30,8 @@ AI training collective operations (AllReduce, AllGather) generate long-lived, hi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor detects flows exceeding 1 Gbps sustained for more than 100 milliseconds as elephant flows; distributes them across available paths using flowlet switching, packet spraying, or equivalent; out-of-order packet rate does not exceed 0.1% per flow; elephant flow telemetry is available including flow count, throughput, and distribution events.
 2. **Partial Compliance:** Vendor supports elephant flow distribution but detection thresholds are not configurable, or out-of-order rate exceeds 0.1%, or elephant flow telemetry is not available.
 3. **Non-Compliance:** Vendor does not detect or redistribute elephant flows, and all flows remain pinned to their initial ECMP hash path regardless of size or duration.

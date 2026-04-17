@@ -30,6 +30,8 @@ GPU interconnect performance depends on the full bandwidth hierarchy — intra-n
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides complete documentation of per-GPU bandwidth at each interconnect tier (NVLink and network), with NVLink bandwidth of at least 900 GB/s per GPU and network bandwidth of at least 400 Gbps per GPU, including measured throughput under representative traffic patterns.
 2. **Partial Compliance:** Vendor documents aggregate per-node bandwidth but does not break down per-GPU bandwidth at each tier, or NVLink bandwidth is documented but inter-node network bandwidth is not separately specified.
 3. **Non-Compliance:** Vendor does not document per-GPU interconnect bandwidth at each tier, or specified bandwidth falls below the minimum at either tier.

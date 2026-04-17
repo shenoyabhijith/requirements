@@ -30,6 +30,8 @@ Inference workloads are latency-sensitive and serve real-time user-facing reques
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates latency-aware or least-outstanding-requests load balancing for inference endpoints with P99 latency variation across backends not exceeding 20% under steady-state load. Latency metrics are sampled at 1-second intervals or less.
 2. **Partial Compliance:** Vendor supports adaptive distribution but P99 variation exceeds 20% while remaining below 40%, or latency sampling intervals exceed 1 second but remain below 5 seconds.
 3. **Non-Compliance:** Vendor provides only static round-robin or hash-based distribution with no latency or load awareness, or P99 variation across backends exceeds 40%.

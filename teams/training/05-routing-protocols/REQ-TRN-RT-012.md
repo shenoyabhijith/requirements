@@ -30,6 +30,8 @@ At 20,000 to 30,000 GPU scale, a software bug or misconfiguration on a single sw
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor configures maximum prefix limits on 100% of eBGP sessions; sessions tear down and generate an alert when received prefixes exceed 150% of the expected count; a warning alert fires at 80% of the limit; session recovery requires manual intervention or observes a minimum 30-minute hold-down before automatic restart.
 2. **Partial Compliance:** Vendor supports maximum prefix limits but does not apply them to all sessions, or the warning threshold is not configurable, or automatic restart occurs without a hold-down timer.
 3. **Non-Compliance:** Vendor does not support or does not configure maximum prefix limits on BGP sessions.

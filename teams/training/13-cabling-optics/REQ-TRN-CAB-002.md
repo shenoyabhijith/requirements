@@ -29,6 +29,8 @@ Replacing large portions of installed cabling during expansion introduces extend
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a modular cabling design where expansion within any zone or pod requires adding new cables only, with no more than 10% replacement of existing cables, and patch panels have documented spare capacity.
 2. **Partial Compliance:** Vendor's design limits cable replacement to 20% or less per zone during expansion but requires some reconfiguration of existing patch fields.
 3. **Non-Compliance:** Vendor's expansion approach requires widespread cable replacement exceeding 20% of installed cables or complete re-patching of existing pods.

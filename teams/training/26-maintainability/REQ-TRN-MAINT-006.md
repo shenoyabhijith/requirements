@@ -28,6 +28,8 @@ A 20,000-GPU facility involves complex interdependencies among power, cooling, n
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All maintenance activities have approved written procedures with defined controlled operating states, procedures are reviewed at least annually, and are accessible at the point of work within 2 minutes.
 2. **Partial Compliance:** Procedures exist for most maintenance activities but some lack annual review, controlled state definitions, or point-of-work accessibility.
 3. **Non-Compliance:** Maintenance activities are performed without approved written procedures, or controlled operating states are not defined.

@@ -30,6 +30,8 @@ Accurate as-built documentation is essential for troubleshooting, capacity plann
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers all specified documentation deliverables within 30 days of each phase completion, in both machine-readable and human-readable formats, with TIA-606 compliant labeling, and commits to maintaining currency within 5 business days of any change.
 2. **Partial Compliance:** Vendor delivers documentation within 30 days but in human-readable format only, or update currency exceeds 5 business days but does not exceed 10 business days.
 3. **Non-Compliance:** Vendor does not deliver as-built documentation within 30 days, or documentation does not include all specified deliverables, or no update maintenance commitment is provided.

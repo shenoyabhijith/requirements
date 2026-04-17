@@ -29,6 +29,8 @@ A facility that requires a unique approach for each growth cycle accumulates com
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a documented deployment model that supports at least 3 repeated growth cycles with consistent execution, includes post-completion reviews, and targets schedule variance of 15% or less between cycles.
 2. **Partial Compliance:** Vendor provides a deployment model but cannot demonstrate repeatability across 3 cycles, or does not include post-completion reviews.
 3. **Non-Compliance:** Vendor has no standardized deployment model, or each expansion cycle requires a unique approach.

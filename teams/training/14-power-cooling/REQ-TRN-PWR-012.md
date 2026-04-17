@@ -30,6 +30,8 @@ AI training jobs run continuously for days or weeks, and unplanned interruptions
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides an expansion plan demonstrating that all electrical and mechanical additions can be performed while adjacent production operates with no more than 15 minutes planned downtime per fault domain, with documented isolation points, bypass paths, and dedicated construction access.
 2. **Partial Compliance:** Vendor can expand with limited disruption but planned downtime may exceed 15 minutes for one or more fault domains, or construction access requires traversal of active production space.
 3. **Non-Compliance:** Expansion requires extended shutdown (more than 1 hour) of adjacent production areas, or no concurrent-expansion plan is provided.

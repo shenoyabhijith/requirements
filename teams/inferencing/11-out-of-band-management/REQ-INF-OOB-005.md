@@ -30,6 +30,8 @@ Inferencing clusters must rapidly replace failed nodes to maintain serving avail
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates zero-touch provisioning of both GPU compute nodes and network switches via iPXE or UEFI HTTP Boot over HTTPS on the OOB management network. DHCP assigns boot parameters automatically with no manual per-device configuration.
 2. **Partial Compliance:** Vendor supports ZTP for network switches but not GPU compute nodes, or uses TFTP instead of HTTPS for boot image transfer, or requires manual DHCP reservation per device.

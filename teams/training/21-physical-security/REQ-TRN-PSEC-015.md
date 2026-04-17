@@ -30,6 +30,8 @@ Isolated security systems that do not feed into centralized alarm workflows crea
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates real-time integration of access control, surveillance, and intrusion detection with a centralized SOC, alerts delivered within 30 seconds, acknowledgment within 5 minutes, and automated escalation for unacknowledged alerts.
 2. **Partial Compliance:** Vendor integrates some security systems but alert delivery exceeds 30 seconds, or no automated escalation exists for unacknowledged alerts.

@@ -29,6 +29,8 @@ A single point of failure in any fabric layer means that one device failure can 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a design with documented N+1 spine redundancy, no leaf switch whose failure isolates a compute node, redundant inter-pod links, and a single-point-of-failure analysis with mitigation for every identified risk.
 2. **Partial Compliance:** Vendor design eliminates single points of failure at the spine and leaf layers but has identified single points of failure in interconnect or management paths without documented mitigation.
 3. **Non-Compliance:** Vendor design contains one or more unmitigated single points of failure in the spine, leaf, or interconnect layers.

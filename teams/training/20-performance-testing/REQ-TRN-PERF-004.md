@@ -30,6 +30,8 @@ Distributed training jobs for large models represent hours to days of sunk GPU c
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates that a distributed training job continues without termination across a single link failure, with NCCL benchmark logs showing collective throughput recovering to ≥ 90% of the pre-failure rate within 5 seconds, at 50% of rated collective throughput load.
 2. **Partial Compliance:** Vendor demonstrates job continuity across a single link failure but throughput recovery takes 5–30 seconds, or recovery reaches only 80–89% of the pre-failure rate.

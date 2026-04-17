@@ -31,6 +31,8 @@ Inference operations are organized around service zones that map to user-facing 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers turnover documentation covering 100% of service zones with boundary definitions, ownership, deployment history, and zone-organized commissioning records, before turnover.
 2. **Partial Compliance:** Vendor provides turnover documentation but does not organize it by service zone, or omits ownership assignments or deployment-phase history.
 3. **Non-Compliance:** Vendor does not provide service-zone-level turnover documentation, or documentation is delivered after turnover without zone-level organization.

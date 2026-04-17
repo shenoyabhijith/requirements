@@ -29,6 +29,8 @@ Without explicit queue mapping, traffic classes compete in shared queues where s
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Each port provides at least 4 hardware queues for classified traffic; each traffic class maps to a dedicated queue; forwarding behavior (scheduling, PFC, ECN, buffer) is documented per queue; unclassified traffic uses a separate best-effort queue.
 2. **Partial Compliance:** Queues are assigned but fewer than 4, or two classified traffic types share a queue, or forwarding behavior is not fully documented.
 3. **Non-Compliance:** Traffic classes are not mapped to explicit queues, or all traffic shares a single queue.

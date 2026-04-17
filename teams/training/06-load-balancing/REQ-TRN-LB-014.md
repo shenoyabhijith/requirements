@@ -30,6 +30,8 @@ Poor hash distribution causes flow polarization, where a disproportionate number
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that under steady-state conditions with at least 100 concurrent flows, no equal-cost path carries more than 150% of the average per-path load; hash inputs include the five-tuple at minimum; hash polarization is avoided across successive forwarding hops through per-switch seed or equivalent mechanism.
 2. **Partial Compliance:** Vendor supports ECMP hashing but per-path imbalance exceeds 150% of average, or hash inputs are limited to fewer than five-tuple fields, or no polarization avoidance mechanism is implemented.
 3. **Non-Compliance:** Vendor does not support ECMP hashing, or all flows are forwarded on a single path regardless of available equal-cost alternatives.

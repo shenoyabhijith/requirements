@@ -29,6 +29,8 @@ Localized hotspots cause uneven hardware aging and increase failure rates in aff
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates inlet temperature differentials within 4°C across all rack positions in a service zone during sustained peak load, with all equipment operating below 80% of maximum rated temperature and monitoring at 60-second intervals.
 2. **Partial Compliance:** Vendor meets temperature limits at most positions but some positions exceed 4°C differential, or monitoring intervals exceed 60 seconds.

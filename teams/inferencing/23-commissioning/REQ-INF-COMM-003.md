@@ -30,6 +30,8 @@ Inference services are organized into service domains so that a failure in one d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates integrated failure localization testing with at least 3 scenarios per service domain, zero cross-domain propagation, and documented adjacent-domain metrics during each test.
 2. **Partial Compliance:** Vendor tests failure localization but with fewer than 3 scenarios, or does not monitor adjacent domains during testing.
 3. **Non-Compliance:** Vendor does not test service-domain failure localization during commissioning, or service-domain boundaries are not defined.

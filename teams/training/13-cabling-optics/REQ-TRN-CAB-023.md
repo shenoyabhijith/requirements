@@ -30,6 +30,8 @@ Distributed training workloads generate bursty, synchronized collective operatio
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates an optical plant design sized for 100% bisection bandwidth at peak utilization with at least 30% spare fiber strands and 1 dB optical loss margin on every path.
 2. **Partial Compliance:** Vendor sizes the plant for peak utilization but spare fiber strand count is between 15% and 30%, or optical loss margin is between 0.5 dB and 1 dB.
 3. **Non-Compliance:** Vendor sizes the optical plant based on average utilization, provides less than 15% spare fiber strands, or cannot demonstrate sufficient optical loss budget for all paths.

@@ -29,6 +29,8 @@ A cooling failure in one row, a power event in one zone, or a rack-level fault c
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a facility design with cooling and power domains aligned to network failure domain boundaries; a documented cascade analysis identifies potential facility-to-network fault propagation paths with mitigations; rack-level faults are contained to the affected rack.
 2. **Partial Compliance:** Facility design isolates some fault domains but cooling or power zones do not fully align with network failure domains, or cascade analysis is incomplete.
 3. **Non-Compliance:** No facility fault cascade analysis is performed, or cooling or power failures in one zone can cascade into adjacent network failure domains.

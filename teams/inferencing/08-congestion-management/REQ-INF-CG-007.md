@@ -30,6 +30,8 @@ Inference traffic is inherently bursty — client request patterns follow diurna
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Network absorbs 200% bursts for 5 seconds with zero loss on lossless classes, less than 0.01% loss on lossy classes, and P99 latency within 3x baseline.
 2. **Partial Compliance:** Bursts are absorbed but P99 latency exceeds 3x (up to 5x), or lossy class loss exceeds 0.01% (up to 0.1%).
 3. **Non-Compliance:** Bursts cause packet loss on lossless classes, or P99 latency exceeds 5x baseline, or the network does not absorb 200% bursts.

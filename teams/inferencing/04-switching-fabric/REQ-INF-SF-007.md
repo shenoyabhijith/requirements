@@ -29,6 +29,8 @@ Switch radix directly determines fabric sizing and the number of endpoints reach
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates spine switches with at least 64 ports at 800 Gbps each, providing 51.2 Tbps or greater aggregate switching capacity, with all ports forwarding at line rate simultaneously.
 2. **Partial Compliance:** Spine switches provide 51.2 Tbps aggregate capacity but with fewer than 64 ports at higher speeds, or provide 64 ports at 400 Gbps (25.6 Tbps) with a documented upgrade path to 800 Gbps per port.
 3. **Non-Compliance:** Spine switch aggregate capacity falls below 25.6 Tbps, or radix is insufficient to support the required fabric topology at 20,000 GPU scale.

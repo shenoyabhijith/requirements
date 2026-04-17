@@ -31,6 +31,8 @@ Training workloads generate two distinct worst-case traffic patterns: full-mesh 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates zero packet loss at line rate under full-mesh traffic and packet loss not exceeding 0.001% under 128:1 incast with PFC and ECN, both sustained for 60 seconds with 9000-byte frames.
 2. **Partial Compliance:** Full-mesh performance meets requirements but incast packet loss is between 0.001% and 0.01%, or performance is verified at 64:1 incast but not at 128:1.
 3. **Non-Compliance:** Fabric cannot sustain line-rate full-mesh forwarding, or incast packet loss exceeds 0.01%.

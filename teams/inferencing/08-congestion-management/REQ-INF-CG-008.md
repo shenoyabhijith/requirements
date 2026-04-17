@@ -29,6 +29,8 @@ Excessive queue buildup adds latency to every packet that traverses the congeste
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** ECN marking activates before 70% queue depth on inference queues; per-queue depth is monitored at 1-second intervals; WRED or equivalent is applied to lossy classes; inference queues do not reach 100% under normal conditions.
 2. **Partial Compliance:** ECN marking is configured but activates above 70% depth, or queue monitoring interval exceeds 1 second.
 3. **Non-Compliance:** No active queue management is applied, or inference queues routinely reach 100% depth under normal conditions.

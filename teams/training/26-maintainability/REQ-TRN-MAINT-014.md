@@ -28,6 +28,8 @@ Discrepancies between design intent and actual construction compromise maintaina
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Construction documents include all serviceability assumptions, and as-built drawings are updated within 30 days of any facility modification, with a documented change management process.
 2. **Partial Compliance:** Construction documents include serviceability assumptions but as-built updates exceed 30 days or miss some categories.
 3. **Non-Compliance:** Serviceability assumptions are not included in construction documents, or as-built drawings are not maintained.

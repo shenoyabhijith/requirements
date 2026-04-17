@@ -29,6 +29,8 @@ Active-standby designs waste 50% of deployed capacity under normal conditions â€
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Load balancers, gateways, and backend pools operate in active-active mode; all instances serve traffic; surviving instances absorb failover load within 5 seconds; each instance operates at 80% or less capacity under normal conditions.
 2. **Partial Compliance:** Active-active is implemented for some components but others remain active-standby, or instances operate above 80% capacity leaving insufficient failover headroom.
 3. **Non-Compliance:** All redundant components operate in active-standby mode, or active-active is not supported.

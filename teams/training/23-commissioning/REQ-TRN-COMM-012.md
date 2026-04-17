@@ -30,6 +30,8 @@ Complete commissioning records provide the operational baseline for the facility
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates commissioning records that include all five required content elements for every subsystem, with permanent retention and operational accessibility.
 2. **Partial Compliance:** Vendor maintains records but omits one or more content elements (e.g., no exceptions or corrective actions documented).
 3. **Non-Compliance:** Vendor does not maintain structured commissioning records, or records are not retained after project completion.

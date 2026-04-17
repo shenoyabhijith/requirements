@@ -30,6 +30,8 @@ At 20,000 to 30,000 GPU scale, manual or spreadsheet-based address management le
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates an IPAM system with a RESTful API that allocates addresses in 1 second or less; the system reconciles against live network state (ARP/ND, DHCP) at least every 24 hours; a complete audit trail is maintained for a minimum of 12 months; duplicate address conflicts are detected and flagged automatically.
 2. **Partial Compliance:** Vendor provides an IPAM system with API access but reconciliation is manual or less frequent than every 24 hours, or audit trail retention is less than 12 months.
 3. **Non-Compliance:** Vendor relies on manual address tracking (spreadsheets, documents) without API-driven allocation, or no reconciliation against live network state is available.

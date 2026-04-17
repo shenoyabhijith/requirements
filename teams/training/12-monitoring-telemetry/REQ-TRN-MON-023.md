@@ -30,6 +30,8 @@ Distributed training relies on tightly synchronized collective operations across
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates detection of all specified degradation conditions within 60 seconds of onset with automated alert delivery and a false positive rate at or below 1%.
 2. **Partial Compliance:** Vendor detects most conditions within 60 seconds but some condition types exceed the detection window, or false positive rate exceeds 1%.

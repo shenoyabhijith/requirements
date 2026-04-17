@@ -28,6 +28,8 @@ Infrastructure failures can originate in any facility space, not just the GPU wh
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates monitoring coverage across all five facility space types with a documented gap analysis showing no unmonitored critical infrastructure areas.
 2. **Partial Compliance:** Vendor covers white space and network rooms but has gaps in electrical rooms, mechanical spaces, or interconnect areas.
 3. **Non-Compliance:** Vendor monitors only white space or only network equipment with no coverage of supporting facility spaces.

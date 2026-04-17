@@ -30,6 +30,8 @@ Inferencing workloads are distributed across service blocks that can operate ind
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire zones do not exceed 1 service block or 256 GPUs; 2-hour fire-rated separations are provided; shared infrastructure crossings are sealed and isolatable; smoke dampers are installed; and each zone operates independently.
 2. **Partial Compliance:** Fire zones exist but exceed 256 GPUs, or shared infrastructure crossings lack isolation capability.
 3. **Non-Compliance:** No fire zoning aligned with inference service blocks, or no fire-rated separations between inference areas.

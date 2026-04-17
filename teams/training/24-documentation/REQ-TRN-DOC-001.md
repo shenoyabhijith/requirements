@@ -28,6 +28,8 @@ Incomplete documentation creates blind spots during operations, maintenance, and
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Contractor delivers documentation covering 100% of critical infrastructure systems, verified against the installed equipment inventory, with no undocumented systems remaining at turnover.
 2. **Partial Compliance:** Documentation covers at least 90% of critical infrastructure systems, with a documented plan and timeline to complete remaining items within 30 days.
 3. **Non-Compliance:** Documentation covers less than 90% of critical infrastructure systems, or significant system categories are entirely absent.

@@ -29,6 +29,8 @@ Inference deployments generate two distinct traffic patterns: east-west traffic 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a single fabric design supporting concurrent east-west and north-south traffic patterns with documented bandwidth allocations meeting or exceeding specified minimums, and QoS policies differentiating traffic classes.
 2. **Partial Compliance:** Vendor supports both traffic patterns but cannot guarantee bandwidth minimums for one pattern under peak load of the other.
 3. **Non-Compliance:** Vendor requires separate physical fabrics for east-west and north-south traffic, or cannot demonstrate concurrent support.

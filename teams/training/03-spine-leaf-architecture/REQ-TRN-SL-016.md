@@ -29,6 +29,8 @@ In a Clos fabric, ECMP distributes traffic across all available spine paths. If 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates spine and leaf placement with measured or calculated latency variation of 500 nanoseconds or less between shortest and longest leaf-to-spine paths, with cable length documentation and maintenance clearance verification.
 2. **Partial Compliance:** Latency variation is between 500 nanoseconds and 1 microsecond with documented justification and analysis of impact on ECMP path selection and packet reordering.
 3. **Non-Compliance:** Latency variation exceeds 1 microsecond between leaf-to-spine paths, or vendor does not provide cable length or latency variation analysis.

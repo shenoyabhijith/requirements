@@ -30,6 +30,8 @@ Inferencing workloads serve real-time request-response traffic where every milli
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates forwarding restoration within 200 ms after a single link or node failure at any tier; application-layer inference request disruption does not exceed 1 second; convergence time is independent of prefix count.
 2. **Partial Compliance:** Vendor achieves sub-second forwarding restoration but exceeds 200 ms, or convergence time scales with prefix count.
 3. **Non-Compliance:** Vendor cannot restore forwarding within 1 second of a single failure, or convergence causes widespread request failures exceeding 1 second.

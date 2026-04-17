@@ -29,6 +29,8 @@ Deploying production workloads on infrastructure that has not passed acceptance 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a formal gate that prevents production workload placement until all acceptance tests pass and critical deficiencies are resolved, with signed documentation.
 2. **Partial Compliance:** Vendor has an acceptance process but permits conditional production use with unresolved critical deficiencies.
 3. **Non-Compliance:** Vendor has no formal gate linking acceptance testing to production placement, or allows production use without acceptance testing.

@@ -29,6 +29,8 @@ The period during and immediately after a component failure is when monitoring d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Monitoring captures all events with no gap exceeding 30 seconds during component failures; critical alerts are delivered within 60 seconds; on-device logs retain 1 hour of history; telemetry subscriptions re-establish within 60 seconds of collector failover.
 2. **Partial Compliance:** Monitoring is retained but event capture gaps exceed 30 seconds, or alert delivery exceeds 60 seconds, or telemetry re-establishment exceeds 60 seconds.
 3. **Non-Compliance:** Monitoring, alerting, or logging services are interrupted for more than 5 minutes during a component failure, or failure events are not captured.

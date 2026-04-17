@@ -30,6 +30,8 @@ BFD is the primary failure detection mechanism that triggers fast convergence in
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates hardware-offloaded BFD on all leaf and spine switches at 50 ms intervals with a multiplier of 3, with BFD session scale sufficient for all BGP peerings at the required fabric scale. BFD timing remains stable under heavy control-plane load.
 2. **Partial Compliance:** Vendor supports BFD at the required intervals but offloads only on some switch models, or achieves hardware offload with a minimum interval greater than 50 ms but not exceeding 100 ms.

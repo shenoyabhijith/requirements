@@ -30,6 +30,8 @@ Inference workloads experience variable demand patterns that require elastic sca
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates API-driven or event-driven backend pool updates completing within 5 seconds of a scale event, with connection draining for removed backends and health check convergence for new backends within 10 seconds. Dynamic pools of up to 5,000 backends are supported.
 2. **Partial Compliance:** Vendor supports dynamic pool updates but latency exceeds 5 seconds while remaining below 30 seconds, or pool scale is limited to fewer than 5,000 but at least 500 backends, or integration requires periodic polling rather than event-driven updates.
 3. **Non-Compliance:** Vendor requires manual configuration changes to update backend pool membership, or dynamic updates take more than 30 seconds to propagate.

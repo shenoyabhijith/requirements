@@ -29,6 +29,8 @@ Non-deterministic QoS enforcement — where the same packet may be classified di
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QoS policy is deterministic (same input = same treatment); consistent across all devices of same role; port-independent; verified on at least 10% of devices per role.
 2. **Partial Compliance:** Policy is deterministic but consistency across devices is not verified, or verification covers fewer than 10%.
 3. **Non-Compliance:** QoS enforcement varies by device instance, port, or timing, or no consistency verification is performed.

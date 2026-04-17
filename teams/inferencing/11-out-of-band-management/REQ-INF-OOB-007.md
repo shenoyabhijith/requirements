@@ -30,6 +30,8 @@ BMC interfaces provide full hardware control including power cycling, firmware f
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates MFA-protected access to all BMC and management switch interfaces via bastion hosts. No BMC or management port is internet-reachable. SSH uses public-key authentication. All access sessions are logged with full audit trail.
 2. **Partial Compliance:** Vendor requires MFA but allows some direct BMC access without a bastion host, or SSH password authentication is permitted as a fallback, or audit logging is incomplete.

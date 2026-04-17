@@ -33,6 +33,8 @@ If any device in the path overwrites, strips, or remaps a DSCP value, downstream
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** DSCP values are verified as preserved at each hop from source to destination; any intentional translations are documented; verification covers 100% of device roles; packet capture or telemetry confirms marking integrity.
 2. **Partial Compliance:** Marking preservation is verified at endpoints but not at intermediate hops, or translations exist without documentation.
 3. **Non-Compliance:** DSCP markings are not verified end-to-end, or devices are known to overwrite markings without documented justification.

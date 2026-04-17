@@ -29,6 +29,8 @@ Training clusters require simultaneous full-power operation of GPUs, high-radix 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates aggregate power capacity covering 120% or more of combined nameplate draw across GPU, network, and storage tiers, with per-tier breakdowns documented.
 2. **Partial Compliance:** Vendor provides aggregate capacity with less than 20% margin, or does not separately account for network and storage equipment power.

@@ -30,6 +30,8 @@ Rail-optimized topologies partition GPU compute nodes into isolated groups (rail
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates zero cross-rail RDMA traffic under normal conditions; during single link and single spine switch failures, either zero cross-rail leakage occurs or controlled cross-rail failover is documented and bounded; intra-rail collective throughput degrades by no more than 10% during failure; per-port counters on inter-rail links are recorded throughout testing.
 2. **Partial Compliance:** Vendor verifies rail isolation under normal conditions but does not test under failure conditions, or uncontrolled cross-rail traffic is observed during failures, or throughput degradation exceeds 10%.
 3. **Non-Compliance:** Vendor does not verify rail isolation, or cross-rail RDMA traffic leakage occurs under normal operating conditions.

@@ -31,6 +31,8 @@ A 20,000-GPU fabric requires regular software updates for security patches, bug 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** ISSU or equivalent supported on all spine and leaf platforms; traffic loss during upgrade does not exceed 50 milliseconds; BGP sessions are preserved; automatic rollback within 60 seconds is available.
 2. **Partial Compliance:** ISSU is supported on some platforms but not all, or traffic loss exceeds 50 milliseconds (up to 1 second), or rollback is manual.
 3. **Non-Compliance:** No ISSU capability; software upgrades require device reload with full traffic disruption.

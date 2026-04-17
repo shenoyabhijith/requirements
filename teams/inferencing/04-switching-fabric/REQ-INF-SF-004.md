@@ -30,6 +30,8 @@ Batched inference creates incast traffic patterns where multiple GPU compute nod
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates packet loss rate of 0.001% or less under 128:1 incast ratio with PFC and ECN enabled, sustained for at least 60 seconds using 9000-byte frames.
 2. **Partial Compliance:** Packet loss rate is between 0.001% and 0.01% under the specified test conditions, or the fabric meets the loss target at lower incast ratios (64:1) but not at 128:1.
 3. **Non-Compliance:** Packet loss rate exceeds 0.01% under 128:1 incast, or the fabric cannot sustain lossless operation under incast conditions representative of inference batching.

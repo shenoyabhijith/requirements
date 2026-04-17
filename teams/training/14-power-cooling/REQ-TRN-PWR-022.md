@@ -29,6 +29,8 @@ Synchronized training workloads such as all-reduce and all-gather operations cau
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates electrical distribution rated for continuous 100% nameplate operation, with THD within IEEE 519 limits, proper conductor derating, and coordinated protective devices under synchronized load conditions.
 2. **Partial Compliance:** Vendor meets continuous duty ratings but cannot demonstrate harmonic compliance or protective device coordination under synchronized load.

@@ -29,6 +29,8 @@ Training collective operations are sensitive to per-hop latency because it accum
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates cut-through forwarding on all data-plane ports with measured port-to-port latency not exceeding 800 nanoseconds under 80% sustained load using 9000-byte frames.
 2. **Partial Compliance:** Port-to-port latency exceeds 800 nanoseconds but does not exceed 1.2 microseconds under the specified test conditions, or cut-through is supported on all ports but latency increases under sustained all-reduce traffic patterns.
 3. **Non-Compliance:** Switching fabric does not support cut-through forwarding, or port-to-port latency exceeds 1.2 microseconds under the specified test conditions.

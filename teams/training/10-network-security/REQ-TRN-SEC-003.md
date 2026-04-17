@@ -30,6 +30,8 @@ Training clusters process proprietary datasets and model architectures across th
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates a zero-trust architecture with PE, PA, and PEP components enforcing per-session authentication on all training job network flows. No access is granted based on network location or prior session history.
 2. **Partial Compliance:** Vendor implements microsegmentation or ACL-based controls but lacks a full PE/PA/PEP architecture, or some training job flows bypass per-session authentication.

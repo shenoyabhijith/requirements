@@ -31,6 +31,8 @@ Priority Flow Control prevents packet loss by pausing the upstream sender when a
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that PFC pause propagation does not extend beyond one hop from the congestion source; traffic class isolation is maintained (pauses on one class do not affect others); PFC counters are recorded on all switches within two hops; buffer headroom is validated at maximum cable length; PFC watchdog disables stuck ports within 100 milliseconds.
 2. **Partial Compliance:** Vendor validates PFC behavior but pause propagation extends beyond one hop under some conditions, or traffic class isolation is not fully verified, or PFC watchdog response exceeds 100 milliseconds.
 3. **Non-Compliance:** Vendor does not validate PFC pause propagation behavior, or PFC storms are observed during testing without detection or mitigation.

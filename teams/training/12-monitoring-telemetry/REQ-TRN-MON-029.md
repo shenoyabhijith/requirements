@@ -30,6 +30,8 @@ If the monitoring system itself fails silently, operators lose visibility into i
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates automatic alarm generation within 60 seconds when monitoring coverage is lost for any critical training infrastructure component, using a heartbeat mechanism with an independent alerting path.
 2. **Partial Compliance:** Vendor generates alarms for monitoring loss but exceeds the 60-second threshold, or the alarm path depends on the same channel that failed.

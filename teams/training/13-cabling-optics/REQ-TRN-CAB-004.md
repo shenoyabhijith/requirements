@@ -30,6 +30,8 @@ A cabling plant sized only for current production needs cannot absorb the simult
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor's design includes at least 30% spare backbone fiber, 20% spare copper capacity, supports concurrent maintenance without loss of N+1 redundancy, and pre-provisions dark fibers for the 30,000-GPU expansion target.
 2. **Partial Compliance:** Vendor provides spare backbone fiber but at less than 30%, or does not pre-provision dark fibers for the full expansion target.
 3. **Non-Compliance:** Vendor's cabling capacity covers only current production needs with no documented spare capacity for redundancy, maintenance, or expansion.

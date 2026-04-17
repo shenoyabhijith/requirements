@@ -29,6 +29,8 @@ QoS acceptance testing is the final verification that the designed service treat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Acceptance testing produces documented pass/fail results for each traffic class covering throughput, latency, loss, and fairness; results are traceable to QoS design requirements; raw measurement data is retained.
 2. **Partial Compliance:** Acceptance testing is performed but results are not documented per traffic class, or some metrics (latency, fairness) are not measured.
 3. **Non-Compliance:** No QoS-specific acceptance testing is performed, or acceptance is granted without measurement data.

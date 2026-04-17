@@ -29,6 +29,8 @@ QoS policies are tuned for a specific traffic mix — queue weights, bandwidth a
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QoS policy is reviewed and revalidated when traffic mix changes by more than 10%; review includes queue weights, allocations, and thresholds; mixed-load testing is repeated; findings are documented.
 2. **Partial Compliance:** Reviews occur but are not triggered by a quantitative threshold, or revalidation testing is not performed.
 3. **Non-Compliance:** QoS policy is never reviewed after initial deployment, or new workload types are deployed without QoS assessment.

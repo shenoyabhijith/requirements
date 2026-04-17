@@ -29,6 +29,8 @@ Phased deployment is standard practice in large-scale GPU clusters where capital
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a modular expansion procedure that adds leaf switches, spine uplinks, and cabling without disrupting active traffic on existing fabric members, with documented procedures and tested rollback plans.
 2. **Partial Compliance:** Vendor supports modular growth but requires brief maintenance windows (less than 5 minutes per expansion event) on existing equipment for software or configuration updates.
 3. **Non-Compliance:** Expansion requires downtime, re-cabling, or reconfiguration of existing production leaf or spine switches beyond port activation.

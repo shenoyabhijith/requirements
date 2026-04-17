@@ -30,6 +30,8 @@ Individual traffic-class benchmarks run in isolation do not reveal interference 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates mixed-workload testing for all four required traffic combinations; RDMA throughput degrades by no more than 5% and P99 latency increases by no more than 10% relative to the isolated RDMA baseline; storage and management traffic profiles are representative of production volumes.
 2. **Partial Compliance:** Vendor performs mixed-workload testing but covers fewer than four traffic combinations, or RDMA degradation exceeds the specified thresholds, or traffic profiles are not representative of production volumes.
 3. **Non-Compliance:** Vendor does not perform mixed-workload testing, or all performance benchmarks are conducted with only a single traffic class active.

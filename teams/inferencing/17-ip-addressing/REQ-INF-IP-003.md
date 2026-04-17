@@ -30,6 +30,8 @@ Inference environments have distinct network tiers with different endpoint densi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Subnet sizes are defined per tier with 25% growth headroom; subnets are aligned to summarizable boundaries; a documented allocation table shows utilization and growth capacity.
 2. **Partial Compliance:** Subnets are defined per tier but growth headroom is below 25%, or subnets are not aligned to summarizable boundaries.
 3. **Non-Compliance:** Subnets are not differentiated by tier, or no growth headroom is allocated.

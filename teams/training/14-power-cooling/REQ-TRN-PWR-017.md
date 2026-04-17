@@ -31,6 +31,8 @@ Continuous operation of AI training workloads requires that routine and correcti
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides isolation points and maintenance bypass for 100% of critical power and cooling components, with lockable and labeled disconnects within 2 m, lockable valves with drain provisions for liquid systems, and minimum 1.2 m service clearance on serviceable sides.
 2. **Partial Compliance:** Vendor provides isolation and bypass for most components but some components lack bypass capability, or disconnect proximity exceeds 2 m for some equipment.
 3. **Non-Compliance:** Critical components lack isolation points or maintenance bypass, or maintenance of any single component requires de-energizing or de-cooling production racks.

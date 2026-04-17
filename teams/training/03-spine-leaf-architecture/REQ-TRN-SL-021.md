@@ -29,6 +29,8 @@ Distributed training workloads generate sustained east-west traffic during colle
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 400 Gbps or greater sustained throughput per GPU NIC port across the spine-leaf fabric during concurrent collective operations at full cluster scale.
 2. **Partial Compliance:** Vendor provides 400 Gbps per GPU NIC port but cannot demonstrate sustained throughput at full cluster scale under concurrent load.
 3. **Non-Compliance:** Per-GPU NIC port bandwidth is below 400 Gbps, or the fabric architecture introduces persistent bottlenecks that prevent achieving line-rate east-west communication.

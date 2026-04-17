@@ -30,6 +30,8 @@ Aligning fire zones with building layout and construction phasing prevents gaps 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire zone boundaries align with structural separations and construction phases; each zone operates independently for detection, alarm, and suppression; fire-rated separations meet or exceed 2-hour rating; and each zone is individually commissionable.
 2. **Partial Compliance:** Fire zones exist but do not fully align with construction phases, or some zones share suppression or detection circuits.
 3. **Non-Compliance:** No fire zoning plan exists, or zones cannot operate independently.

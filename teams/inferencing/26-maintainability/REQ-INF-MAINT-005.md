@@ -28,6 +28,8 @@ Inference services handle real-time user requests that cannot be deferred or rep
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All planned maintenance procedures include service impact assessments, rollback plans executable within 15 minutes, and pre-maintenance redundancy verification, with documented evidence for each maintenance event.
 2. **Partial Compliance:** Most maintenance procedures include required elements but specific activities lack impact assessments, rollback plans, or redundancy verification.
 3. **Non-Compliance:** Maintenance procedures do not include service impact assessments, rollback plans, or redundancy verification.

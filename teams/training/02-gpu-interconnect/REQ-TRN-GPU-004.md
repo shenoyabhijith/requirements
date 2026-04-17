@@ -29,6 +29,8 @@ During training collective operations, all GPUs communicate simultaneously acros
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a 1:1 NIC-to-GPU mapping with each NIC providing dedicated 400 Gbps or greater bandwidth to its assigned GPU, verified under sustained all-reduce traffic where all GPUs communicate simultaneously.
 2. **Partial Compliance:** Vendor provides 1:1 NIC-to-GPU mapping but NICs share PCIe root complexes, resulting in measurable bandwidth contention during simultaneous all-reduce operations.
 3. **Non-Compliance:** NIC-to-GPU ratio is less than 1:1, or effective per-GPU bandwidth drops below 400 Gbps during concurrent collective operations.

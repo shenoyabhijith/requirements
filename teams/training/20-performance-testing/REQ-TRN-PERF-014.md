@@ -30,6 +30,8 @@ Baseline and load testing confirm that the fabric works under expected condition
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates stress testing at 80%, 100%, and 120% of designed peak; at 120% load, throughput degrades by no more than 20% with no uncontrolled packet loss or instability; scale testing confirms at least 85% linear throughput scaling from 25% to 100% of design node count; all measurements (throughput, latency, loss, ECN, PFC) are recorded at each test point.
 2. **Partial Compliance:** Vendor performs stress and scale testing but does not reach 120% of peak, or throughput degradation exceeds 20% at overload, or scale testing covers fewer than four node-count increments.
 3. **Non-Compliance:** Vendor does not perform stress testing beyond 100% of designed load, or scale testing is not performed at incremental node counts.

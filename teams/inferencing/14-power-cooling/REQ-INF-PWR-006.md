@@ -29,6 +29,8 @@ Inferencing workloads produce variable thermal loads driven by user request patt
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates cooling system tracking 30%-to-100% thermal load transitions within 5 minutes, maintaining ASHRAE A1 inlet temperatures throughout, with fully automated response within 3 minutes.
 2. **Partial Compliance:** Vendor maintains ASHRAE A1 temperatures during steady-state but experiences transient exceedances during rapid load transitions, or requires manual mode changes.

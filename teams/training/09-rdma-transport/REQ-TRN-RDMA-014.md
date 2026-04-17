@@ -30,6 +30,8 @@ When a link or switch failure disrupts an RDMA path, the QP state on affected co
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QP connections recover within 5 seconds of path restoration; no application restart required; data integrity is preserved; recovery is verified during failover testing.
 2. **Partial Compliance:** QP recovery occurs but takes 5-30 seconds, or application-level intervention is required for some connection types.
 3. **Non-Compliance:** RDMA connections do not recover after path failure, or application restart is required for all connections.

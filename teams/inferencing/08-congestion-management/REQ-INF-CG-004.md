@@ -29,6 +29,8 @@ Inference clusters often share leaf switches, spine links, or gateway devices wi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Inference P99 latency meets design targets with non-inference traffic at 100% of allocated capacity; per-class scheduling and buffer isolation are deployed; non-inference traffic is rate-limited.
 2. **Partial Compliance:** Inference latency meets targets at moderate non-inference load but degrades at high non-inference load, or buffer isolation is partial.
 3. **Non-Compliance:** Non-inference traffic causes inference latency to exceed design targets, or no per-class congestion controls exist.

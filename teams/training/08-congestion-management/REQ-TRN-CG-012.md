@@ -29,6 +29,8 @@ Buffer depth is a trade-off: deep buffers absorb bursts but allow queues to buil
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates per-hop queuing latency below 50 microseconds under normal conditions; ECN prevents PFC activation during normal congestion; PFC pauses do not propagate beyond one hop; buffer depth trade-offs are documented per device role.
 2. **Partial Compliance:** Per-hop latency exceeds 50 microseconds but remains below 100 microseconds, or PFC is occasionally triggered during normal congestion, or trade-off analysis is incomplete.
 3. **Non-Compliance:** Per-hop queuing latency is unmeasured, or PFC pauses routinely propagate multiple hops during normal traffic, or buffer sizing is not documented.

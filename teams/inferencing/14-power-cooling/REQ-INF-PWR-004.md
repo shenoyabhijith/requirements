@@ -29,6 +29,8 @@ Inferencing services depend on high availability across the GPU fleet. Electrica
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates electrical fault domain design limiting single-fault impact to 5% or less of GPU population, aligned with service-zone boundaries, with fault isolation within 100 ms for all covered fault types.
 2. **Partial Compliance:** Vendor limits fault impact but exceeds 5% threshold for some fault types, or fault isolation exceeds 100 ms.

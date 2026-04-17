@@ -29,6 +29,8 @@ Inferencing workloads exhibit variable demand patterns driven by user-facing req
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates power delivery sustaining steady-state load plus 130% burst for 15 minutes without trips, derating, or voltage sag exceeding 3%.
 2. **Partial Compliance:** Vendor supports steady-state load but burst capacity is below 130% or sustainable for less than 15 minutes.

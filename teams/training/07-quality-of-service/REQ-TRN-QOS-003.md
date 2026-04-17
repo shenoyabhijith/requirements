@@ -30,6 +30,8 @@ A single device with mismatched QoS classification can silently degrade traffic 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** 100% of devices are verified against the documented QoS policy; DSCP-to-queue mappings are consistent across all devices of each role; boundary translations are documented; verification is performed before production and after changes.
 2. **Partial Compliance:** Verification is performed on a sample rather than 100%, or boundary translations are implemented but not documented.
 3. **Non-Compliance:** QoS classification consistency is not verified, or known inconsistencies exist without remediation.

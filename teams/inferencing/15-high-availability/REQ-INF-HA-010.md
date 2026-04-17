@@ -29,6 +29,8 @@ Some inference services maintain stateful sessions — long-lived connections fo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Stateful sessions are preserved or recovered within 5 seconds; stateless services reroute within 1 second; session recovery covers HTTP, WebSocket, and gRPC streaming; recovery is verified during acceptance testing.
 2. **Partial Compliance:** Session recovery occurs but takes 5-15 seconds, or not all session types are supported.
 3. **Non-Compliance:** Sessions are dropped without recovery, or recovery exceeds 15 seconds.

@@ -30,6 +30,8 @@ Distributed training collective operations generate synchronized traffic bursts 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates per-queue ECN threshold configuration with KMIN and KMAX independently adjustable in 1 KB increments across the specified ranges, applied to all leaf and spine ports, with probabilistic marking behavior between thresholds confirmed via traffic testing.
 2. **Partial Compliance:** Vendor supports ECN threshold configuration but with coarser granularity (greater than 1 KB), a narrower configurable range, or only per-port (not per-queue) granularity.
 3. **Non-Compliance:** Vendor does not support configurable ECN marking thresholds, or ECN marking is limited to fixed, non-adjustable values.

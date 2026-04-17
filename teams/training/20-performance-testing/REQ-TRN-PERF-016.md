@@ -30,6 +30,8 @@ Test results obtained on different hardware revisions, optic types, cable length
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All test equipment matches the production bill of materials for hardware, optics, cabling, and software versions; any deviations are documented with written justification and risk assessment.
 2. **Partial Compliance:** Test equipment matches production specification for most components but one or more elements (e.g., optics vendor, cable length, software version) differ without documented justification.
 3. **Non-Compliance:** Performance testing is conducted on equipment that does not represent the production deployment, or deviations are not documented.

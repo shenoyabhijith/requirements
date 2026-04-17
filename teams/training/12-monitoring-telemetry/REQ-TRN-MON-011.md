@@ -30,6 +30,8 @@ Full-resolution data is essential for troubleshooting recent incidents and perfo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a tiered retention architecture with at least 90 days of full-resolution data and at least 1 year of reduced-resolution data, with configurable downsampling methods and coverage of all telemetry data types.
 2. **Partial Compliance:** Vendor provides the required retention periods but only for a subset of telemetry data, or downsampling is fixed and not configurable.
 3. **Non-Compliance:** Vendor retains full-resolution data for less than 90 days or total retention is less than 1 year.

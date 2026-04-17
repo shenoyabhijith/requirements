@@ -29,6 +29,8 @@ Training workloads generate synchronized, high-bandwidth bursts during collectiv
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that spine path utilization deviation does not exceed 10% from the mean during synchronized collective operations at 80% or greater fabric utilization, with no spine path sustaining above 90% utilization for more than 30 seconds.
 2. **Partial Compliance:** Vendor achieves spine path utilization deviation of 15% or less, or demonstrates adaptive mechanisms that resolve hotspots within 60 seconds.
 3. **Non-Compliance:** Spine path utilization deviation exceeds 15%, or persistent hotspots (above 90% for more than 60 seconds) form during synchronized workloads.

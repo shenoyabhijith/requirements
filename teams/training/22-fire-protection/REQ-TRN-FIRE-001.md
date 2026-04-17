@@ -30,6 +30,8 @@ A large-scale GPU datacenter concentrates significant electrical load, high-valu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design documentation demonstrates integrated detection, alarm, suppression, and life safety coverage for all spaces; system complies with NFPA 75, NFPA 76, and IBC; and commissioning records confirm operational readiness at or before facility energization.
 2. **Partial Compliance:** Detection, alarm, or suppression coverage exists but does not extend to all required spaces, or documentation does not demonstrate full code compliance.
 3. **Non-Compliance:** No integrated fire protection program exists, or major facility spaces lack detection, alarm, or suppression capability.

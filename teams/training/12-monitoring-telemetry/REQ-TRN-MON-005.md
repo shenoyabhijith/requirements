@@ -29,6 +29,8 @@ AI training jobs can run for days or weeks; operators need real-time visibility 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates real-time telemetry data available within 10 seconds of collection, historical trending with at least 90 days retention, configurable threshold-based alarming, and cross-domain event correlation.
 2. **Partial Compliance:** Vendor meets some but not all four capabilities, or real-time data latency exceeds 10 seconds, or retention is less than 90 days.
 3. **Non-Compliance:** Vendor cannot provide real-time visibility, lacks historical trending, provides no threshold-based alarming, or has no event correlation capability.

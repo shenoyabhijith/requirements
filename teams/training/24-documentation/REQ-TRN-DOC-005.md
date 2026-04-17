@@ -29,6 +29,8 @@ Standardized drawing types and schedules enable operations and maintenance teams
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All eight required drawing and schedule types are provided, covering 100% of critical infrastructure systems, at the specified minimum scales.
 2. **Partial Compliance:** At least six of eight required types are provided, or coverage is at least 90% of critical infrastructure systems, with a completion plan within 30 days.
 3. **Non-Compliance:** Fewer than six required types are provided, or coverage falls below 90% of critical infrastructure systems.

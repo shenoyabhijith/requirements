@@ -30,6 +30,8 @@ Training fabrics require dense, structured connectivity across multiple network 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a cabling design that delivers dedicated optical paths for all four tiers, meets or exceeds 64 ports per switch and 25.6 Tbps aggregate capacity, and uses patch panels with at least 144-fiber density per 1U.
 2. **Partial Compliance:** Vendor meets density requirements for three of four tiers, or aggregate capacity falls between 20 Tbps and 25.6 Tbps per switch.
 3. **Non-Compliance:** Vendor does not differentiate cabling by tier, or port density falls below 48 ports per switch, or aggregate capacity is below 20 Tbps.

@@ -30,6 +30,8 @@ Editable source files enable the owner's team to update documentation as the fac
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All final deliverables are provided in both PDF and editable source format at or before the turnover date, and all source files open without errors in their native applications.
 2. **Partial Compliance:** All PDFs are delivered on time, but editable source files for fewer than 10% of documents are missing or contain errors, with a correction plan within 15 business days.
 3. **Non-Compliance:** Editable source files are missing for 10% or more of contractually required documents, or deliverables are not provided by the turnover date.

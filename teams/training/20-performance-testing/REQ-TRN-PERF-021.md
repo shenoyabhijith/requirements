@@ -31,6 +31,8 @@ Transceivers degrade over time — laser output decreases, bias current increase
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** DOM baseline captured on 100% of transceivers within 24 hours of installation; all 5 parameters recorded with serial number and port ID; out-of-spec transceivers identified; baselines retained for transceiver lifetime.
 2. **Partial Compliance:** Baseline captured on less than 100% (but at least 90%), or fewer than 5 DOM parameters recorded, or capture occurs more than 24 hours after installation.
 3. **Non-Compliance:** No DOM baseline is captured at commissioning, or baselines are not retained.

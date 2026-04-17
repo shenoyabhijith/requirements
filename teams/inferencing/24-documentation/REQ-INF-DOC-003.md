@@ -29,6 +29,8 @@ Inference environments serve real-time or near-real-time requests where service 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fault-domain boundaries across all four categories are documented for 100% of inference environments, shown on floor plans and network diagrams, and a timed demonstration confirms impact scope can be determined within 5 minutes.
 2. **Partial Compliance:** Fault-domain boundaries are documented for at least 90% of inference environments, or fewer than four categories are covered, with a completion plan within 30 days.
 3. **Non-Compliance:** Fault-domain boundaries are documented for fewer than 90% of inference environments, or no fault-domain documentation exists for inference infrastructure.

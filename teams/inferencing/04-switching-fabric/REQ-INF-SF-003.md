@@ -29,6 +29,8 @@ Inferencing workloads are latency-sensitive, and per-hop switching latency accum
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates cut-through forwarding on all data-plane ports with measured port-to-port latency not exceeding 800 nanoseconds under 50% sustained load using 9000-byte frames.
 2. **Partial Compliance:** Port-to-port latency exceeds 800 nanoseconds but does not exceed 1.2 microseconds under the specified test conditions, or cut-through is supported but not on all port speeds.
 3. **Non-Compliance:** Switching fabric does not support cut-through forwarding, or port-to-port latency exceeds 1.2 microseconds under the specified test conditions.

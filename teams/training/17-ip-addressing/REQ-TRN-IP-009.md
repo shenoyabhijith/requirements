@@ -31,6 +31,8 @@ RDMA over Converged Ethernet (RoCEv2) transport relies on end-to-end IP address 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor confirms that no NAT is performed on any path between GPU compute nodes on the backend training fabric; source and destination IP addresses are preserved end-to-end for all collective operation traffic; the design is validated for both IPv4 and IPv6 where deployed.
 2. **Partial Compliance:** Vendor avoids NAT on the primary backend paths but uses NAT on secondary or failover paths, or cannot confirm end-to-end address preservation for all traffic types.
 3. **Non-Compliance:** Vendor design includes NAT on any path carrying collective operation traffic between GPU compute nodes.

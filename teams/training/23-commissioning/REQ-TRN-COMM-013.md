@@ -30,6 +30,8 @@ Commissioned infrastructure is only as reliable as the team that operates it. Un
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a training program completed before turnover, covering all four topics, with documented completion by at least 90% of assigned staff and competency verification.
 2. **Partial Compliance:** Vendor provides training but does not complete it before turnover, or covers fewer than all four topics, or does not meet the 90% staff coverage threshold.
 3. **Non-Compliance:** Vendor does not provide operations training before turnover, or has no documented training program.

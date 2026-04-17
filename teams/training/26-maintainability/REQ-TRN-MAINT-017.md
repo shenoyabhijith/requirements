@@ -28,6 +28,8 @@ Training workloads depend on fault domain isolation to contain failures and limi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Maintenance boundaries are documented and align precisely with pod, row, or hall fault domains, every maintenance action affects at most one fault domain, and boundary definitions are reviewed at least semi-annually.
 2. **Partial Compliance:** Most maintenance boundaries align with fault domains but specific shared infrastructure elements cross boundaries with documented mitigations.
 3. **Non-Compliance:** Maintenance boundaries do not align with fault domains, or boundary definitions are not documented.

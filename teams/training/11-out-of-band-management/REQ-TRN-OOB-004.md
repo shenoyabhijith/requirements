@@ -30,6 +30,8 @@ Training jobs run for days or weeks, and management access is critical for detec
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor design shows a redundant management leaf-spine topology independent of the training fabric, with dual-homed switches, no single point of failure, and a documented 99.99% availability target. Management path failover demonstrated within 5 seconds.
 2. **Partial Compliance:** Vendor provides some redundancy but shares infrastructure with the training fabric, or failover exceeds 5 seconds, or availability target is below 99.99%.

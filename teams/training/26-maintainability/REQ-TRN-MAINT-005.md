@@ -28,6 +28,8 @@ During maintenance events in a large-scale GPU facility, technicians must quickl
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All isolation points, shutoff points, and maintenance boundaries are permanently labeled and documented in facility maintenance drawings, with 100% coverage verified during commissioning walkthrough.
 2. **Partial Compliance:** Most isolation points are labeled and documented, but coverage gaps exist or labeling does not meet durability requirements.
 3. **Non-Compliance:** Isolation points are not systematically labeled, or facility maintenance drawings do not include isolation point documentation.

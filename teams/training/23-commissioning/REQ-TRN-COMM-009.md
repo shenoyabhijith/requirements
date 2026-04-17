@@ -29,6 +29,8 @@ High-density GPU environments pack thousands of GPUs into physically adjacent fa
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a documented test sequence that limits risk exposure to one production fault domain at a time, with hold points, monitoring, and evidence of enforcement.
 2. **Partial Compliance:** Vendor sequences tests but does not limit concurrent fault-domain exposure or does not include hold points.
 3. **Non-Compliance:** Vendor does not sequence tests relative to production fault domains, or permits concurrent testing across multiple adjacent production zones.

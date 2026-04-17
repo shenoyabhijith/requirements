@@ -30,6 +30,8 @@ Distributed training jobs are scheduled across pods, so the pod boundary determi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor documents a pod definition containing 32-64 GPU compute nodes with dedicated leaf and spine switches per pod, and confirms the design scales to 20,000 GPUs without requiring a topology change.
 2. **Partial Compliance:** Vendor defines a pod structure but supports fewer than 32 nodes per pod, or shares spine switches across pod boundaries.

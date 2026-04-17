@@ -30,6 +30,8 @@ Metrics: queue occupancy, ECN marks, packet discards, interface utilization
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 Full: All metrics, all ports, ≤5 seconds
 

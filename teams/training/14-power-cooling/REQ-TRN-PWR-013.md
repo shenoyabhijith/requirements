@@ -31,6 +31,8 @@ Dense GPU compute nodes with high-efficiency switch-mode power supplies draw non
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates IEEE Std 519 compliance through power quality analysis, provides TVSS at all three distribution tiers, sizes neutral conductors at 200% for non-linear loads, and specifies K-13 or higher rated transformers for GPU circuits.
 2. **Partial Compliance:** Vendor addresses harmonics and transients but does not provide TVSS at all distribution tiers, or neutral conductor sizing is less than 200%.
 3. **Non-Compliance:** Vendor does not address power quality, harmonics, or transient protection in the design, or THDv exceeds 5% at the point of common coupling.

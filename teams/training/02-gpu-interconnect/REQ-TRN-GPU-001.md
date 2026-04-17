@@ -30,6 +30,8 @@ Distributed training relies on collective operations such as all-reduce, all-gat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates dedicated backend NIC bandwidth of at least 400 Gbps per GPU with sustained throughput of at least 95% of line rate during all-reduce operations, and a documented upgrade path or current support for 800 Gbps per GPU.
 2. **Partial Compliance:** Vendor provides 400 Gbps per GPU but sustained throughput during all-reduce falls between 80% and 95% of line rate, or vendor cannot demonstrate a path to 800 Gbps per GPU.
 3. **Non-Compliance:** Per-GPU backend NIC bandwidth falls below 400 Gbps, or backend NICs are shared across multiple GPUs reducing effective per-GPU bandwidth below the minimum.

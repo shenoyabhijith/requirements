@@ -32,6 +32,8 @@ Transceivers and cables exhibit "infant mortality" — a disproportionate number
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** FEC counters monitored on 100% of links for 72 hours; corrected and uncorrected codewords tracked at 10-second intervals; links exceeding 10 corrections/second for 60 seconds are flagged; any uncorrectable error triggers investigation; per-link trend report generated.
 2. **Partial Compliance:** Monitoring covers less than 100% of links (but at least 90%), or duration is less than 72 hours (but at least 24 hours), or sampling interval exceeds 10 seconds.
 3. **Non-Compliance:** No FEC trending is performed during burn-in, or FEC counters are not monitored after commissioning.

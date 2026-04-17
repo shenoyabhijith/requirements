@@ -30,6 +30,8 @@ In a 20,000-GPU fabric, a single misconfigured node — such as one with an inco
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor introduces each specified misconfiguration scenario; the monitoring system generates an alert within 60 seconds for each; blast-radius measurement confirms degradation is contained to one rail or failure domain; correcting the misconfiguration restores performance to within 5% of baseline within 30 seconds.
 2. **Partial Compliance:** Vendor tests misconfiguration scenarios but the monitoring system detects fewer than all scenarios within 60 seconds, or degradation extends beyond one rail, or recovery time exceeds 30 seconds.
 3. **Non-Compliance:** Vendor does not test misconfiguration blast-radius scenarios, or misconfigurations cause silent cluster-wide degradation without detection.

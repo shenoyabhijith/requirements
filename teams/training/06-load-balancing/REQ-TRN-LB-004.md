@@ -29,6 +29,8 @@ Long-running API sessions, model-upload transfers, and checkpoint-retrieval oper
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates stateful failover that preserves TCP, HTTP, and TLS session state with synchronization latency of 500 milliseconds or less; session table supports at least 1,000,000 concurrent sessions; active sessions survive a single load balancer component failure without client-visible interruption.
 2. **Partial Compliance:** Vendor supports stateful failover but synchronization latency exceeds 500 milliseconds, session table capacity is below 1,000,000, or only a subset of session types (TCP, HTTP, TLS) are preserved.
 3. **Non-Compliance:** Vendor does not support stateful failover, or all active sessions are dropped upon a load balancer component failure.

@@ -29,6 +29,8 @@ Model-parallel and pipeline-parallel inference across multiple GPU compute nodes
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates dedicated backend NIC bandwidth of at least 400 Gbps per GPU, with a documented upgrade path or current support for 800 Gbps per GPU, verified under sustained inferencing traffic load.
 2. **Partial Compliance:** Vendor provides 400 Gbps per GPU but cannot demonstrate a path to 800 Gbps per GPU within the platform lifecycle, or achieves target bandwidth only under reduced load conditions.
 3. **Non-Compliance:** Per-GPU backend NIC bandwidth falls below 400 Gbps, or backend NICs are shared across multiple GPUs reducing effective per-GPU bandwidth.

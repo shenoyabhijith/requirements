@@ -29,6 +29,8 @@ Management, telemetry, and orchestration traffic is lower priority than RDMA but
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Management and telemetry queues each receive a minimum of 1% port bandwidth under all conditions; DWRR weights are non-zero for all operational queues; starvation (zero scheduling for >1 second) triggers an alert.
 2. **Partial Compliance:** Minimum bandwidth guarantees are implemented but below 1%, or starvation detection is not available.
 3. **Non-Compliance:** Lower-priority operational traffic has no minimum bandwidth guarantee, or management/telemetry traffic is completely starved during high RDMA utilization.

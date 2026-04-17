@@ -29,6 +29,8 @@ Distributed training jobs coordinate thousands of GPUs through tightly coupled c
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that expansion activities produce zero measurable throughput reduction, p99 latency increase of 5% or less on collective operations, zero expansion-attributable job failures, and continuous monitoring during expansion windows.
 2. **Partial Compliance:** Vendor can limit performance impact but cannot guarantee zero expansion-attributable job failures, or monitoring is not continuous.
 3. **Non-Compliance:** Vendor expansion plan does not address performance impact on live training clusters, or permits uncontrolled degradation.

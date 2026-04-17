@@ -29,6 +29,8 @@ Large-scale training jobs that perform all-reduce across thousands of GPUs are h
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a leaf-to-spine design with 1:1 oversubscription for performance-sensitive training pods, demonstrated under sustained all-reduce traffic at 80% or greater GPU NIC line rate.
 2. **Partial Compliance:** Vendor achieves leaf-to-spine oversubscription of 1.5:1 or better, with documented justification for the oversubscription and congestion mitigation mechanisms.
 3. **Non-Compliance:** Leaf-to-spine oversubscription exceeds 2:1 for performance-sensitive training pods, or vendor cannot demonstrate sustained collective throughput at 80% or greater GPU NIC line rate.

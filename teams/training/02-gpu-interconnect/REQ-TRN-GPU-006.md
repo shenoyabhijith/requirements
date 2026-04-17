@@ -30,6 +30,8 @@ Training collective operations transfer large gradient buffers and model paramet
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates GPU-Direct RDMA transfers between remote GPU memories with zero CPU involvement, achieving at least 95% of NIC line rate during sustained all-reduce operations.
 2. **Partial Compliance:** GPU-Direct RDMA is supported but sustained throughput during all-reduce is between 80% and 95% of NIC line rate, or specific PCIe topology constraints limit deployment flexibility.
 3. **Non-Compliance:** Backend NICs do not support GPU-Direct RDMA, or all inter-node GPU communication requires CPU-mediated memory copies.

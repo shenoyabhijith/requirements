@@ -29,6 +29,8 @@ Placing an inference service block into production before its supporting infrast
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that power, cooling, pathways, and observability for each new inference block are fully commissioned and verified before the block enters production, with documented evidence of load testing and monitoring validation.
 2. **Partial Compliance:** Vendor completes most infrastructure before production entry but one or more subsystems are commissioned concurrently with production use.
 3. **Non-Compliance:** Vendor places inference blocks into production before supporting infrastructure is fully commissioned.

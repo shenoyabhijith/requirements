@@ -30,6 +30,8 @@ Inferencing services must restore capacity as quickly as safely possible after a
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Each fire zone supports independent reset, re-energization, and post-event environmental monitoring; adjacent zone restoration is achievable within 15 minutes; affected zone restoration target of 4 hours is supported by the design; and environmental sensors confirm safe restart conditions.
 2. **Partial Compliance:** Zone-level reset exists but post-event environmental monitoring is not provided, or re-energization requires multi-zone coordination.
 3. **Non-Compliance:** Fire protection system requires facility-wide reset, or no post-event environmental monitoring capability exists.

@@ -31,6 +31,8 @@ Distributed training workloads at 20,000-GPU scale require high-throughput, low-
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates RoCEv2 transport operating at 400 Gbps or higher on all GPU compute node ports using UDP port 4791; traffic is routable across all fabric tiers; GRH is present on all RDMA packets; RDMA operations (read, write, send) complete successfully across Layer 3 boundaries.
 2. **Partial Compliance:** Vendor supports RoCEv2 on GPU compute node ports but at speeds below 400 Gbps, or RoCEv2 is limited to Layer 2 domains and cannot be routed across fabric tiers.
 3. **Non-Compliance:** Vendor does not support RoCEv2 on GPU compute node ports, or RDMA transport requires proprietary encapsulation incompatible with standard RoCEv2.

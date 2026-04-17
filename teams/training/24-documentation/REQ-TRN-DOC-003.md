@@ -29,6 +29,8 @@ As-built documents that do not match the installed state create dangerous assump
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Field verification of a random sample of at least 10% of documented items reveals zero discrepancies, or all discrepancies found are corrected before final acceptance.
 2. **Partial Compliance:** Field verification reveals discrepancies in fewer than 5% of sampled items, with a correction plan and timeline accepted by the owner.
 3. **Non-Compliance:** Field verification reveals discrepancies in 5% or more of sampled items, or no field verification process is provided.

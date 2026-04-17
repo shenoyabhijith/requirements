@@ -31,6 +31,8 @@ Undocumented or inconsistent sizing assumptions lead to either over-provisioning
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a sizing document with explicit values for peak load, diversity factors, reserve margin (minimum 10%), and growth margin (minimum 20%), with each assumption traceable to measured data or a published standard.
 2. **Partial Compliance:** Vendor provides sizing assumptions but one or more values lack traceability, or reserve or growth margins fall below the specified minimums.
 3. **Non-Compliance:** Vendor does not document sizing assumptions, or uses a single undifferentiated load estimate without diversity, reserve, or growth factors.

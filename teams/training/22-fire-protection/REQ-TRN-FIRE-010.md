@@ -30,6 +30,8 @@ Rapid alarm annunciation and clearly defined response procedures minimize the ti
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Alarm signals reach a continuously attended monitoring point within 60 seconds; automatic fire department notification occurs within 90 seconds; graphic annunciators are installed at emergency responder entry points; and documented operational procedures are current and reviewed annually.
 2. **Partial Compliance:** Alarm notification meets timing requirements but operational procedures are incomplete or not reviewed within the past year.
 3. **Non-Compliance:** No continuously attended monitoring, no automatic fire department notification, or no documented operational procedures exist.

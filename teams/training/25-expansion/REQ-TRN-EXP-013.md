@@ -28,6 +28,8 @@ Capacity assumptions that are implicit or undocumented lead to under-provisioned
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides documented capacity assumptions for all future phases covering all required parameters, with a defined review cadence and design reserves accommodating at least 20% above documented assumptions.
 2. **Partial Compliance:** Vendor documents capacity assumptions but omits one or more required parameters, or design reserves are below 20%.
 3. **Non-Compliance:** Vendor does not document capacity assumptions for future expansion phases.

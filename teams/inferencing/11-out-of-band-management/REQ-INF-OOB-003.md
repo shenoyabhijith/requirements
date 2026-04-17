@@ -30,6 +30,8 @@ Inferencing clusters must maintain always-on serving availability. When a node o
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides console servers at 48 ports per 1U or higher density, with serial access to 100% of network devices and GPU compute nodes at 115200 baud. SSH-based encrypted console access is available with session logging.
 2. **Partial Compliance:** Vendor provides console server coverage for network switches but not GPU compute nodes, or console server density is below 48 ports per 1U, or session logging is not available.

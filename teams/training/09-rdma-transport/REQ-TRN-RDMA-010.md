@@ -31,6 +31,8 @@ Distributed training collective operations transfer gradient data directly betwe
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates GPU-Direct RDMA transfers between NIC and GPU memory at 380 Gbps or higher effective throughput with zero CPU involvement during steady-state operation; NIC and GPU share a PCIe root complex; GPU memory regions are registered for RDMA; simultaneous transfers to multiple GPUs are demonstrated.
 2. **Partial Compliance:** Vendor supports GPU-Direct RDMA but effective throughput is below 380 Gbps, or CPU involvement is required for setup but not steady-state transfers, or simultaneous multi-GPU transfers are not supported.
 3. **Non-Compliance:** Vendor does not support GPU-Direct RDMA, or all RDMA transfers require intermediate host memory copies.

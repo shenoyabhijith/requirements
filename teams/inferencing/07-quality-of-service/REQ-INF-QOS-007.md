@@ -29,6 +29,8 @@ Background operations â€” batch scoring, model replication, dataset transfers â€
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Background traffic is capped at 20% of shared bandwidth when real-time inference is active; rate limiting is applied at leaf switch; background traffic is identified by DSCP.
 2. **Partial Compliance:** Background traffic is deprioritized but not rate-limited, or the cap exceeds 20% (up to 30%).
 3. **Non-Compliance:** No rate limiting or deprioritization of background traffic, or background traffic can monopolize shared links.

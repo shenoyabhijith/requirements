@@ -30,6 +30,8 @@ AI datacenter designs that size infrastructure only for GPU load underestimate t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a load schedule that explicitly enumerates power and heat rejection for all five system categories at per-rack and per-row granularity, with documented assumptions for each category.
 2. **Partial Compliance:** Vendor provides a load schedule that covers GPU and network loads but uses a single lump-sum estimate for remaining categories without per-rack granularity.
 3. **Non-Compliance:** Vendor provides only GPU compute load estimates without accounting for network, storage, management, or building system loads.

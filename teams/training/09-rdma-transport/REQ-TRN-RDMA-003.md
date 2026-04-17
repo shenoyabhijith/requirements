@@ -31,6 +31,8 @@ ECN thresholds configured in isolation or validated with single-flow tests may b
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor validates ECN thresholds under contention with at least 10% of fabric links congested and 8+ concurrent flows per link; congestion control responds within 1 millisecond of ECN feedback; aggregate throughput remains at or above 90% of baseline; PFC pause frames are not triggered by the contention scenario; per-queue and per-port ECN marking rates are documented.
 2. **Partial Compliance:** Vendor validates ECN behavior but with fewer contended links or flows than specified, or throughput drops below 90%, or PFC pauses are triggered during the test.
 3. **Non-Compliance:** Vendor does not validate ECN thresholds under contention, or ECN validation is performed with single-flow tests only.

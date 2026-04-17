@@ -30,6 +30,8 @@ Training clusters are organized into pods that share common power, cooling, and 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers turnover documentation covering 100% of pods with boundary definitions, dependency maps, and pod-organized commissioning records, before turnover.
 2. **Partial Compliance:** Vendor provides turnover documentation but does not organize it by pod, or omits dependency mapping or tested conditions.
 3. **Non-Compliance:** Vendor does not provide pod-level turnover documentation, or documentation is delivered after turnover without pod-level organization.

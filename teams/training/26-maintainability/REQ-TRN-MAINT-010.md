@@ -28,6 +28,8 @@ A 20,000-GPU AI datacenter must sustain high availability to meet workload deman
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design demonstrates that all planned maintenance activities can be completed without reducing facility availability below 99.99%, supported by maintenance schedule analysis and availability modeling.
 2. **Partial Compliance:** Most planned maintenance activities can be completed within the availability budget, but specific activities may cause temporary availability reduction below target with documented mitigation plans.
 3. **Non-Compliance:** Planned maintenance activities are not analyzed against the availability target, or maintenance routinely reduces availability below 99.99%.

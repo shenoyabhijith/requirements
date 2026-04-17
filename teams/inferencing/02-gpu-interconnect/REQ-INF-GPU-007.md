@@ -29,6 +29,8 @@ At 20,000 GPU scale, hardware failures occur approximately every 1-2 hours. With
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that a single switch or link failure in one rail or pod does not degrade GPU-to-GPU communication in other rails or pods, verified by injecting failures during sustained inferencing traffic and measuring zero impact on unaffected domains.
 2. **Partial Compliance:** Failure is mostly contained but brief transient disruption (less than 1 second) is observed in adjacent rails or pods during failover convergence.
 3. **Non-Compliance:** A switch or link failure in one rail or pod measurably degrades communication in other rails or pods, or PFC pause storms propagate beyond the failure domain.

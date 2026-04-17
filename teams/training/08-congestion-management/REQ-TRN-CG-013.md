@@ -29,6 +29,8 @@ Training workloads generate traffic with low entropy in packet headers — many 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor validates hash and path selection with at least 1,000 concurrent flows using representative training traffic; per-path throughput is measured; no path carries more than 150% of average load.
 2. **Partial Compliance:** Validation uses fewer than 1,000 flows or synthetic traffic rather than representative patterns, or path imbalance exceeds 150% but remains below 200%.
 3. **Non-Compliance:** Hash and path selection are not validated for training traffic patterns, or validation uses random traffic that does not represent collective operations.

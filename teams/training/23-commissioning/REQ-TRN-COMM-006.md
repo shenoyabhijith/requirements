@@ -29,6 +29,8 @@ Without defined acceptance criteria tied to design intent, commissioning becomes
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that acceptance testing compares measured results against documented design requirements and pre-approved criteria, with traceable pass/fail records.
 2. **Partial Compliance:** Vendor performs acceptance testing but does not tie results to documented design requirements, or criteria are defined after testing.
 3. **Non-Compliance:** Vendor does not define acceptance criteria in advance, or acceptance testing is informal with no documented comparison to design intent.

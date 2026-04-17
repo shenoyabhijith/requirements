@@ -29,6 +29,8 @@ A monitoring system that can be fully disabled by a single component failure pro
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that no single telemetry collector, network segment, or monitoring node failure eliminates observability for the entire environment, with maximum 25% coverage reduction from any single failure.
 2. **Partial Compliance:** Vendor provides some redundancy but a single failure could eliminate observability for more than 25% of the environment.
 3. **Non-Compliance:** Vendor monitoring architecture has single points of failure that could eliminate environment-wide observability.

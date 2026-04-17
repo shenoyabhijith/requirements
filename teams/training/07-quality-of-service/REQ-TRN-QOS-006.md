@@ -29,6 +29,8 @@ Without strict traffic isolation, a burst of lower-priority traffic — such as 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** RDMA throughput degrades by no more than 5% when lower-priority traffic is at full allocated bandwidth; buffer pools are isolated between RDMA and best-effort; PFC is enabled only on RDMA class; scheduling provides guaranteed minimum bandwidth for RDMA.
 2. **Partial Compliance:** RDMA throughput degradation exceeds 5% but remains below 10%, or buffer isolation is partial.
 3. **Non-Compliance:** Lower-priority traffic causes RDMA throughput degradation exceeding 10%, or buffer pools are fully shared between RDMA and best-effort traffic.

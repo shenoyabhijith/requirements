@@ -31,6 +31,8 @@ High-density GPU racks in training pods generate significant and variable heat l
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates rack-level temperature and power telemetry at the specified intervals with automated anomaly detection for hotspots and load imbalances, covering all measurement points.
 2. **Partial Compliance:** Vendor provides environmental or power telemetry but not both, or granularity is coarser than rack-level, or sensor intervals exceed specified thresholds.

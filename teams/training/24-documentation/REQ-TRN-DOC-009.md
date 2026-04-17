@@ -29,6 +29,8 @@ In a facility with 20,000 GPUs, a single infrastructure failure can cascade acro
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fault-domain maps, maintenance boundaries, and dependency diagrams are provided for 100% of critical infrastructure systems, and a timed demonstration confirms that blast radius identification can be completed within 5 minutes.
 2. **Partial Compliance:** Documentation covers at least 80% of critical infrastructure systems, or the 5-minute lookup target is achievable for most but not all systems.
 3. **Non-Compliance:** Fault-domain maps are missing for more than 20% of critical infrastructure systems, or no maintenance boundary definitions or dependency diagrams are provided.

@@ -29,6 +29,8 @@ Monitoring systems that share failure domains with the infrastructure they monit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates redundant network paths for monitoring traffic, UPS-backed power with at least 15 minutes runtime for monitoring infrastructure, and architectural separation from production failure domains.
 2. **Partial Compliance:** Vendor provides some resilience (e.g., redundant network or UPS) but not all three aspects, or monitoring shares failure domains with monitored systems.
 3. **Non-Compliance:** Vendor monitoring infrastructure has no redundancy, no power protection, or is fully co-dependent on the production environment it monitors.

@@ -30,6 +30,8 @@ Distributed training workloads rely on frequent collective operations such as al
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates an east-west cabling design where every GPU-to-GPU and leaf-to-spine link meets or exceeds 400 Gbps, all intra-pod links are within 100 meters, all inter-pod links are within 500 meters, and measured fiber-induced latency does not exceed 5 ns/m.
 2. **Partial Compliance:** Vendor meets bandwidth requirements but a subset of links exceeds the specified distance or latency limits, or requires signal regeneration within the stated reach.
 3. **Non-Compliance:** Vendor cannot demonstrate 400 Gbps per-link east-west capacity, or the cabling design introduces latency or distance constraints that require active signal regeneration within pod boundaries.

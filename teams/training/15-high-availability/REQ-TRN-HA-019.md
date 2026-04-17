@@ -30,6 +30,8 @@ Software version inconsistency across the fabric creates unpredictable behavior 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All devices of each role run the same validated NOS version; no more than 2 versions active during upgrades; each version validated pre-deployment; centralized version inventory maintained; rolling upgrades complete within 7 days.
 2. **Partial Compliance:** Most devices are consistent but some run a third version, or upgrade completion exceeds 7 days, or version inventory is not centralized.
 3. **Non-Compliance:** More than 2 NOS versions active outside upgrade windows, or versions are not tracked, or untested versions are deployed to production.

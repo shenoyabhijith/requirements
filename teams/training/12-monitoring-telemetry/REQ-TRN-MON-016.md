@@ -30,6 +30,8 @@ Raw alarms without escalation and workflow integration overwhelm operators and l
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates configurable alarm escalation with multiple severity levels, integration with incident management workflows, multi-channel notifications, acknowledgment tracking, and alarm suppression/grouping capabilities.
 2. **Partial Compliance:** Vendor provides basic alarming with escalation but lacks workflow integration, acknowledgment tracking, or alarm suppression capabilities.
 3. **Non-Compliance:** Vendor provides alarms with no escalation, no workflow integration, and no incident response support.

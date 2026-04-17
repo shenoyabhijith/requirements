@@ -30,6 +30,8 @@ Training fabrics at 20,000-GPU scale require thousands of parallel links between
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates pathway capacity for at least 4,000 parallel leaf-to-spine links with no segment exceeding 50% fill, and provides at least two physically diverse routes between each pair of interconnect distribution areas.
 2. **Partial Compliance:** Vendor supports 4,000 parallel links but select pathway segments are between 50% and 65% fill, or physical diversity is available for at least 80% of distribution area pairs.
 3. **Non-Compliance:** Vendor's pathway design cannot support 4,000 parallel links, any segment exceeds 65% fill, or no pathway diversity exists between distribution area pairs.

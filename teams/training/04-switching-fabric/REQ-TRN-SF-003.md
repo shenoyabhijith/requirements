@@ -30,6 +30,8 @@ Training collective operations generate synchronized incast where thousands of f
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates packet loss rate of 0.001% or less under 128:1 incast ratio with PFC and ECN enabled, sustained for at least 60 seconds using 9000-byte frames during simulated all-reduce traffic patterns.
 2. **Partial Compliance:** Packet loss rate is between 0.001% and 0.01% under the specified test conditions, or the fabric meets the loss target at 64:1 incast but not at 128:1.
 3. **Non-Compliance:** Packet loss rate exceeds 0.01% under 128:1 incast during all-reduce traffic, or the fabric cannot sustain lossless operation under collective-operation incast conditions.

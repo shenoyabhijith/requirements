@@ -29,6 +29,8 @@ A distributed training job that spans 1,000 or more GPU compute nodes relies on 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All four dependency categories are documented for training jobs spanning 1,000 or more GPU compute nodes, each dependency includes the maximum affected node count, and an update process is defined with a 10-business-day target.
 2. **Partial Compliance:** At least three of four dependency categories are documented, or the maximum affected node count is missing for some dependencies, with a completion plan within 30 days.
 3. **Non-Compliance:** Fewer than three dependency categories are documented, or no dependency documentation exists for large-scale training jobs.

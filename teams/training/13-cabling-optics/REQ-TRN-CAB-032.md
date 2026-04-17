@@ -30,6 +30,8 @@ Training jobs may run for hours or days and cannot tolerate unplanned link remov
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a phased expansion plan covering at least three growth milestones with pre-provisioned panel positions and pre-routed pathways, and demonstrates zero impact on live bandwidth during each expansion phase.
 2. **Partial Compliance:** Vendor supports expansion without rework for two of three phases, or pre-provisioned capacity covers at least 80% of expansion requirements with minor additions needed.
 3. **Non-Compliance:** Vendor's expansion plan requires disconnection or re-routing of active paths, or no pre-provisioned capacity exists for expansion phases.

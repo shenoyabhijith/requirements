@@ -29,6 +29,8 @@ Inference workloads are latency-sensitive because each user-facing request trave
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates P99 leaf-to-leaf latency of 10 microseconds or less under steady-state load at 80% fabric utilization across all specified traffic patterns.
 2. **Partial Compliance:** Vendor achieves P99 latency between 10 and 15 microseconds, or meets the threshold for some but not all traffic patterns.
 3. **Non-Compliance:** Vendor cannot demonstrate P99 leaf-to-leaf latency below 15 microseconds, or latency is unpredictable with high variance under load.

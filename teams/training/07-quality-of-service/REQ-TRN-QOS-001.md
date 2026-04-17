@@ -31,6 +31,8 @@ Distributed training workloads generate concurrent traffic types that have funda
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates a documented DSCP-to-traffic-class mapping covering all four required classes, with configuration evidence (running config or policy snapshots) showing identical mapping applied on every ToR, leaf, and spine switch in the backend fabric. Traffic captures or switch counters confirm correct per-class queue assignment under test load.
 2. **Partial Compliance:** Vendor supports four traffic classes but applies the mapping inconsistently (e.g., missing on spine switches), uses overlapping DSCP values for RDMA and storage, or cannot demonstrate end-to-end DSCP preservation through the full switch path.

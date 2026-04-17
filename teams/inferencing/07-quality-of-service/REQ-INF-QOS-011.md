@@ -32,6 +32,8 @@ Without per-class monitoring, operators cannot determine whether a latency spike
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Per-class queue, throughput, drop, and latency metrics exported at 5-second intervals on 100% of inference-path switches; 24-hour retention; per-class threshold alerting supported.
 2. **Partial Compliance:** Per-class metrics available but export interval exceeds 5 seconds, or coverage is less than 100%, or alerting is not per-class.
 3. **Non-Compliance:** Only aggregate port-level metrics available, or no per-class monitoring exists for inference traffic.

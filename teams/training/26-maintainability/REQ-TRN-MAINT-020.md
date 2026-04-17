@@ -28,6 +28,8 @@ Distributed training jobs consume thousands of GPU-hours per run. Interrupting a
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Maintenance procedures include GPU-hour impact estimates for each activity, maintenance scheduling optimizes for minimum aggregate GPU-hour loss, and planned maintenance does not exceed 0.1% of monthly GPU-hours.
 2. **Partial Compliance:** GPU-hour impact is estimated for most activities but scheduling optimization is informal or planned maintenance loss slightly exceeds 0.1%.
 3. **Non-Compliance:** Maintenance procedures do not estimate GPU-hour impact, or planned maintenance is scheduled without regard to training job costs.

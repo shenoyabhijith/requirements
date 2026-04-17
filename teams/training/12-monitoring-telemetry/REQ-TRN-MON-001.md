@@ -28,6 +28,8 @@ AI training workloads depend on the coordinated operation of electrical distribu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a monitoring and telemetry architecture that covers all five infrastructure domains (electrical, mechanical, environmental, network, compute) with data flowing into a unified or federated observability platform.
 2. **Partial Compliance:** Vendor covers some but not all infrastructure domains, or domains are monitored in isolated silos without cross-domain visibility.
 3. **Non-Compliance:** Vendor omits one or more critical infrastructure domains from the monitoring design or provides no monitoring architecture.

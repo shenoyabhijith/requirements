@@ -29,6 +29,8 @@ QoS behavior under light load tells you nothing about how queues, scheduling, an
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QoS is tested at 50% and 100% of aggregate throughput with representative traffic mix; per-queue measurements confirm each class receives throughput within 10% of allocation; RDMA class has zero loss; PFC and ECN behavior is documented.
 2. **Partial Compliance:** Testing is performed at one load level only, or traffic mix is not representative, or per-queue measurements are incomplete.
 3. **Non-Compliance:** QoS mechanisms are not tested under load, or testing uses only single-class traffic without a representative mix.

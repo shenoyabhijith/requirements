@@ -30,6 +30,8 @@ Training workloads tolerate brief forwarding disruptions because collective oper
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Convergence disruption within 200 milliseconds; P99 latency within 5x baseline; request drops below 0.1%; BFD at 150 ms detection; PIC failover at 50 ms.
 2. **Partial Compliance:** Disruption is 200-500 milliseconds, or P99 exceeds 5x but remains below 10x, or request drops between 0.1% and 1%.
 3. **Non-Compliance:** Convergence disruption exceeds 500 milliseconds, or request drops exceed 1%, or P99 latency is unbounded during convergence.

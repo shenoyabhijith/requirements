@@ -30,6 +30,8 @@ Inference services are latency-sensitive and user-facing, making rapid detection
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates alarm delivery within 30 seconds, 100% observability coverage, successful fault isolation in all scenarios, and recovery within documented RTOs.
 2. **Partial Compliance:** Vendor validates some capabilities but does not achieve 100% coverage, or alarm latency exceeds 30 seconds, or restoration exceeds documented RTOs.
 3. **Non-Compliance:** Vendor does not validate alarm routing, observability, fault isolation, or restoration procedures during commissioning.

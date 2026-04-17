@@ -29,6 +29,8 @@ The inference serving path spans multiple layers — client traffic enters throu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No single point of failure exists across compute, network, and load-balancing layers; each model is served by at least 2 compute nodes; at least 2 independent network paths exist; load balancers are redundant with sub-1-second failover.
 2. **Partial Compliance:** Redundancy exists in most layers but one layer has a single point of failure, or load balancer failover exceeds 1 second.
 3. **Non-Compliance:** Single points of failure exist in multiple layers, or inference traffic relies on a single non-redundant path.

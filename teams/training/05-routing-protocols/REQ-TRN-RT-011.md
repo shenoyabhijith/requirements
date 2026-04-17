@@ -29,6 +29,8 @@ A hierarchical address plan is only effective if the routing layer enforces it. 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates prefix filters on 100% of BGP sessions at each fabric tier boundary; filters accept only prefixes consistent with the documented address hierarchy; unexpected or more-specific routes are rejected within 1 second; filter policy is derived from or validated against the IP addressing plan.
 2. **Partial Compliance:** Vendor applies prefix filters at some tier boundaries but not all, or filters are statically defined without alignment to the documented address hierarchy.
 3. **Non-Compliance:** Vendor does not implement prefix filters at fabric tier boundaries, or BGP sessions accept arbitrary prefix advertisements without restriction.

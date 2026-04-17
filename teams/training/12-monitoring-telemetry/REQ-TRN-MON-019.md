@@ -31,6 +31,8 @@ Different teams require different views of the same underlying telemetry data. O
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates distinct dashboard views for operations, engineering, and capacity planning teams, with customizable layouts, role-based access control, and appropriate data granularity for each audience.
 2. **Partial Compliance:** Vendor provides dashboards but without role-based differentiation or customization, or covers some but not all three team perspectives.
 3. **Non-Compliance:** Vendor provides a single undifferentiated dashboard or no dashboard capability.

@@ -30,6 +30,8 @@ Expansion areas in a GPU datacenter transition through multiple phases: empty sh
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Expansion areas have pre-installed detection and alarm before construction begins; full suppression and life safety systems are commissioned before occupancy or energization; fire-rated separation is maintained during construction; and expansion area alarms are monitored centrally.
 2. **Partial Compliance:** Detection is installed in expansion areas but suppression commissioning occurs after initial equipment energization, or fire-rated separation is less than 2 hours.
 3. **Non-Compliance:** Expansion areas lack detection during construction, or suppression and life safety systems are not commissioned before occupancy.

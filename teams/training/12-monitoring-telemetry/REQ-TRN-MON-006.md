@@ -31,6 +31,8 @@ Each metric category protects against a distinct failure mode that can disrupt t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates monitoring coverage across all six metric categories with specific metrics captured in each category as listed in technical parameters.
 2. **Partial Compliance:** Vendor captures some but not all six metric categories, or provides only basic metrics within covered categories.
 3. **Non-Compliance:** Vendor omits two or more metric categories or provides no structured metric collection.

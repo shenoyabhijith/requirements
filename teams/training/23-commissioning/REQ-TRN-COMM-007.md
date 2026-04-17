@@ -30,6 +30,8 @@ Each type of testing validates a different aspect of system readiness. Functiona
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates commissioning procedures that include all five testing categories for every critical subsystem, with documented results for each.
 2. **Partial Compliance:** Vendor includes some testing categories but omits one or more (e.g., no alarm testing or no documentation review).
 3. **Non-Compliance:** Vendor limits commissioning to functional testing only, or does not define distinct testing categories.

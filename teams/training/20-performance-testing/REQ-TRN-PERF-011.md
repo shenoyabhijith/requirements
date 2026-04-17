@@ -30,6 +30,8 @@ Without a formal test plan agreed upon before testing starts, acceptance becomes
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers a formal test plan containing all required contents; each test case is linked to RFP requirements by REQ-ID; written approval is obtained from both parties at least 10 business days before testing begins; a change-control process is defined.
 2. **Partial Compliance:** Vendor delivers a test plan but it is missing traceability to REQ-IDs, or approval is obtained fewer than 10 business days before testing, or change control is not defined.
 3. **Non-Compliance:** No formal test plan is produced before acceptance testing, or testing begins without documented approval from the customer.

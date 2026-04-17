@@ -30,6 +30,8 @@ Training jobs may run across thousands of GPUs for days or weeks. A fire event t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire zones limit exposure to no more than 1 pod or 512 GPUs; 2-hour fire-rated separations are provided between zones; shared infrastructure crossings are sealed and isolatable; smoke dampers are installed at all HVAC penetrations; and zone pressure management is addressed.
 2. **Partial Compliance:** Fire zones exist but encompass more than 512 GPUs, or shared infrastructure crossings lack automatic isolation.
 3. **Non-Compliance:** No fire zoning aligned with training pod boundaries, or no fire-rated separations between training areas.

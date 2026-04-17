@@ -28,6 +28,8 @@ A 20,000-GPU AI datacenter operates under continuous workload pressure from both
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Facility design demonstrates that any single critical system can be maintained within 4 hours without shutting down unrelated systems, and safety procedures are documented for all maintenance scenarios.
 2. **Partial Compliance:** Facility supports maintainability for most critical systems but requires extended windows or partial shutdowns for one or more systems.
 3. **Non-Compliance:** Facility design requires full shutdown for routine maintenance of any critical system, or lacks documented safety procedures.

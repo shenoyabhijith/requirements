@@ -30,6 +30,8 @@ Distributed training collective operations such as all-reduce are latency-sensit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 99th-percentile leaf-to-leaf latency at or below 5 microseconds under 80% fabric load using traffic patterns representative of distributed training and storage I/O.
 2. **Partial Compliance:** Vendor achieves 5-microsecond latency at the 95th percentile but exceeds 5 microseconds at the 99th percentile, with a documented mitigation plan.
 3. **Non-Compliance:** Vendor cannot demonstrate leaf-to-leaf latency below 5 microseconds at 80% load at any measured percentile, or does not provide latency test results under load.

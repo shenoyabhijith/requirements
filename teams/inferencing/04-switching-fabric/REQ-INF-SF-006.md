@@ -30,6 +30,8 @@ Per-port line rate must match or exceed per-GPU NIC bandwidth to prevent the swi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates all fabric data-plane ports operating at 400 Gbps or above line rate with sustained forwarding at line rate, and provides a documented path to 800 Gbps per port.
 2. **Partial Compliance:** All ports operate at 400 Gbps line rate but the vendor cannot demonstrate a path to 800 Gbps within the platform lifecycle.
 3. **Non-Compliance:** Any fabric data-plane port operates below 400 Gbps line rate.

@@ -30,6 +30,8 @@ Training clusters run long-duration jobs where an unauthorized or erroneous conf
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates TACACS+ with TLS 1.3 on all network switches, per-command authorization with role-based tiers, and audit logs capturing username, timestamp, source IP, and full command text for every administrative action. Redundant TACACS+ servers are deployed.
 2. **Partial Compliance:** Vendor supports TACACS+ but without TLS 1.3 transport, or per-command authorization is unavailable, or audit logging omits command text or operator identity.

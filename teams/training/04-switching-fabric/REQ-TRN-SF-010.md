@@ -30,6 +30,8 @@ The transition from 800 Gbps to 1.6 Tbps per port is expected by 2026-2027, driv
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a fabric design that can accommodate 1.6 Tbps per-port switches through in-place upgrade or switch-for-switch replacement without changing the cabling plant or fabric topology, with a documented timeline for 1.6 Tbps switch availability.
 2. **Partial Compliance:** Vendor provides a roadmap for 1.6 Tbps support but the upgrade requires partial cabling or topology changes, or the timeline extends beyond 2027.
 3. **Non-Compliance:** Fabric design has no accommodation for 1.6 Tbps per-port operation, or an upgrade to 1.6 Tbps would require a full fabric redesign.

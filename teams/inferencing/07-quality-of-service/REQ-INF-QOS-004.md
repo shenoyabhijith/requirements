@@ -29,6 +29,8 @@ Lower-priority traffic — batch inference, storage I/O, telemetry export, model
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Real-time inference P99 latency meets design targets with lower-priority traffic at 100% allocation; buffer isolation is implemented; priority scheduling provides bandwidth guarantee; PFC scope is limited to RDMA.
 2. **Partial Compliance:** Latency protection exists but P99 degrades slightly (within 20%) when lower-priority traffic is at capacity, or buffer isolation is partial.
 3. **Non-Compliance:** Lower-priority traffic causes inference latency to exceed design targets, or no QoS-based latency protection exists.

@@ -30,6 +30,8 @@ Large-scale GPU deployments grow incrementally as workload demand increases. A s
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a structured cabling design with documented capacity for 20,000 GPUs at initial deployment and verified pathway, fiber count, and patch panel capacity to support 30,000 GPUs without backbone redesign or re-pull.
 2. **Partial Compliance:** Vendor supports 20,000 GPUs but expansion to 30,000 GPUs requires partial backbone modifications or pathway additions in select areas.
 3. **Non-Compliance:** Vendor's cabling design supports only the initial 20,000-GPU deployment with no documented expansion capacity, or expansion requires wholesale infrastructure replacement.

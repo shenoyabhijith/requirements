@@ -30,6 +30,8 @@ In a GPU compute environment with thousands of backend nodes, hardware failures,
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates health monitoring at Layer 3, Layer 4, and Layer 7 with configurable intervals down to 1 second; failed nodes are removed from the active pool within 3 seconds; degraded nodes are detected based on response-time or error-rate thresholds; nodes are automatically restored after passing consecutive health checks.
 2. **Partial Compliance:** Vendor supports health monitoring but only at one or two layers, or removal time exceeds 3 seconds, or degraded-node detection is not supported.
 3. **Non-Compliance:** Vendor does not support automated health monitoring, or failed nodes remain in the active pool until manually removed.

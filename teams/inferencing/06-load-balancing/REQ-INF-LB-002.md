@@ -30,6 +30,8 @@ Inference environments frequently run multiple versions of a model simultaneousl
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates content-based routing using URL path and HTTP header matching with at least 500 concurrent routing rules, rule updates applied within 10 seconds, and support for HTTP/1.1 and HTTP/2.
 2. **Partial Compliance:** Vendor supports content-based routing but is limited to URL path matching only (no header-based routing), or supports fewer than 500 concurrent routing rules, or rule updates require connection draining exceeding 10 seconds.
 3. **Non-Compliance:** Vendor does not support content-based routing; all requests to a single virtual IP are distributed without regard to URL path or HTTP headers.

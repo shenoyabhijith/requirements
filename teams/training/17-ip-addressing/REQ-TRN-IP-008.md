@@ -31,6 +31,8 @@ A 20,000 to 30,000 GPU training fabric uses a mix of protocols and services with
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented per-segment address family policy covering all network segments (backend, storage, management, external, fabric underlay); dual-stack segments demonstrate independent forwarding for both IPv4 and IPv6; all fabric underlay links support BGP unnumbered with IPv6 link-local peering per RFC 8950; interoperability is validated across at least two network operating system implementations.
 2. **Partial Compliance:** Vendor supports dual-stack on most segments but does not document the address family policy for all segments, or BGP unnumbered is supported on a subset of fabric links or within a single NOS implementation only.
 3. **Non-Compliance:** Vendor does not define a per-segment address family policy, the infrastructure cannot support dual-stack where required, or IPv6 link-local peering is not supported on fabric underlay links.

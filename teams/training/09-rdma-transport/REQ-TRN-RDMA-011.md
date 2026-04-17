@@ -32,6 +32,8 @@ Without end-to-end congestion control, RoCEv2 traffic relies entirely on PFC pau
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates DCQCN or equivalent hardware-based congestion control on all GPU compute node NICs; alpha, rate increase, and rate decrease parameters are independently configurable; CNPs are generated within 10 microseconds of ECN-marked packet receipt; per-flow rate control operates independently per queue pair; congestion control reacts to ECN marks in sub-microsecond time.
 2. **Partial Compliance:** Vendor supports congestion control but with limited parameter configurability, or CNP generation exceeds 10 microseconds, or congestion control is implemented in software rather than NIC hardware.
 3. **Non-Compliance:** Vendor does not implement end-host congestion control for RDMA flows, or relies solely on PFC for lossless transport without rate-based congestion management.

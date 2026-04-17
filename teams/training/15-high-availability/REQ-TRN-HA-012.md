@@ -29,6 +29,8 @@ Management systems provide the operational visibility and control needed to dete
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Management platforms, telemetry collectors, and orchestration services are deployed redundantly; failover completes within 60 seconds with no telemetry data loss; loss of any single management component does not impair operational visibility.
 2. **Partial Compliance:** Management platforms are redundant but telemetry or orchestration services are single-instance, or failover exceeds 60 seconds.
 3. **Non-Compliance:** Critical management, telemetry, or orchestration systems are deployed as single instances with no redundancy.

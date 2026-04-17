@@ -28,6 +28,8 @@ Training infrastructure involves complex interdependencies among compute, networ
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Serviceability records include dependencies, isolation points, and restoration procedures for every serviceable component, are updated within 7 days of changes, and are electronically accessible within 2 minutes from any operations workstation.
 2. **Partial Compliance:** Records exist for most components but have content gaps, update delays exceeding 7 days, or limited electronic accessibility.
 3. **Non-Compliance:** Serviceability records are incomplete, not maintained, or not electronically accessible.

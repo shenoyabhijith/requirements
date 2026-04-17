@@ -30,6 +30,8 @@ At 20,000-GPU scale, the network must support ongoing hardware lifecycle activit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates graceful switch shutdown and traffic drain procedures that limit bandwidth reduction to 1/N, reconverge within 1 second, and support hot-swap optic replacement without switch reboot.
 2. **Partial Compliance:** Vendor supports graceful maintenance but reconvergence exceeds 1 second (up to 3 seconds), or optic replacement requires a brief port-level reset.
 3. **Non-Compliance:** Vendor does not support graceful shutdown or traffic drain, or maintenance events cause uncontrolled traffic loss exceeding 1/N of fabric bandwidth.

@@ -30,6 +30,8 @@ Inferencing clusters serve multiple tenants whose traffic traverses shared fabri
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates DPU or SmartNIC-enforced L3/L4 microsegmentation at 400 Gbps line rate with zero host CPU utilization for policy enforcement, supporting at least 1,000 active rules per node.
 2. **Partial Compliance:** Vendor provides microsegmentation at the ToR switch level rather than the DPU, or filtering throughput falls below 400 Gbps, or host CPU is partially consumed for policy enforcement.

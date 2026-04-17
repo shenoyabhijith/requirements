@@ -30,6 +30,8 @@ Training clusters frequently scale up as new GPU compute nodes and racks are add
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor address plan allocates a supernet with at least 50% unused capacity beyond the initial 20,000-GPU deployment; reserved blocks are pre-assigned to specific growth zones (pods, racks) and the plan demonstrates scaling to 30,000 GPUs with zero renumbering of existing addresses.
 2. **Partial Compliance:** Vendor reserves growth capacity but less than 50%, or reserved space is not pre-mapped to specific expansion zones, or minor renumbering is required for some segments during expansion.
 3. **Non-Compliance:** Vendor address plan is sized only for the initial deployment, or scaling to 30,000 GPUs requires renumbering existing allocations.

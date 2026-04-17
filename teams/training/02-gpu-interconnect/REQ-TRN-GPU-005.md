@@ -29,6 +29,8 @@ At 20,000 GPU scale, flat ring all-reduce latency scales linearly with GPU count
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates hierarchical collective operation support with measurable inter-node traffic reduction of at least 50% compared to flat all-reduce, with NVLink-local aggregation completing before inter-node transfers begin.
 2. **Partial Compliance:** Hierarchical collectives are supported for some but not all collective operations (e.g., all-reduce but not reduce-scatter), or traffic reduction is between 30% and 50%.
 3. **Non-Compliance:** Network design does not support hierarchical collective algorithms, or all collective operations use flat algorithms that traverse the inter-node network without intra-node aggregation.

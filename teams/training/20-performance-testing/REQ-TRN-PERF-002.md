@@ -30,6 +30,8 @@ Job completion time is the ultimate acceptance metric for a training fabric — 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides MLPerf Training benchmark results at full cluster scale demonstrating network overhead ≤ 15% of compute-only JCT, with methodology, baseline derivation, and raw timing data documented.
 2. **Partial Compliance:** Vendor demonstrates ≤ 15% network overhead at reduced scale (e.g., single pod or half cluster) but cannot provide full-cluster results; or achieves ≤ 20% overhead at full scale.

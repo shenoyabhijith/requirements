@@ -31,6 +31,8 @@ GPU compute nodes and network switches are rated for specific environmental enve
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates through thermal modeling and sensor placement plan that all rack inlet locations remain within ASHRAE A1 recommended envelope under normal, single-failure, and economy-mode conditions, with corrective action initiating within 5 minutes of any excursion.
 2. **Partial Compliance:** Vendor meets the envelope under normal operation but cannot demonstrate compliance under single-failure or economy-mode conditions, or temperature sensor granularity is insufficient.
 3. **Non-Compliance:** Vendor cannot demonstrate compliance with ASHRAE A1 recommended envelope at all rack inlet locations, or no environmental monitoring plan is provided.

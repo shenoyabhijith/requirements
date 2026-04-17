@@ -28,6 +28,8 @@ AI training facilities are organized in physical hierarchies from site down to i
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates monitoring views at all seven hierarchy levels (site, building, hall, pod, row, rack, device) with roll-up aggregation and drill-down navigation.
 2. **Partial Compliance:** Vendor provides monitoring at some but not all hierarchy levels, or lacks roll-up and drill-down capabilities.
 3. **Non-Compliance:** Vendor provides only flat device-level monitoring with no hierarchical organization.

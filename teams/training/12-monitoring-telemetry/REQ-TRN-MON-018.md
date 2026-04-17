@@ -29,6 +29,8 @@ Undocumented telemetry points become orphaned over time, leading to unknown sens
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers as-built drawings showing all telemetry point locations, a complete points schedule, and commissioning records for every installed sensor, with a documented process for updates within 30 days of changes.
 2. **Partial Compliance:** Vendor provides as-built documentation for some but not all telemetry points, or lacks a formal update process.
 3. **Non-Compliance:** Vendor does not provide as-built documentation for telemetry points, or documentation is significantly incomplete.

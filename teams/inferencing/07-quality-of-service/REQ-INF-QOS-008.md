@@ -29,6 +29,8 @@ The inference traffic path spans multiple device types — external gateways, lo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** DSCP-to-queue mappings are identical on 100% of inference path devices; gateways and service mesh preserve or translate DSCP with documentation; automated verification confirms consistency.
 2. **Partial Compliance:** Policies are standardized on network devices but gateways or service mesh are not verified, or verification is manual.
 3. **Non-Compliance:** QoS policies differ across device types in the inference path, or no standardization effort exists.

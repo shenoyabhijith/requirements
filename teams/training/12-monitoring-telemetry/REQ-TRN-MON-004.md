@@ -29,6 +29,8 @@ Distributed AI training jobs span thousands of GPUs and depend on every layer of
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that all critical infrastructure systems report health, status, alarms, and performance metrics to a centralized or integrated observability platform using standard protocols.
 2. **Partial Compliance:** Vendor centralizes reporting for some infrastructure systems but leaves others accessible only through standalone management interfaces.
 3. **Non-Compliance:** Vendor relies on per-device or per-system management consoles with no centralized reporting capability.

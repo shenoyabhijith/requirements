@@ -30,6 +30,8 @@ Training clusters require bulk commissioning of hundreds or thousands of nodes d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates zero-touch provisioning of GPU compute nodes and network switches via iPXE or UEFI HTTP Boot over HTTPS on the OOB network, with each node reaching operational state within 15 minutes of power-on and no manual per-device configuration.
 2. **Partial Compliance:** Vendor supports ZTP but commissioning exceeds 15 minutes per node, or uses TFTP instead of HTTPS, or requires manual DHCP reservations per device.

@@ -29,6 +29,8 @@ Inference P99 latency is dominated by tail behavior — the worst 1% of requests
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Per-hop queuing latency is within 50 microseconds for real-time inference under normal conditions; jitter is within 20 microseconds; ECN or AQM prevents queue buildup; per-hop latency is measurable.
 2. **Partial Compliance:** Per-hop latency is between 50 and 100 microseconds, or jitter exceeds 20 microseconds, or per-hop measurement is not available.
 3. **Non-Compliance:** Per-hop queuing latency is uncontrolled or unmeasured, or exceeds 100 microseconds during normal operation.

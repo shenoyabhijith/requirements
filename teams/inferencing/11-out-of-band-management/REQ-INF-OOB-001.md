@@ -29,6 +29,8 @@ Inferencing clusters require always-on management access to maintain serving ava
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor design shows physically separate management NICs, management switches, and management cabling with no shared infrastructure. Management network remains fully operational when the data-plane fabric is entirely down.
 2. **Partial Compliance:** Vendor provides dedicated management NICs but shares some switching infrastructure (e.g., management VLAN on data-plane ToR switches), or management access depends on data-plane links for some nodes.

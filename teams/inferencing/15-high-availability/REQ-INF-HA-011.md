@@ -29,6 +29,8 @@ A 99.99% availability target allows approximately 52 minutes of unplanned downti
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Total detection-to-redistribution time is within 5 seconds for all failure types; BFD detects network failures at 150 ms; load balancer removes failed backends within 3 seconds; cumulative failure response supports 99.99% availability.
 2. **Partial Compliance:** Total response time is 5-15 seconds, or availability target is 99.9% rather than 99.99%.
 3. **Non-Compliance:** Failure detection or redistribution exceeds 15 seconds, or no defined availability target exists.

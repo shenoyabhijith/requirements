@@ -29,6 +29,8 @@ Training workloads at scale produce all-to-all and many-to-many traffic patterns
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates less than 5% throughput degradation during sustained all-to-all and collective communication patterns across the full training pod, with no persistent congestion hotspots at the spine tier.
 2. **Partial Compliance:** Vendor achieves less than 10% throughput degradation under collective patterns, or demonstrates congestion control mechanisms that mitigate hotspots within 100 milliseconds.
 3. **Non-Compliance:** Sustained throughput degradation exceeds 10% during collective communication patterns, or persistent congestion hotspots form at specific spine paths.

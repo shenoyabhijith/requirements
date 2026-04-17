@@ -30,6 +30,8 @@ Inference environments integrate multiple functional tiers beyond GPU compute, i
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides dedicated patch panel sections for all four functional tiers, uses TIA-606-compliant labeling with tier-specific namespaces, routes all cross-tier connections through designated cross-connect fields, and meets 400 Gbps per link for data tiers.
 2. **Partial Compliance:** Vendor provides dedicated sections for three of four tiers, or cross-tier connections partially bypass cross-connect fields in select areas.
 3. **Non-Compliance:** Vendor does not separate functional tiers in patch fields, lacks tier-specific labeling, or does not provide designated cross-connect fields.

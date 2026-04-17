@@ -30,6 +30,8 @@ Inference environments serve multiple client-facing services from distinct GPU p
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates physically independent pathways per service zone, no single pathway failure affects more than one zone, and cross-zone fiber sharing does not exceed 25% per zone.
 2. **Partial Compliance:** Vendor provides pathway segmentation for at least 80% of service zones, or cross-zone sharing is between 25% and 35% for select zones.
 3. **Non-Compliance:** Vendor does not segment pathways by service zone, a single pathway failure can affect more than one zone, or cross-zone sharing exceeds 35%.

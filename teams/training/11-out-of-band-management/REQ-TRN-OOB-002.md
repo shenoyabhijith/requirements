@@ -30,6 +30,8 @@ Training clusters at 20,000-node scale generate continuous BMC telemetry and req
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates Redfish DSP0266 v1.20+ on all GPU compute node BMCs, with SSE event subscriptions replacing IPMI polling for routine telemetry. SimpleUpdate, power control, and sensor telemetry all functional over HTTPS.
 2. **Partial Compliance:** Vendor supports Redfish but at a version earlier than 1.20, or requires IPMI polling for some routine operations, or SSE eventing is not available on all BMCs.

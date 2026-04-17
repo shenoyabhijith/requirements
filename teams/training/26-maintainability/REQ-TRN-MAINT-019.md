@@ -28,6 +28,8 @@ Distributed training jobs checkpoint and stall when critical components fail. Ev
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design and documentation support fault identification within 15 minutes and component replacement within 60 minutes for all critical path components, demonstrated during commissioning with timed test scenarios.
 2. **Partial Compliance:** Most critical path components meet the time targets but specific components exceed 15-minute identification or 60-minute replacement thresholds.
 3. **Non-Compliance:** Fault identification or component replacement routinely exceeds the specified time thresholds, or documentation is insufficient to support rapid identification.

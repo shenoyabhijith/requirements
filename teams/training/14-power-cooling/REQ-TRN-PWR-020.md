@@ -33,6 +33,8 @@ As-built documentation is essential for safe operation, troubleshooting, and fut
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers all five document types (one-line diagrams, cooling flow diagrams, equipment schedules, load schedules, fault-domain maps) in both native-editable and PDF formats within 30 days of each phase's commissioning completion, accurately reflecting the installed configuration.
 2. **Partial Compliance:** Vendor delivers most document types but one or more are missing, delivery exceeds 30 days, or documents are provided only in PDF without native-editable format.
 3. **Non-Compliance:** Vendor does not deliver as-built documentation, or documentation does not reflect the actual installed configuration.

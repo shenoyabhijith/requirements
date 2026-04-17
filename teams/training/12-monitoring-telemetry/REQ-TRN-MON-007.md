@@ -28,6 +28,8 @@ AI datacenter facilities are typically deployed in phases, with new capacity blo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a monitoring architecture that supports non-disruptive expansion, with monitoring extended into new capacity blocks during construction and validated before workload placement, with no impact to existing monitoring.
 2. **Partial Compliance:** Vendor can extend monitoring into new blocks but requires brief monitoring outages or reduced coverage in existing blocks during expansion.
 3. **Non-Compliance:** Vendor monitoring architecture requires system-wide outages or reconfiguration to accommodate new capacity blocks.

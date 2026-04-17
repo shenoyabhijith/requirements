@@ -29,6 +29,8 @@ Training traffic is predominantly east-west — GPU-to-GPU flows across the leaf
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates P99 east-west latency not exceeding 2x unloaded baseline and throughput degradation not exceeding 10% under peak conditions including synchronized AllReduce, concurrent checkpoints, and job transitions.
 2. **Partial Compliance:** P99 latency exceeds 2x but remains below 5x baseline, or throughput degrades between 10% and 20% during peak.
 3. **Non-Compliance:** P99 latency exceeds 5x baseline during peak, or throughput degrades more than 20%, or performance is not measured under peak conditions.

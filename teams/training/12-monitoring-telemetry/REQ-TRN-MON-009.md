@@ -30,6 +30,8 @@ Accurate timestamps are essential for correlating events across infrastructure d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates NTP- or PTP-synchronized timestamps on all critical alarms, a minimum 1-year retention policy, and tamper-evident audit trail with access controls.
 2. **Partial Compliance:** Vendor provides time-stamped alarms but retention is less than 1 year, or audit trail lacks tamper-evidence or access controls.
 3. **Non-Compliance:** Vendor alarms lack synchronized timestamps, retention is not defined, or alarm records are not auditable.

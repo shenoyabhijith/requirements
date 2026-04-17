@@ -29,6 +29,8 @@ Training collective operations produce bursty, synchronized traffic that far exc
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides spine tier capacity that equals or exceeds 120% of measured peak east-west traffic demand, validated through traffic profiling under representative training workloads.
 2. **Partial Compliance:** Vendor provides spine tier capacity with 10% to 19% headroom above measured peak, with a documented plan for incremental spine capacity additions.
 3. **Non-Compliance:** Spine tier capacity is sized to average utilization only, or headroom above measured peak is less than 10%.

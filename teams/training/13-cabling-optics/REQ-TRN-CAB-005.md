@@ -30,6 +30,8 @@ Undersized cable pathways become bottlenecks during expansion, forcing costly pa
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor's pathway design is documented for the 30,000-GPU buildout, pathway fill does not exceed 50% at the 20,000-GPU stage and 80% at full buildout, and patch room space is pre-allocated for the full target.
 2. **Partial Compliance:** Pathways are sized for 30,000 GPUs but fill ratios exceed 50% at the 20,000-GPU stage, or patch room space requires minor additions for full buildout.
 3. **Non-Compliance:** Pathways are sized only for the initial 20,000-GPU deployment, or fill ratios exceed 80% at the initial stage.

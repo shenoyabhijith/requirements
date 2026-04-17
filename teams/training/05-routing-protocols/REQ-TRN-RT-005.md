@@ -30,6 +30,8 @@ AI training workloads grow rapidly as models increase in parameter count and org
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates a routing design that scales from 30,000 to 60,000 GPU compute nodes by adding switches or pods, with no changes to ASN assignment, routing policy, or BGP peering configuration on existing devices. ASN space accommodates the full target.
 2. **Partial Compliance:** Vendor scales to 60,000 GPU compute nodes but requires minor configuration changes on existing devices such as adding new BGP peer statements, without modifying ASN assignments or routing policy.

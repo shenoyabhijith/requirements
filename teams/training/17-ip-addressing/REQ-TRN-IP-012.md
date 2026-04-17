@@ -31,6 +31,8 @@ At 20,000-GPU scale, the fabric contains thousands of switches, each with a mana
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Redundant DHCP with static reservations for all devices; forward and reverse DNS for 100% of devices; documented naming convention; records updated within 24 hours of changes.
 2. **Partial Compliance:** DHCP is deployed but without static reservations, or DNS covers less than 100% of devices, or naming convention is not documented.
 3. **Non-Compliance:** Management IPs are manually assigned without DHCP, or no DNS records exist for network devices.

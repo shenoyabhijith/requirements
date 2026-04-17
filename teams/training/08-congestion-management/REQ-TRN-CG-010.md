@@ -29,6 +29,8 @@ ECN thresholds, PFC headroom, DCQCN rate parameters, and buffer allocations inte
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor validates congestion parameters end-to-end across at least 3 representative paths (intra-rack, intra-pod, inter-pod); ECN, PFC, DCQCN, and buffer interactions are verified under congestion load; results are documented per path.
 2. **Partial Compliance:** Vendor validates parameters on individual devices but does not perform end-to-end path validation, or validates fewer than 3 representative paths.
 3. **Non-Compliance:** Congestion parameters are configured per device without any end-to-end validation, or validation results are not documented.

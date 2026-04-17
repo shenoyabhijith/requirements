@@ -29,6 +29,8 @@ When the production data plane is impaired — due to a failure, misconfiguratio
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Out-of-band management is physically or logically separated from the production network; management access is verified during link, switch, and spine failure scenarios; console, SSH, and BMC access are available via the OOB network; the OOB network itself has no single point of failure.
 2. **Partial Compliance:** OOB management exists but shares some infrastructure with the production network, or OOB redundancy is not fully implemented.
 3. **Non-Compliance:** Management access depends on the production data plane, or management access is lost during production network failure events.

@@ -30,6 +30,8 @@ RoCEv2 performance degrades catastrophically with even minimal packet loss — s
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates zero packet loss on RDMA traffic under normal conditions and loss not exceeding 0.001% under congestion; PFC, ECN, and DCQCN are deployed as an integrated system on the RDMA traffic class.
 2. **Partial Compliance:** Packet loss exceeds 0.001% but remains below 0.01% under congestion, or the lossless stack is partially deployed (e.g., PFC without ECN).
 3. **Non-Compliance:** RDMA traffic experiences measurable packet loss under normal conditions, or no lossless transport mechanism is deployed.

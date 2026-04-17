@@ -29,6 +29,8 @@ When physical cabling does not mirror the logical topology, maintenance on one p
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor's cabling design documents alignment between physical cable groups and logical pods, fault domains, and spine-leaf tiers; no horizontal cable bundle serves more than one pod; and backbone cable groups are labeled and routed per spine tier.
 2. **Partial Compliance:** Vendor aligns cabling with pods at the horizontal layer but backbone cabling groups are not clearly separated by spine tier, or labeling does not identify fault domain boundaries.
 3. **Non-Compliance:** Vendor's cabling design does not align with the logical topology, cable bundles serve multiple pods at the horizontal layer, or fault domain boundaries are not identifiable in the physical plant.

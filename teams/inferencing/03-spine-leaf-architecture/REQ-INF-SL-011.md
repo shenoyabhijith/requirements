@@ -30,6 +30,8 @@ Distributing inference services across multiple physical locations within the da
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates at least 3 independent availability zones with independent power, cooling, and spine paths; inter-zone latency within 20 microseconds; and documented service redistribution procedures completing within 60 seconds.
 2. **Partial Compliance:** Vendor provides 2 availability zones, or inter-zone latency is between 20 and 30 microseconds, or service redistribution exceeds 60 seconds but completes within 120 seconds.
 3. **Non-Compliance:** Fabric design supports only a single availability zone, or inter-zone latency exceeds 30 microseconds.

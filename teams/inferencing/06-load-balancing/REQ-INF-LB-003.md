@@ -30,6 +30,8 @@ Inference endpoints are exposed to multiple tenants, applications, and API consu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates per-client or per-API-key rate limiting with at least 10,000 concurrent policies, configurable rate-limit actions, and policy updates applied within 5 seconds.
 2. **Partial Compliance:** Vendor supports per-client rate limiting but with fewer than 10,000 concurrent policies (minimum 1,000), or policy updates require more than 5 seconds but less than 30 seconds.
 3. **Non-Compliance:** Vendor does not support per-client rate limiting on inference-facing load balancers, or only supports a single global rate limit applied uniformly to all clients.

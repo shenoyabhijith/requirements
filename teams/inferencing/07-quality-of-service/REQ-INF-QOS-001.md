@@ -29,6 +29,8 @@ Inference environments serve diverse traffic types with fundamentally different 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** At least 5 QoS classes are defined with DSCP, queue, scheduling, bandwidth, and latency parameters per class; each class maps to a service-level objective; the policy is version-controlled and approved.
 2. **Partial Compliance:** Fewer than 5 classes are defined, or some fields (latency target, loss tolerance) are missing per class.
 3. **Non-Compliance:** No QoS classes are defined, or all inference traffic is treated as a single undifferentiated class.

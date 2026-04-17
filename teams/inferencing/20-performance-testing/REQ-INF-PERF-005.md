@@ -30,6 +30,8 @@ Inferencing services must remain continuously available to end users; an unteste
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates fabric reconvergence within 1 second and throughput recovery to ≥ 95% of pre-failure rate within 5 seconds following a single link failure under 50% frontend load, with timestamped traffic measurements and failure event logs provided.
 2. **Partial Compliance:** Vendor demonstrates reconvergence within 1–5 seconds or throughput recovery to 85–94% of pre-failure rate within 5 seconds; or results are provided only at low load (< 30%) rather than 50%.

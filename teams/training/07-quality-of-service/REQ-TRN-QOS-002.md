@@ -29,6 +29,8 @@ A QoS design is only as effective as its documentation. Without a single authori
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented QoS policy covering all 7+ traffic types with DSCP, queue, scheduling, PFC, ECN, and tolerance specifications per class; the policy is version-controlled and applies to 100% of devices.
 2. **Partial Compliance:** Policy is documented but covers fewer than 7 traffic types, or some fields (e.g., loss tolerance, ECN state) are missing.
 3. **Non-Compliance:** No documented QoS policy exists, or traffic types are not explicitly identified with their treatment.

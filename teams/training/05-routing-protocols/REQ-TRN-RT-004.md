@@ -30,6 +30,8 @@ At 30,000-GPU scale, allocating unique /31 IPv4 subnets to every point-to-point 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates BGP peering over IPv6 link-local addresses on all fabric inter-switch links, advertising IPv4 NLRI per RFC 8950, with RoCEv2 traffic forwarded over IPv4. Cross-vendor interoperability of link-local peering is validated.
 2. **Partial Compliance:** Vendor supports IPv6 link-local BGP peering but requires /31 IPv4 addresses on some fabric links, or has not validated cross-vendor interoperability of RFC 8950 next-hop handling.

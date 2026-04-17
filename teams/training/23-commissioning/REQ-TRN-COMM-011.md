@@ -29,6 +29,8 @@ Defining acceptance criteria after testing introduces bias and inconsistency. Pr
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates pre-defined acceptance criteria for every major subsystem, with quantitative thresholds, approved before testing begins.
 2. **Partial Compliance:** Vendor defines criteria for some subsystems but not all, or criteria lack quantitative thresholds.
 3. **Non-Compliance:** Vendor does not define acceptance criteria in advance, or criteria are created after testing is complete.

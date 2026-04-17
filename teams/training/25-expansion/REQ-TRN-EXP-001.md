@@ -29,6 +29,8 @@ AI compute demand grows rapidly and unpredictably. A facility that cannot expand
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a facility design that accommodates growth from 20,000 to at least 30,000 GPUs in defined phases, with documentation showing that core infrastructure installed in the initial phase remains in place and operational throughout expansion.
 2. **Partial Compliance:** Vendor supports expansion to 30,000 GPUs but requires replacement or significant modification of some initially installed core infrastructure.
 3. **Non-Compliance:** Vendor design does not support expansion beyond 20,000 GPUs, or expansion requires a full facility redesign.

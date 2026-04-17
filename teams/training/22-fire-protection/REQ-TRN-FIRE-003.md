@@ -29,6 +29,8 @@ Code compliance establishes the legal minimum for fire protection. Insurer requi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design documentation demonstrates compliance with NFPA 75, NFPA 76, NFPA 2001, and IBC; insurer loss-prevention requirements are identified and addressed; and owner risk criteria for maximum probable loss and business interruption are documented and incorporated into the design.
 2. **Partial Compliance:** Code compliance is demonstrated but insurer requirements or owner risk criteria are not fully addressed.
 3. **Non-Compliance:** Design does not demonstrate compliance with applicable fire and building codes.

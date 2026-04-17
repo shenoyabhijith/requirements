@@ -29,6 +29,8 @@ Oversubscription ratios directly determine the bandwidth available for collectiv
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a detailed oversubscription analysis for every fabric tier at each deployment phase, with documented engineering approval signatures and capacity projections.
 2. **Partial Compliance:** Vendor documents oversubscription ratios for the initial deployment but does not provide phase-by-phase analysis for expansion, or documentation lacks formal approval.
 3. **Non-Compliance:** Vendor does not document oversubscription ratios, or ratios are inconsistent with the proposed topology.

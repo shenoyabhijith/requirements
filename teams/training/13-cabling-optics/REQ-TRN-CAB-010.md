@@ -32,6 +32,8 @@ GPU interconnect and spine-leaf fabrics require high-bandwidth optical links wit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides optical infrastructure supporting 400 Gbps and 800 Gbps at all required reach classes, with documented link budgets per IEEE 802.3df, and demonstrates 99.999% link availability through design redundancy or historical performance data.
 2. **Partial Compliance:** Vendor supports 400 Gbps at all reach classes but 800 Gbps only at shorter reaches, or availability target is demonstrated for backbone only.
 3. **Non-Compliance:** Vendor cannot support 400 Gbps or 800 Gbps at required reach distances, or provides no availability commitment for optical circuits.

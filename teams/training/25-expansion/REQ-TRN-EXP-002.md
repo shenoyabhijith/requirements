@@ -28,6 +28,8 @@ Expansion that is planned after initial construction leads to conflicts between 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides an expansion strategy document produced during initial design that is referenced by all discipline-specific design documents, with evidence of cross-discipline coordination.
 2. **Partial Compliance:** Vendor provides an expansion strategy but it is not reflected in all disciplines or was developed after initial design completion.
 3. **Non-Compliance:** Vendor has no documented expansion strategy, or the strategy was developed independently of the initial design.

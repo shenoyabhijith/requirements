@@ -31,6 +31,8 @@ RDMA collective operations transfer large gradient payloads that benefit from ju
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 9,000-byte MTU configured and operational on all interfaces carrying RDMA traffic across all fabric tiers; end-to-end path MTU verification confirms no fragmentation or drops for 9,000-byte frames on all ECMP paths; DF bit is set on all RoCEv2 packets; MTU consistency is documented across all hops.
 2. **Partial Compliance:** Vendor supports 9,000-byte MTU on most interfaces but MTU is inconsistent on some hops, or end-to-end verification is not performed on all ECMP paths.
 3. **Non-Compliance:** Vendor does not support 9,000-byte MTU on all RDMA fabric paths, or RDMA traffic relies on IP fragmentation for delivery.

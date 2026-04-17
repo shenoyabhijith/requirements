@@ -29,6 +29,8 @@ Training clusters run long-duration jobs where even brief physical interruptions
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates documented need-based access authorization, 30-day access reviews, 24-hour de-provisioning, and coverage of all training cluster infrastructure areas.
 2. **Partial Compliance:** Vendor requires authorization but reviews access less frequently than every 30 days or de-provisioning exceeds 24 hours.

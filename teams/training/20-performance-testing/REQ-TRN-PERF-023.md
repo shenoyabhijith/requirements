@@ -31,6 +31,8 @@ In a fabric with thousands of cables, an unlabeled or mislabeled cable is effect
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** 100% of cables labeled at both ends with machine-printed durable labels; cable management database is complete and matches physical installation; labeling audit verifies 100% of cables; all discrepancies are resolved before handoff.
 2. **Partial Compliance:** Labeling audit covers less than 100% (but at least 95%), or some labels are handwritten, or minor documentation discrepancies exist but are tracked for remediation.
 3. **Non-Compliance:** Cables are not systematically labeled, or no cable management database exists, or no labeling audit is performed before production.

@@ -29,6 +29,8 @@ Maintenance activities in a facility with 20,000 GPUs carry inherent risks of se
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Isolation procedures, lock-out/tag-out references, and dependency information for impact assessments are documented for 100% of maintainable components in critical infrastructure systems.
 2. **Partial Compliance:** Documentation covers at least 90% of maintainable components, or some systems lack isolation procedures but have dependency information, with a completion plan within 30 days.
 3. **Non-Compliance:** Documentation covers fewer than 90% of maintainable components, or isolation procedures and lock-out/tag-out references are absent for major systems.

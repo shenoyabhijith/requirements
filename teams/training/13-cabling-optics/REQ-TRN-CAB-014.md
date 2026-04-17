@@ -29,6 +29,8 @@ In a high-density GPU environment, the inability to service individual cables wi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that any individual cable can be inspected, tested, or replaced without disturbing adjacent cables, provides at least 1 m clearance at all access points, provides slack storage at termination points, and uses front-access patching for production connections.
 2. **Partial Compliance:** Vendor meets individual serviceability requirements in most areas but clearance at some access points is less than 1 m, or slack storage is not consistently provided.
 3. **Non-Compliance:** Vendor's installation requires removal of adjacent cables to service individual connections, or access points lack sufficient clearance for safe maintenance.

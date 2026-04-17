@@ -30,6 +30,8 @@ The frontend network carries all inference request traffic from client-facing lo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates aggregate frontend throughput ≥ 90% of rated bandwidth with ≤ 0.001% frame loss, all ECMP paths active, using bidirectional RFC 2544 methodology, with per-path utilization distributions showing balanced load.
 2. **Partial Compliance:** Vendor demonstrates ≥ 90% aggregate throughput in unidirectional traffic only, or with a subset of ECMP paths active; or achieves 80–89% with all paths active.

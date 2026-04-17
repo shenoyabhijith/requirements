@@ -30,6 +30,8 @@ Performance test results are invalid if the underlying fabric has undetected fun
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 100% of links at designed speed with zero integrity errors over a 10-minute window; all routing adjacencies are established; path MTU is consistent at the designed value across all paths; bidirectional connectivity is confirmed for all leaf pairs and GPU compute node pairs in scope.
 2. **Partial Compliance:** Vendor completes baseline testing but one or more checks are performed on a sample rather than 100% of links/paths, or the observation window is shorter than 10 minutes.
 3. **Non-Compliance:** Baseline functional verification is not performed before performance testing, or known functional defects are present when performance testing begins.

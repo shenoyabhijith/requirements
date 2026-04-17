@@ -30,6 +30,8 @@ Inferencing services require rapid operational response to fire events so that t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Detection zones align with inference service blocks; alarm delivery occurs within 60 seconds; alarm messages include service block identifiers; fire alarms are integrated with the facility monitoring platform; and alarms are classified as P1.
 2. **Partial Compliance:** Alarm delivery meets timing requirements but alarm messages do not include service block identifiers, or monitoring integration is not demonstrated.
 3. **Non-Compliance:** Detection zones do not align with service blocks, or alarm delivery exceeds 60 seconds, or no integration with facility monitoring exists.

@@ -30,6 +30,8 @@ Training collective operations are extremely sensitive to data corruption becaus
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates RS(544,514) FEC with 4-way codeword interleaving on all 400G+ ports, with measured post-FEC BER not exceeding 1 x 10^-13 under sustained all-reduce traffic load.
 2. **Partial Compliance:** FEC is implemented on all 400G+ ports and achieves the post-FEC BER target, but uses a different FEC scheme with equivalent or better correction capability.
 3. **Non-Compliance:** Post-FEC BER exceeds 1 x 10^-13 on any 400G+ fabric port, or FEC is not implemented on all high-speed ports.

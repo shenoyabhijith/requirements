@@ -30,6 +30,8 @@ Training workloads at 400-800 Gbps per NIC demand hardware-offloaded transport t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates hardware offload for RoCEv2, DCQCN, and adaptive routing with zero CPU utilization for steady-state transfers, and provides a documented roadmap or current support for UEC transport.
 2. **Partial Compliance:** RoCEv2 and DCQCN are hardware-offloaded but adaptive routing requires software assistance, or UEC transport roadmap is not available.
 3. **Non-Compliance:** RDMA transport or DCQCN congestion control requires host CPU involvement for steady-state data transfers.

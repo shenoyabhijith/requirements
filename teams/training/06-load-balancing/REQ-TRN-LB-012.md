@@ -30,6 +30,8 @@ In a data center with 20,000 GPUs, services scale dynamically — new model-serv
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented RESTful or gRPC API supporting full CRUD operations for virtual services, backend pools, health monitors, and policies; API access is secured with token-based or certificate-based authentication; configuration rollback is supported; health-state change notifications are available via webhooks or equivalent.
 2. **Partial Compliance:** Vendor provides an API but with limited coverage (e.g., read-only, or missing pool management), or authentication and rollback capabilities are absent.
 3. **Non-Compliance:** Vendor does not provide an automation API, or all load balancer configuration must be performed manually through CLI or GUI.

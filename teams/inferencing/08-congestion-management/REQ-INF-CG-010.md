@@ -29,6 +29,8 @@ Not all inference traffic is equally latency-sensitive. Real-time interactive in
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Real-time inference receives 70% minimum bandwidth guarantee and scheduling priority; DSCP differentiates real-time from background; background inference is rate-limited; real-time latency is unaffected by background load.
 2. **Partial Compliance:** Differentiation exists but bandwidth guarantee is below 70%, or background traffic is not rate-limited.
 3. **Non-Compliance:** No differentiation between real-time and background inference, or both share a single queue without priority.

@@ -29,6 +29,8 @@ When backbone and horizontal cables share pathways, maintenance on one tier risk
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor's routing design uses physically separate pathways for backbone and horizontal cabling, no pathway serves more than one fault domain, pathways maintain minimum clearance, and all pathways are labeled by fault domain.
 2. **Partial Compliance:** Vendor separates backbone and horizontal cabling but some pathways serve more than one fault domain, or labeling is incomplete.
 3. **Non-Compliance:** Backbone and horizontal cables share pathways, or a single pathway serves multiple fault domains with no separation or mitigation plan.

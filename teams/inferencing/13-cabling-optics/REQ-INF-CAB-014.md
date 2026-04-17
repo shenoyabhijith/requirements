@@ -30,6 +30,8 @@ Inference services must meet client-facing availability and performance targets 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that maintenance of any single cabling component reduces client-facing capacity by 5% or less, provides documented procedures with impact assessment and rollback, and completes maintenance within 60 minutes.
 2. **Partial Compliance:** Vendor limits capacity reduction to between 5% and 10% per event, or maintenance window is between 60 and 90 minutes, or documentation covers at least 80% of maintenance scenarios.
 3. **Non-Compliance:** Vendor's maintenance of a single component reduces capacity by more than 10%, maintenance window exceeds 90 minutes, or no maintenance procedures are documented.

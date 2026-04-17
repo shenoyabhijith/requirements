@@ -30,6 +30,8 @@ Unresolved test failures represent known risks that are transferred to the opera
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All failed test cases are remediated and retested with documented root cause, remediation, and passing retest results; every acceptance criterion is supported by measured test data from the production-representative environment; no acceptance decision relies solely on theoretical calculations or vendor claims; any unresolved failures follow the formal exception process.
 2. **Partial Compliance:** Failed test cases are remediated and retested but documentation is incomplete (missing root cause or remediation details), or some acceptance criteria rely partially on theoretical calculations supplemented by measured data.
 3. **Non-Compliance:** Failed test cases are not retested before production approval, or acceptance is granted based on theoretical calculations or vendor claims without measured validation.

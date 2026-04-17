@@ -30,6 +30,8 @@ Training workloads operate at sustained high utilization for days or weeks, unli
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire protection design documentation demonstrates that detection sensitivity, suppression agent quantities, and enclosure integrity are sized for sustained high-load operating conditions; detection validated at elevated ambient temperatures; and agent calculations account for maximum expected room temperature.
 2. **Partial Compliance:** Fire protection design addresses sustained loading but detection or suppression sizing uses standard-condition assumptions rather than worst-case training conditions.
 3. **Non-Compliance:** Fire protection design does not account for sustained high electrical loading or elevated thermal conditions specific to training clusters.

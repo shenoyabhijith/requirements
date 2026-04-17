@@ -29,6 +29,8 @@ Layer 4 load balancing operates at the transport layer and forwards traffic base
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates Layer 4 load balancing for TCP and UDP traffic with added latency of 50 microseconds or less per connection, throughput of at least 100 Gbps per instance, and a new connection rate of at least 500,000 per second per instance.
 2. **Partial Compliance:** Vendor supports Layer 4 load balancing but does not meet one or more performance thresholds (latency, throughput, or connection rate).
 3. **Non-Compliance:** Vendor does not support Layer 4 load balancing, or all traffic must pass through Layer 7 inspection regardless of application requirements.

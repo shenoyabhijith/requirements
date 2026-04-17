@@ -29,6 +29,8 @@ Document turnover is a prerequisite for the owner's operations team to verify th
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All required documentation is delivered at least 10 business days before final acceptance, the owner has a full review period, and all identified deficiencies are corrected before acceptance.
 2. **Partial Compliance:** Documentation is delivered at least 5 business days before final acceptance, or minor deficiencies remain at acceptance with a documented correction plan within 15 business days.
 3. **Non-Compliance:** Documentation is delivered fewer than 5 business days before final acceptance, or significant portions of required documentation are missing at the time of acceptance.

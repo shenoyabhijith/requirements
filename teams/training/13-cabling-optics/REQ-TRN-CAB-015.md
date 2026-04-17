@@ -31,6 +31,8 @@ In a facility with tens of thousands of optical and copper connections, the abse
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor implements TIA-606 Class 3 or higher labeling on all patch panel ports with machine-readable labels, maintains an electronic cable management database updated within 24 hours of changes, and labels include port ID, destination, cable type, and network plane.
 2. **Partial Compliance:** Vendor labels all ports but uses human-readable only labels, or database updates occur within 72 hours rather than 24 hours.
 3. **Non-Compliance:** Vendor does not implement a consistent labeling scheme, does not provide machine-readable labels, or does not maintain an electronic cable management database.

@@ -30,6 +30,8 @@ When training, storage, management, and external domains share overlapping addre
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor address plan assigns dedicated, non-overlapping address blocks to each network domain (training, storage, management, external); no subnet in one domain overlaps with any subnet in another; domain boundaries are documented with the filtering or isolation mechanism used to prevent route leaks.
 2. **Partial Compliance:** Vendor separates most domains into non-overlapping blocks but allows overlap between two domains with documented justification, or does not document the isolation mechanism at domain boundaries.
 3. **Non-Compliance:** Vendor address plan uses shared or overlapping address space across multiple domains without justification, or no domain separation is documented.

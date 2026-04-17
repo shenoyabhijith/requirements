@@ -30,6 +30,8 @@ Training environments scale by adding GPU pods incrementally. A repeatable pod-b
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented pod-based cabling template with identical BOM, panel layout, and routing for each pod, and demonstrates pod integration within 48 hours with zero disruption to active pods.
 2. **Partial Compliance:** Vendor uses a repeatable pod model but integration exceeds 48 hours, or minor variations exist in BOM or panel layout across pods.
 3. **Non-Compliance:** Vendor's cabling design is not pod-based, requires custom engineering per expansion, or integration disrupts active training workloads.

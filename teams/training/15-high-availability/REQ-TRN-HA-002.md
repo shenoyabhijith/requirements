@@ -29,6 +29,8 @@ GPU compute nodes in a training cluster each carry multiple high-bandwidth RDMA 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Every GPU compute node has at least 2 independent physical paths to the fabric traversing separate links and ports; failover completes within 50 milliseconds; surviving paths provide at least 50% of designed bandwidth.
 2. **Partial Compliance:** Redundant paths exist but share a common failure domain (same leaf switch, same line card), or failover exceeds 50 milliseconds, or surviving bandwidth is below 50%.
 3. **Non-Compliance:** Any GPU compute node has only a single physical path to the fabric, or redundant paths are not verified.

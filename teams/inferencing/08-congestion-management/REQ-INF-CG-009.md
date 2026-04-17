@@ -29,6 +29,8 @@ Congestion parameters tuned against synthetic traffic or training-style workload
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Congestion parameters are validated at 50% and 100% of peak with representative inference traffic; P99 latency and loss meet design targets at both levels; validation results are documented.
 2. **Partial Compliance:** Validation is performed at one load level only, or traffic is not representative of inference patterns.
 3. **Non-Compliance:** No congestion parameter validation is performed with inference traffic, or validation uses only synthetic/training-style traffic.

@@ -29,6 +29,8 @@ A persistent oversubscription point — such as a spine uplink that is consisten
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No fabric tier sustains greater than 90% average utilization during steady-state training; per-tier utilization is monitored; oversubscription ratios are documented per tier; persistent oversubscription points are identified and remediated.
 2. **Partial Compliance:** Oversubscription ratios are documented but one or more tiers exceed 90% sustained utilization, or monitoring is not per-tier.
 3. **Non-Compliance:** Oversubscription ratios are not documented, or persistent oversubscription points exist without remediation or acknowledgment.

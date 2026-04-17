@@ -29,6 +29,8 @@ Planned expansion of an AI datacenter from 20,000 to 30,000 GPUs requires that r
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Documentation identifies all reserved spaces, spare pathways, and capacity assumptions with specific values, covering growth from 20,000 to at least 30,000 GPUs, and all items are identified on applicable drawings.
 2. **Partial Compliance:** Documentation identifies reserved spaces and spare pathways but lacks specific capacity values for one or more expansion phases, or covers growth to fewer than 30,000 GPUs.
 3. **Non-Compliance:** No expansion-related documentation is provided, or reserved spaces and spare pathways are not identified on drawings.

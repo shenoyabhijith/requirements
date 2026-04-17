@@ -30,6 +30,8 @@ Large-scale GPU datacenters undergo phased construction and expansion while port
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Egress routes comply with IBC Chapter 10 travel distance limits; emergency lighting and exit signage meet specified thresholds; and documented egress plans exist for each construction phase with AHJ review.
 2. **Partial Compliance:** Egress routes exist but exceed travel distance limits in some areas, or construction-phase egress plans are not formally documented.
 3. **Non-Compliance:** Egress routes are obstructed, not illuminated, or not maintained during construction phases.

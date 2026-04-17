@@ -30,6 +30,8 @@ Distributed training generates highly synchronized incast patterns during all-re
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates packet loss ≤ 0.001% under a 128:1 incast pattern sustained for ≥ 60 seconds with PFC and ECN active, with packet counter logs and traffic generator configuration documented.
 2. **Partial Compliance:** Vendor demonstrates ≤ 0.001% loss at lower incast ratios (e.g., 32:1 or 64:1) with PFC and ECN active, but cannot demonstrate compliance at 128:1; or achieves ≤ 0.01% loss at 128:1.

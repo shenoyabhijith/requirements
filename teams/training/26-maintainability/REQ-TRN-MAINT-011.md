@@ -28,6 +28,8 @@ In a facility with 20,000 GPUs and dense power and cooling infrastructure, maint
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All serviceable zones have labels visible from 2 meters, documented maintenance boundaries, and lockout/tagout provisions for all applicable energy sources, verified during commissioning.
 2. **Partial Compliance:** Labeling and boundary documentation exist for most zones but visibility distance or lockout/tagout coverage has gaps.
 3. **Non-Compliance:** Labeling is inconsistent or absent, maintenance boundaries are not documented, or lockout/tagout provisions are incomplete.

@@ -29,6 +29,8 @@ Each expansion phase introduces new electrical, cooling, cabling, and network-su
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a commissioning plan that covers both the initial 20,000-GPU deployment and each subsequent expansion phase to 30,000 GPUs, with documented procedures and acceptance criteria for each phase.
 2. **Partial Compliance:** Vendor commissions the initial deployment but does not provide a defined commissioning process for expansion phases.
 3. **Non-Compliance:** Vendor does not include commissioning for expansion phases, or treats expansion as exempt from formal commissioning.

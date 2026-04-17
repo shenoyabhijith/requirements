@@ -29,6 +29,8 @@ In a large-scale GPU cluster, multiple independent training jobs run concurrentl
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor documents failure domain boundaries at rail, pod, and plane levels; demonstrates that a single device or link failure does not propagate beyond the defined boundary; concurrent jobs outside the failure domain experience zero performance degradation.
 2. **Partial Compliance:** Failure domains are defined but cross-boundary propagation is observed in some scenarios (e.g., PFC pause propagation across rails), or concurrent job protection is not verified.
 3. **Non-Compliance:** Failure domains are not defined, or a single device failure causes measurable degradation to unrelated training jobs.

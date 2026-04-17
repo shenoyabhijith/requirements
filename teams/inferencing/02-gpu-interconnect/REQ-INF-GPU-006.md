@@ -29,6 +29,8 @@ Rail-optimized topologies align the network with the repeated GPU/NIC communicat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a rail-optimized topology with 1:1 oversubscription at the GPU-to-leaf tier, where each NIC position connects to a dedicated leaf switch plane, with verified failure isolation per rail.
 2. **Partial Compliance:** Vendor implements rail alignment but with oversubscription between 1:1 and 1.5:1 at the GPU-to-leaf tier, or failure isolation is not fully contained within a single rail.
 3. **Non-Compliance:** Backend topology does not align with GPU NIC positions, or oversubscription within a rail exceeds 1.5:1 at the GPU-to-leaf tier.

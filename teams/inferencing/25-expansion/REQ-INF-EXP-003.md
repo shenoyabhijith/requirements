@@ -29,6 +29,8 @@ Inference services handle user-facing traffic with contractual availability comm
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates documented risk assessments for all work near live inference infrastructure, preferential scheduling during low-traffic periods, rollback procedures executable within 15 minutes, and mandatory change-management approval.
 2. **Partial Compliance:** Vendor has risk assessments and change management but cannot guarantee 15-minute rollback, or does not schedule work based on traffic patterns.
 3. **Non-Compliance:** Vendor has no risk assessment or change-management process for construction and cutover near live inference infrastructure.

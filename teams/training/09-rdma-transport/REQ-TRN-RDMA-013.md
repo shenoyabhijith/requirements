@@ -32,6 +32,8 @@ At 400 Gbps and above, software-based RDMA processing cannot sustain line-rate t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates hardware offload for checksum, segmentation, and congestion control at 400 Gbps line rate; NIC supports at least 128,000 queue pairs and 16,000 completion queues; zero-copy RDMA operations execute without host CPU involvement during steady-state; offload capabilities are verified through performance benchmarks showing zero CPU utilization for RDMA data path operations.
 2. **Partial Compliance:** Vendor supports hardware offload for some but not all specified functions (checksum, segmentation, congestion control), or queue pair count is below 128,000, or minor CPU involvement is required for connection management but not data path.
 3. **Non-Compliance:** Vendor relies on software-based RDMA processing for any data path function at line rate, or NIC does not support hardware offload for checksum, segmentation, or congestion control.

@@ -29,6 +29,8 @@ Each expansion phase modifies the facility's infrastructure, including power dis
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Revised as-built documentation is delivered within 15 business days of each expansion phase completion, field verification of a 10% sample reveals zero discrepancies, and all modified systems are included.
 2. **Partial Compliance:** Revised documentation is delivered within 20 business days, or field verification reveals discrepancies in fewer than 5% of sampled items with a correction plan.
 3. **Non-Compliance:** Revised documentation is delivered more than 20 business days after phase completion, or field verification reveals discrepancies in 5% or more of sampled items.

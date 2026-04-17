@@ -29,6 +29,8 @@ A single physical pathway between pods creates a common point of failure where a
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a minimum of 2 physically independent paths between every pod pair, with documented physical routes confirming no shared conduit segments, and capacity analysis showing each path can carry 50% of peak inter-pod traffic.
 2. **Partial Compliance:** Vendor provides 2 paths between pods but some path segments share a common conduit or tray, with documented risk acceptance and mitigation plan.
 3. **Non-Compliance:** Vendor provides only a single physical path between any two pods, or does not document physical route diversity.

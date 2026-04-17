@@ -28,6 +28,8 @@ GPU compute environments depend on coordinated operation of electrical, cooling,
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a commissioning plan that requires completion and formal acceptance of all critical infrastructure subsystems before any production workload is placed into service, with documented evidence of execution.
 2. **Partial Compliance:** Vendor provides a commissioning plan but permits limited production use before all subsystems are formally accepted.
 3. **Non-Compliance:** Vendor has no formal commissioning requirement, or permits production use of infrastructure that has not been tested and accepted.

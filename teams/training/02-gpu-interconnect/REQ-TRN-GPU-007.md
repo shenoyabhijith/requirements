@@ -29,6 +29,8 @@ Training workloads at 20,000 GPU scale demand non-blocking bandwidth within each
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a rail-optimized topology with 1:1 oversubscription at the GPU-to-leaf tier, where each NIC position connects to a dedicated leaf switch plane, verified under sustained all-reduce traffic with failure isolation testing.
 2. **Partial Compliance:** Rail alignment is implemented but oversubscription within a rail is between 1:1 and 1.2:1, or failure isolation is not fully contained to a single rail.
 3. **Non-Compliance:** Backend topology does not align with GPU NIC positions, or oversubscription within any rail exceeds 1.2:1 at the GPU-to-leaf tier.

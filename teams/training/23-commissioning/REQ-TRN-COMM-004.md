@@ -29,6 +29,8 @@ Individual subsystem tests do not reveal interaction failures that emerge when e
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates integrated test procedures that cover normal, degraded, and failure conditions across all critical subsystem interactions, with documented pass/fail criteria and recovery verification.
 2. **Partial Compliance:** Vendor performs integrated testing but only under normal conditions, or does not include failure-mode scenarios.
 3. **Non-Compliance:** Vendor does not perform integrated systems testing, or tests subsystems only in isolation.

@@ -30,6 +30,8 @@ Inferencing clusters expose model-serving endpoints to multiple tenants and exte
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates a zero-trust architecture with identifiable PE, PA, and PEP components that authenticate and authorize every network access request. No access is granted based solely on network location. Vendor references NIST SP 800-207 alignment in their design documentation.
 2. **Partial Compliance:** Vendor implements some zero-trust principles (e.g., microsegmentation) but lacks a complete PE/PA/PEP architecture, or some access paths rely on network-location-based trust.

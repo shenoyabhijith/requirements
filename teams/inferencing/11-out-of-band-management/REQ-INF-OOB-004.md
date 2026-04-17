@@ -30,6 +30,8 @@ Inferencing clusters provide always-on serving and require continuous management
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor design shows a redundant management leaf-spine topology with dual-homed switches, no single point of failure, and a documented 99.99% availability target. Vendor demonstrates management path failover within 5 seconds during simulated link or switch failure.
 2. **Partial Compliance:** Vendor provides some management redundancy but with single points of failure in the aggregation tier, or failover time exceeds 5 seconds, or availability target is below 99.99%.

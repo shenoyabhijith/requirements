@@ -30,6 +30,8 @@ Training clusters at 20,000-node scale generate significant management traffic d
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides 1 GbE per BMC on all GPU compute nodes, 10 GbE uplinks from management ToR switches to a dedicated management spine, and 48-port or higher management ToR switches with oversubscription of 4.8:1 or better.
 2. **Partial Compliance:** Vendor provides 1 GbE per BMC but management uplinks are less than 10 GbE, or management fabric shares spine switches with the training fabric.

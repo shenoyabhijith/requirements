@@ -29,6 +29,8 @@ Buffer sizing is not one-size-fits-all — a leaf switch with 400G server-facing
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor documents buffer allocation per device role; PFC headroom is calculated for maximum cable length and link rate; ECN thresholds are set relative to available buffer; burst absorption capacity of at least 100 microseconds per queue is verified; over-buffering and under-buffering risks are addressed.
 2. **Partial Compliance:** Buffer allocations are documented but PFC headroom is not calculated for maximum cable length, or ECN thresholds are set as absolute values without reference to buffer size.
 3. **Non-Compliance:** Buffer allocations are not documented, or default vendor settings are used without workload-specific tuning.

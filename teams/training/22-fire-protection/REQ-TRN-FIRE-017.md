@@ -30,6 +30,8 @@ Training clusters operate as tightly coupled groups where a fire event in one po
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Detection zones align with training pod boundaries; alarm identifies the specific affected zone within 60 seconds; inter-pod pathways have detection coverage; detector spacing accounts for high-airflow conditions; and false alarm rate is below 1 per zone per year.
 2. **Partial Compliance:** Detection zones exist but span multiple pods, or inter-pod pathways lack dedicated detection.
 3. **Non-Compliance:** Detection zones are not aligned with training pod boundaries, or alarm annunciation does not identify the specific affected zone.

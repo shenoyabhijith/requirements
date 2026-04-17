@@ -29,6 +29,8 @@ At 20,000 GPU scale with 400-800 Gbps per NIC, software-based RDMA transport pro
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates hardware offload for RoCEv2, DCQCN, and adaptive routing on all backend NICs, with zero host CPU utilization for steady-state RDMA data transfers at line rate.
 2. **Partial Compliance:** RoCEv2 and DCQCN are hardware-offloaded but adaptive routing requires software assistance, or hardware offload is demonstrated but CPU utilization exceeds zero for connection management during high connection-count scenarios.
 3. **Non-Compliance:** RDMA transport or DCQCN congestion control requires host CPU involvement for steady-state data transfers, or the NIC does not support hardware-offloaded congestion control.

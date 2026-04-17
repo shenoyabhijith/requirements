@@ -30,6 +30,8 @@ Inferencing workloads carry sensitive model weights and user data across east-we
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates MACsec GCM-AES-256 encryption at line rate on all 400 GbE and 800 GbE fabric ports, with measured latency overhead at or below 200 nanoseconds per hop and zero packet loss under full load.
 2. **Partial Compliance:** Vendor supports MACsec at line rate on 400 GbE but not 800 GbE, or uses GCM-AES-128 instead of GCM-AES-256, or exceeds the 200-nanosecond latency threshold on some link speeds.

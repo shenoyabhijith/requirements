@@ -32,6 +32,8 @@ Distributed training jobs span thousands of GPU compute nodes across hundreds of
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a documented addressing plan that encodes pod, rack, rail, and function into the address hierarchy; the plan accommodates at least 100,000 addresses and scales from 20,000 to 30,000 GPUs without renumbering existing assignments; 100% of allocated blocks are categorized as underlay transport, overlay function, or management/service access; subnets are aligned to summarizable boundaries at each fabric tier.
 2. **Partial Compliance:** Vendor provides a hierarchical plan that meets the address capacity requirement but does not encode all four levels (pod, rack, rail, function), leaves some address blocks uncategorized by function, or requires partial renumbering to scale beyond 20,000 GPUs.
 3. **Non-Compliance:** Vendor provides a flat addressing scheme, the plan cannot accommodate 30,000 GPUs without renumbering existing allocations, or address blocks are assigned without identifying their network-layer role.

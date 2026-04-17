@@ -28,6 +28,8 @@ Fault-domain boundaries are the primary mechanism for containing blast radius du
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that all existing fault-domain boundaries are preserved during and after expansion, that no single points of failure are shared between expansion and production zones, and that facility availability remains at or above 99.99%.
 2. **Partial Compliance:** Vendor preserves most fault-domain boundaries but introduces limited shared dependencies, or availability drops below 99.99% for documented, time-limited periods.
 3. **Non-Compliance:** Vendor expansion design merges fault domains, introduces shared single points of failure between expansion and production zones, or does not address availability during expansion.

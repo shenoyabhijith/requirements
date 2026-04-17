@@ -29,6 +29,8 @@ Repeatable building blocks simplify procurement, construction sequencing, accept
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor documents a repeatable leaf switch block design with consistent leaf count, uplink count, and compute node connectivity, and provides a standardized commissioning procedure that applies to all blocks without modification.
 2. **Partial Compliance:** Vendor provides a repeatable block design but permits minor variations (e.g., different optic types across phases) with documented justification.
 3. **Non-Compliance:** Vendor proposes inconsistent or ad hoc leaf block designs that vary in switch count, uplink capacity, or connectivity model between deployment phases.

@@ -30,6 +30,8 @@ RDMA transport used for GPU-to-GPU communication is extremely sensitive to packe
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates PFC, ECN, and DCQCN enabled end-to-end on all backend links with packet loss not exceeding 0.001% under 128:1 incast, with configurable ECN marking thresholds and dedicated priority queues for RDMA traffic.
 2. **Partial Compliance:** All three mechanisms are enabled but packet loss is between 0.001% and 0.01% under 128:1 incast, or ECN thresholds are not user-configurable.
 3. **Non-Compliance:** Any of the three mechanisms (PFC, ECN, DCQCN) is not supported or not enabled end-to-end, or packet loss exceeds 0.01% under incast conditions.

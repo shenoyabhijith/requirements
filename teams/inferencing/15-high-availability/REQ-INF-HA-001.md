@@ -29,6 +29,8 @@ Inference services are user-facing — clients expect sub-second response times 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No single component failure causes client-visible service interruption exceeding 1 second; failover detection completes within 200 milliseconds; service availability meets 99.99% target.
 2. **Partial Compliance:** Service interruption is between 1 and 5 seconds, or availability target is 99.9% rather than 99.99%.
 3. **Non-Compliance:** Single component failures cause service outages exceeding 5 seconds, or no failover mechanism exists.

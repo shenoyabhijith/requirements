@@ -29,6 +29,8 @@ Network switches, optics, and management systems are the backbone of GPU-to-GPU 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All spine and leaf switches have redundant power supplies on diverse feeds; UPS provides minimum 5-minute ride-through; loss of any single power supply, feed, or PDU does not cause device outage.
 2. **Partial Compliance:** Redundant power supplies are deployed but not on diverse feeds, or UPS ride-through is less than 5 minutes, or some non-critical devices are single-powered.
 3. **Non-Compliance:** Network devices are single-powered, or loss of a single power feed causes device outage.

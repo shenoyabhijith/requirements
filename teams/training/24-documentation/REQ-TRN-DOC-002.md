@@ -28,6 +28,8 @@ AI datacenter infrastructure evolves through multiple lifecycle phases, each req
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Documentation set includes clearly identified content for all six lifecycle phases, with expansion documentation covering growth from 20,000 to at least 30,000 GPUs.
 2. **Partial Compliance:** Documentation covers at least four of six lifecycle phases, or expansion documentation exists but does not fully address the 30,000-GPU target.
 3. **Non-Compliance:** Documentation covers fewer than four lifecycle phases, or no expansion-related documentation is provided.

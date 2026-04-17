@@ -30,6 +30,8 @@ Multi-tenant inferencing clusters require per-tenant ingress and egress ACLs on 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates at least 16,000 hardware TCAM entries available for ACLs per switch, with line-rate enforcement of both IPv4 and IPv6 ACLs and no software fallback. TCAM allocation is documented.
 2. **Partial Compliance:** Vendor provides 16,000+ TCAM entries but IPv6 ACLs require software processing, or TCAM capacity is only available in a non-default switch profile that limits other features.

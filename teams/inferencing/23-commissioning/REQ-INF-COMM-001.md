@@ -30,6 +30,8 @@ Inference workloads serve real-time user requests where infrastructure failures 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a 48-hour steady-state validation with zero service-affecting events, continuous monitoring, and completion before live traffic routing.
 2. **Partial Compliance:** Vendor performs steady-state validation but for fewer than 48 hours, or with minor service-affecting events.
 3. **Non-Compliance:** Vendor does not perform steady-state infrastructure validation before routing live inference traffic.

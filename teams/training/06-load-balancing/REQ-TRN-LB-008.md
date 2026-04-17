@@ -30,6 +30,8 @@ Without visibility into load balancer behavior, operators cannot detect emerging
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides all required metrics (throughput, active connections, new connections per second, error rate, per-node health, service availability) exported at intervals of 10 seconds or less via at least two supported protocols; on-device metric history retained for a minimum of 24 hours; threshold-based alerts are configurable and exportable.
 2. **Partial Compliance:** Vendor provides some but not all required metrics, or export interval exceeds 10 seconds, or only one export protocol is supported.
 3. **Non-Compliance:** Vendor does not provide load balancer telemetry, or metrics are only available via manual CLI queries with no automated export capability.

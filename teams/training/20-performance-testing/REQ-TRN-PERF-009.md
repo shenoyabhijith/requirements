@@ -30,6 +30,8 @@ A switch failure is a more severe fault than a link failure and carries a higher
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates that a distributed training job continues without termination across a single switch failure, with NCCL benchmark logs showing collective throughput recovering to ≥ 80% of the pre-failure rate within 30 seconds, under 50% collective throughput load.
 2. **Partial Compliance:** Vendor demonstrates job continuity across a single switch failure but throughput recovery takes 30–120 seconds, or recovery reaches only 60–79% of the pre-failure rate within 30 seconds.

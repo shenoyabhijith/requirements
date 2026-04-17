@@ -30,6 +30,8 @@ At 30,000-GPU scale with per-device ASN assignment and potential growth to 60,00
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates leaf switch FIB capacity of at least 128,000 IPv4 and 64,000 IPv6 routes with full ECMP resolution at maximum utilization, hardware-based forwarding for all routes, and configurable FIB utilization alarms at 80% threshold.
 2. **Partial Compliance:** Vendor meets the FIB capacity requirement but cannot maintain full ECMP resolution at maximum utilization, or does not support FIB utilization alarms.

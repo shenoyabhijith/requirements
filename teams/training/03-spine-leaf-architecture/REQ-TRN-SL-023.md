@@ -29,6 +29,8 @@ Collective operations in distributed training require tightly synchronized commu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that latency variation between any two leaf switches within a training pod does not exceed 1 microsecond under 80% or greater fabric utilization, with symmetric hop counts across all leaf-to-leaf paths.
 2. **Partial Compliance:** Vendor achieves inter-leaf latency variation of 2 microseconds or less, or demonstrates symmetric hop counts but with minor bandwidth asymmetries that are documented and bounded.
 3. **Non-Compliance:** Inter-leaf latency variation exceeds 2 microseconds, or hop-count asymmetry exists between leaf-to-leaf paths within the same pod.

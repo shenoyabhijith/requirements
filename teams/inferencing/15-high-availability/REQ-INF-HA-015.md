@@ -29,6 +29,8 @@ Full-service maintenance windows are incompatible with 24/7 inference serving. R
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Rolling maintenance is supported with at least 90% capacity maintained; sequential upgrade with validation between units; ISSU or equivalent supported where the platform allows.
 2. **Partial Compliance:** Rolling maintenance is supported but capacity drops below 90% during some phases, or sequential validation is not enforced.
 3. **Non-Compliance:** Maintenance requires full service interruption, or rolling maintenance is not supported.

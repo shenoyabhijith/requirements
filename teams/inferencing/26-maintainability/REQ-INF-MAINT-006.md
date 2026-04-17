@@ -29,6 +29,8 @@ Inference operations teams respond to service degradation events under time pres
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Serviceability records are organized by service zone, include dependencies, isolation points, and response workflow references for every component, are updated within 7 days of changes, and are searchable within 2 minutes from any operations workstation.
 2. **Partial Compliance:** Records exist and are zone-organized but have content gaps, update delays exceeding 7 days, or limited searchability.
 3. **Non-Compliance:** Serviceability records are not organized by service zone, lack critical content, or are not electronically searchable.

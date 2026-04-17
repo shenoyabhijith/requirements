@@ -29,6 +29,8 @@ Inference environments generate a diverse traffic mix — real-time API requests
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Expected traffic mix is documented with at least 5 classes; congestion parameters are tuned for the documented mix; behavior is validated under mixed traffic conditions.
 2. **Partial Compliance:** Traffic mix is documented but congestion parameters are tuned for a single dominant class, or validation uses single-class traffic only.
 3. **Non-Compliance:** No traffic mix analysis is performed, or congestion parameters use vendor defaults without workload tuning.

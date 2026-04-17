@@ -30,6 +30,8 @@ Inference workloads exhibit highly variable demand patterns as user request volu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates microburst detection at 100-microsecond resolution, sustained utilization anomaly detection at the 90% threshold, and alarm generation within 10 seconds, covering all specified link types.
 2. **Partial Compliance:** Vendor detects sustained utilization anomalies but cannot detect microbursts at 100-microsecond resolution, or coverage excludes some link types.
 3. **Non-Compliance:** Vendor provides only static threshold monitoring with no microburst or anomaly detection capability.

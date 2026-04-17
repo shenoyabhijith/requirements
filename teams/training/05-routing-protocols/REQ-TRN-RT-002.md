@@ -29,6 +29,8 @@ Distributed training collective operations such as all-reduce and all-gather gen
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates ECMP forwarding across a number of parallel paths equal to the spine count, with hardware-based path resolution and consistent flow-to-path mapping under steady-state conditions.
 2. **Partial Compliance:** Vendor supports ECMP but with a maximum path count lower than the spine count, or relies on software-based path resolution for some portion of traffic.

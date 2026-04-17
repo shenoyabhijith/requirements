@@ -29,6 +29,8 @@ Each additional patch point introduces insertion loss, increases potential failu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor's design limits patch points to three or fewer per link, documents justification for each cross-connect, cable lengths are within 110% of the shortest route, and insertion loss per patch point is within TIA-568 limits.
 2. **Partial Compliance:** Vendor meets patch point limits on backbone links but exceeds three patch points on some horizontal links, or cable lengths exceed 110% but remain within 125% of the shortest route.
 3. **Non-Compliance:** Vendor's design includes more than three patch points per link without justification, introduces unnecessary cross-connects, or cable lengths routinely exceed 125% of the shortest feasible route.

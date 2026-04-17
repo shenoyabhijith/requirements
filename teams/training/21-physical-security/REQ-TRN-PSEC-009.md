@@ -30,6 +30,8 @@ Complete surveillance coverage is essential for deterring unauthorized activity,
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates continuous 1080p or higher surveillance at 15 fps or better across all specified areas with documented zero-blind-spot coverage maps.
 2. **Partial Compliance:** Vendor provides surveillance in most areas but has documented blind spots, uses resolution below 1080p, or records at fewer than 15 fps.

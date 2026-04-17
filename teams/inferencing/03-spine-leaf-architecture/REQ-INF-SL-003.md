@@ -29,6 +29,8 @@ Inference workloads serve real-time user requests, and a large-scope outage dire
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a fabric design with at least 10 independent fault domains, each containing no more than 10% of total inference capacity, with documented failure-containment boundaries.
 2. **Partial Compliance:** Vendor design limits fault domains to 10–15% of inference capacity, or achieves fewer than 10 but more than 5 independent fault domains.
 3. **Non-Compliance:** Any single fault domain contains more than 15% of inference capacity, or fault domain boundaries are not clearly documented.

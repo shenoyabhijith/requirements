@@ -28,6 +28,8 @@ Periodic inspection and testing of critical systems is essential for maintaining
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All critical systems have at least one test point per distribution path, and all test points are accessible without system de-energization, verified during commissioning.
 2. **Partial Compliance:** Test points exist for most critical systems but some distribution paths lack test points or require de-energization for access.
 3. **Non-Compliance:** Critical systems lack designated test points, or test access requires full system de-energization.

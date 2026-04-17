@@ -29,6 +29,8 @@ Fiber optic cables are susceptible to signal degradation from excessive mechanic
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor's design provides dedicated pathways for fiber and copper media, maintains minimum separation distances from power cables per TIA-569, and documents that fiber pathways do not exceed crush load ratings.
 2. **Partial Compliance:** Vendor segregates fiber and copper in most areas but allows co-routing in select constrained spaces with documented mitigation measures.
 3. **Non-Compliance:** Vendor co-routes fiber and copper cables without segregation, or fiber cables share pathways with power cables without meeting minimum separation distances.

@@ -29,6 +29,8 @@ Multi-tenant inference environments serve multiple models, tenants, and service 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** A failure in one service tier, tenant, model cluster, or pod causes zero measurable impact on unrelated services; isolation is implemented through network segmentation and per-tenant resource separation; fault injection testing verifies isolation.
 2. **Partial Compliance:** Isolation is implemented but transient impact (less than 5% throughput degradation for less than 10 seconds) is observed on unrelated services during failure events.
 3. **Non-Compliance:** Failures in one domain cause sustained performance degradation for unrelated services, or no failure domain isolation exists.

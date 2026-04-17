@@ -29,6 +29,8 @@ Distributed training collective operations generate bursty, all-to-all traffic t
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a leaf-to-spine oversubscription ratio of 1:1 (non-blocking) or provides a ratio between 1:1 and 1.2:1 with documented capacity analysis showing acceptable performance under all-reduce traffic patterns.
 2. **Partial Compliance:** Vendor proposes oversubscription between 1.2:1 and 1.5:1 with engineering justification, workload placement constraints, and performance test results demonstrating acceptable GPU utilization.
 3. **Non-Compliance:** Vendor proposes leaf-to-spine oversubscription exceeding 1.5:1, or does not document the oversubscription ratio.

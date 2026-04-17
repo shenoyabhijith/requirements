@@ -29,6 +29,8 @@ Multi-tenant inference platforms serve different tenants with different models, 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Per-tenant bandwidth allocation is enforced on shared links; no tenant exceeds allocation by more than 10%; fair sharing under congestion distributes bandwidth proportionally; verified with at least 4 tenants.
 2. **Partial Compliance:** Per-tenant isolation exists but enforcement allows exceeding allocation by more than 10%, or fewer than 4 tenants are verified.
 3. **Non-Compliance:** No per-tenant isolation or bandwidth enforcement exists on shared links.

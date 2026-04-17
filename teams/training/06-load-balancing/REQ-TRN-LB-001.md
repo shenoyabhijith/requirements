@@ -29,6 +29,8 @@ GPU compute clusters expose inferencing APIs, training dashboards, model registr
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a load balancing solution that distributes north-south application traffic across backend service instances with documented support for at least 100,000 concurrent connections and 100 Gbps aggregate throughput per load balancer cluster.
 2. **Partial Compliance:** Vendor provides north-south load balancing but does not meet one or more of the capacity thresholds, or the solution supports only a subset of the required service types.
 3. **Non-Compliance:** Vendor does not provide a load balancing solution for north-south application traffic, or all north-south traffic is directed to individual backend nodes without distribution.

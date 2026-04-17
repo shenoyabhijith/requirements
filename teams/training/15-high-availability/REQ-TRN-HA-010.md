@@ -29,6 +29,8 @@ Rail-optimized topologies partition GPU NICs across independent network planes (
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor implements rail-based or plane-based redundancy with independent failure domains; failure of one rail or plane reduces per-node bandwidth by no more than 1/N; cross-rail failover behavior is documented.
 2. **Partial Compliance:** Rail or plane redundancy is implemented but failure domains share some common infrastructure (e.g., shared management plane), or bandwidth impact exceeds 1/N.
 3. **Non-Compliance:** Rail or plane redundancy is not available where the design requires it, or all network paths share a single failure domain.

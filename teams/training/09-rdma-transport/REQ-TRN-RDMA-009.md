@@ -32,6 +32,8 @@ Distributed training collective operations such as all-reduce are latency-sensit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates intra-rail RDMA latency at or below 2 microseconds and intra-pod RDMA latency at or below 5 microseconds at the 99th percentile, measured at the application layer under 80% sustained fabric load with at least 10,000 samples over 60 seconds; 50th, 99th, and 99.9th percentile latencies are reported.
 2. **Partial Compliance:** Vendor meets latency thresholds at the 50th percentile but exceeds them at the 99th percentile, or meets thresholds at less than 80% fabric load.
 3. **Non-Compliance:** Vendor cannot demonstrate RDMA latency at or below the specified thresholds under load, or does not measure latency at the application layer.

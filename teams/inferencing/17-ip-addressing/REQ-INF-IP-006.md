@@ -30,6 +30,8 @@ Multi-tenant inference platforms serve different customers with different securi
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Each tenant has non-overlapping address blocks; zero cross-tenant address visibility; isolation via VRFs or equivalent; supports 100+ concurrent tenants; multi-model addressing within tenants is supported.
 2. **Partial Compliance:** Per-tenant address blocks exist but cross-tenant visibility is possible through shared routing tables, or fewer than 100 tenants are supported.
 3. **Non-Compliance:** Tenants share address space, or cross-tenant routing is possible, or no address isolation exists.

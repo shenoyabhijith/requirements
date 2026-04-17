@@ -29,6 +29,8 @@ Cable pathways that operate at or near capacity prevent timely additions and for
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor documents that all pathways maintain at least 20% spare capacity at every deployment stage, pathway fill never exceeds 80%, spare conduits are provided on backbone routes, and pathway sizing accounts for next-generation cable diameters.
 2. **Partial Compliance:** Vendor maintains spare capacity on backbone pathways but horizontal pathways exceed the 80% fill limit in some areas, or spare conduits are not provided on all backbone routes.
 3. **Non-Compliance:** Vendor's pathway design has no documented spare capacity plan, or pathways exceed 80% fill at initial deployment.

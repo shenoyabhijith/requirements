@@ -30,6 +30,8 @@ Water-based suppression causes extensive collateral damage to high-density elect
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Clean agent suppression per NFPA 2001 is the primary suppression method in GPU compute and critical electrical spaces; agent concentration does not exceed NOAEL; discharge time and hold time meet NFPA 2001 requirements; and pre-discharge alarm provides at least 30 seconds of notification.
 2. **Partial Compliance:** Clean agent suppression is provided in some but not all required spaces, or room integrity testing shows hold time below 10 minutes.
 3. **Non-Compliance:** Water-based sprinkler is the primary suppression method in GPU compute spaces with no risk analysis justification, or no automatic suppression is provided.

@@ -30,6 +30,8 @@ Incipient-stage detection provides the earliest possible warning of a developing
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Early warning smoke detection installed in all required spaces; detection sensitivity at or below 0.5% obscuration per foot; system demonstrated to function at air velocities up to 200 fpm; and alert generated within 120 seconds of detectable smoke at the sensor.
 2. **Partial Compliance:** Detection coverage exists in most spaces but omits one or more required areas, or detection technology does not meet incipient-stage sensitivity thresholds.
 3. **Non-Compliance:** No early warning detection installed, or detection relies solely on conventional spot-type detectors in high-airflow environments.

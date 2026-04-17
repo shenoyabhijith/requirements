@@ -29,6 +29,8 @@ Inference API clients increasingly connect over IPv6 — cloud providers, mobile
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All client-facing load balancers and gateways support dual-stack; dedicated IPv6 allocation is provisioned; DNS publishes both A and AAAA records for inference endpoints.
 2. **Partial Compliance:** Dual-stack is supported on some but not all external endpoints, or DNS AAAA records are missing for some services.
 3. **Non-Compliance:** No IPv6 support on external inference endpoints, or IPv6 connectivity requires translation.

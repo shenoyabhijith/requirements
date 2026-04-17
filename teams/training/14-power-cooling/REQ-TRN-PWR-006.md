@@ -31,6 +31,8 @@ Large-scale AI training jobs span thousands of GPUs across multiple racks and ro
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides fault-domain maps showing that power and cooling domains are aligned with compute/network domains, no single fault domain exceeds 12.5% of total capacity, and a failure in one power or cooling domain affects at most one compute fault domain.
 2. **Partial Compliance:** Vendor provides fault-domain segmentation but alignment is incomplete, or a single domain exceeds 12.5% of cluster capacity.
 3. **Non-Compliance:** Power and cooling systems are not segmented into fault domains, or a single failure can affect multiple compute fault domains simultaneously.

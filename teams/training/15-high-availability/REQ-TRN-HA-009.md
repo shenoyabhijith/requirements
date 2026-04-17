@@ -29,6 +29,8 @@ When a failure affects a set of GPU compute nodes, only training jobs with nodes
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that a localized failure restarts only affected training jobs; unrelated jobs experience zero interruption; failure domain status is available to the orchestration platform; traffic isolation between concurrent jobs is implemented.
 2. **Partial Compliance:** Restart containment is implemented but failure domain status is not exported to the orchestrator, or traffic isolation between jobs is not fully verified.
 3. **Non-Compliance:** A localized failure causes restart of training jobs with no nodes in the failure domain, or no mechanism exists to contain restarts.

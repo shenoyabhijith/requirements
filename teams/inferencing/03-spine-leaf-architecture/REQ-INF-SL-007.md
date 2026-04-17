@@ -29,6 +29,8 @@ Inference services operate under strict availability and latency expectations. C
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates uniform path lengths within each tier, failover convergence within 50 milliseconds, and a single unified control plane with documented operational procedures.
 2. **Partial Compliance:** Vendor achieves uniform paths and convergence within 100 milliseconds, or uses a single control plane with minor exceptions for edge cases.
 3. **Non-Compliance:** Fabric exhibits multiple distinct path lengths within a tier, convergence exceeds 100 milliseconds, or requires multiple independent control planes.

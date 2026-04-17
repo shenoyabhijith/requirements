@@ -32,6 +32,8 @@ Uncontained airflow in high-density GPU environments leads to hot-air recirculat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor implements containment on all air-cooled rows with documented bypass airflow reduction of at least 80%, provides dual coolant distribution paths for liquid-cooled zones, installs bypass valves on all CDU connections, maintains 1.2 m service clearance, and requires blanking panels in unused rack positions.
 2. **Partial Compliance:** Vendor implements containment but does not achieve 80% bypass reduction, or liquid-cooled zones have single coolant distribution paths with bypass valves.
 3. **Non-Compliance:** No containment is implemented, or liquid-cooled zones have single distribution paths without bypass capability, or service clearances are less than 1.2 m.

@@ -31,6 +31,8 @@ Inference workloads exhibit variable demand patterns, with baseline steady-state
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates acceptance testing at both 80% steady-state and 100% burst-demand loads for at least 4 hours each, with all parameters within design range and zero adverse events.
 2. **Partial Compliance:** Vendor tests at one load level only, or test duration is less than 4 hours, or minor alarms occur during testing.
 3. **Non-Compliance:** Vendor does not perform load-level acceptance testing, or testing is conducted at significantly reduced capacity.

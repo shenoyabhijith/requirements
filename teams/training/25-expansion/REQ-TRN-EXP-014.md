@@ -29,6 +29,8 @@ Single points of failure introduced during expansion — such as temporarily con
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a process that prevents unapproved single points of failure during expansion, limits approved reductions to 8 hours, requires 30-minute rollback plans, and maintains a complete audit trail.
 2. **Partial Compliance:** Vendor has a process to manage temporary single points of failure but does not enforce duration limits or rollback requirements.
 3. **Non-Compliance:** Vendor expansion plan does not address single points of failure, or permits unapproved reductions in redundancy.

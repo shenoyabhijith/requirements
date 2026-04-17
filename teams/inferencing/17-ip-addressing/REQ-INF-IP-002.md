@@ -30,6 +30,8 @@ Multi-tenant inferencing environments serve multiple customers, models, or busin
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates at least 64 concurrent tenants with isolated VRF address space; overlapping IP ranges between tenants do not cause routing conflicts; tenant address space is fully isolated from management and underlay; IPAM tracks per-tenant allocations independently.
 2. **Partial Compliance:** Vendor supports per-tenant isolation but for fewer than 64 tenants, or does not permit overlapping address ranges between tenants.
 3. **Non-Compliance:** Vendor does not support per-tenant address isolation, or all tenants share a single routing domain.

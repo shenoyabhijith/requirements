@@ -28,6 +28,8 @@ Inference services operate under strict availability and latency requirements. D
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fault isolation completes within 10 minutes and repair within 45 minutes for all inference-critical components, with electronic fault isolation guides available at every maintenance access point, demonstrated during commissioning.
 2. **Partial Compliance:** Most components meet the time targets but specific components exceed thresholds, or documentation availability has gaps.
 3. **Non-Compliance:** Fault isolation or repair times routinely exceed specified thresholds, or fault isolation documentation is not available at maintenance access points.

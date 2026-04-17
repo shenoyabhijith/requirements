@@ -30,6 +30,8 @@ Fire protection systems require periodic inspection, testing, and maintenance pe
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All fire protection components meet specified access clearances; detection devices are accessible without scaffolding; control valves and pull stations are unobstructed; and maintenance can be performed without shutting down adjacent compute equipment.
 2. **Partial Compliance:** Most components are accessible but some detection devices or valves require temporary equipment relocation or scaffolding for access.
 3. **Non-Compliance:** Fire protection components are installed behind permanent infrastructure, or access requires shutdown of compute equipment.

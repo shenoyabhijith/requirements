@@ -30,6 +30,8 @@ Operators cannot verify that ECN thresholds, PFC watchdog timers, and buffer all
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates streaming export of all five required per-queue congestion counters for all lossless-priority ports at a 1-second interval, with counters verified against a controlled traffic load that generates PFC pauses, ECN marks, and tail drops. Peak queue depth values correlate with observed buffer utilization during microburst testing.
 2. **Partial Compliance:** Vendor exports some but not all five required counters, or exports them only at per-port (not per-queue) granularity, or supports a minimum interval greater than 1 second but not exceeding 5 seconds.
 3. **Non-Compliance:** Vendor cannot export per-queue congestion counters via streaming telemetry, or counters are available only through manual CLI polling or device-local logs.

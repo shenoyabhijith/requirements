@@ -30,6 +30,8 @@ Static ECMP distributes flows based on a hash of packet headers without consider
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates adaptive routing that detects congestion via queue depth, ECN rate, or link utilization and adjusts path selection within 10 milliseconds; a reordering mitigation mechanism is in place; per-path utilization and adaptive routing event counters are available via telemetry.
 2. **Partial Compliance:** Vendor supports adaptive routing but congestion response time exceeds 10 milliseconds, or reordering mitigation is absent, or adaptive routing telemetry is not available.
 3. **Non-Compliance:** Vendor does not support any form of congestion-aware path selection, and all forwarding decisions are based solely on static hash assignment.

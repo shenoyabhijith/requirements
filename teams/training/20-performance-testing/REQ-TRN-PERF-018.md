@@ -31,6 +31,8 @@ A fiber link that passes continuity testing may still have excessive loss due to
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** 100% of fiber links tested for insertion loss and return loss; all links within engineered budget with 3 dB margin; return loss meets connector-type specification; test equipment is calibrated; per-link results are documented.
 2. **Partial Compliance:** Testing covers less than 100% of links (but at least 90%), or some links are within budget but without 3 dB margin, or documentation is incomplete.
 3. **Non-Compliance:** Fiber acceptance testing is not performed, or fewer than 90% of links are tested, or links exceeding budget are placed into service without remediation.

@@ -29,6 +29,8 @@ Installing GPU compute nodes before the supporting power, cooling, and pathway i
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that power, cooling, and pathway infrastructure is commissioned at least 10 business days before compute installation, with power and cooling headroom of at least 15% and pathway spare capacity of at least 30%.
 2. **Partial Compliance:** Vendor aligns infrastructure with compute deployment but does not meet lead-time or headroom thresholds.
 3. **Non-Compliance:** Vendor installs compute before infrastructure is commissioned, or does not plan infrastructure alignment with cluster growth.

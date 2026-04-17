@@ -29,6 +29,8 @@ Placing new capacity into production without verifying operational readiness ris
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a formal ORR process with a defined checklist covering all required areas, mandatory multi-discipline participation, and a gate that prohibits production entry with any critical or high-severity open items.
 2. **Partial Compliance:** Vendor conducts readiness reviews but does not cover all checklist areas, or permits production entry with unresolved high-severity items.
 3. **Non-Compliance:** Vendor has no operational readiness review process, or new capacity is placed into production without formal review.

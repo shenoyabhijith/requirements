@@ -30,6 +30,8 @@ Training workloads run continuously for extended periods. Suppression activation
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Suppression activation is contained to the affected zone; agent migration to adjacent zones stays below 10% NOAEL; pressure transients do not exceed 0.1 psi in adjacent zones; power and HVAC shutdowns are zone-limited; and adjacent zones receive visual notification within 30 seconds.
 2. **Partial Compliance:** Suppression is generally zone-contained but power or HVAC shutdowns extend to adjacent zones, or agent migration testing has not been performed.
 3. **Non-Compliance:** Suppression activation causes forced shutdown or environmental disruption in adjacent training zones.

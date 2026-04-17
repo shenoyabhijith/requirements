@@ -28,6 +28,8 @@ Rapid equipment replacement depends on having tools and spare parts staged close
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Floor plans show dedicated staging areas within 50 meters of each major equipment zone, each at least 20 square meters, with provisions for secure storage of tools and spares.
 2. **Partial Compliance:** Staging areas exist but exceed 50 meters from some equipment zones, or are smaller than 20 square meters.
 3. **Non-Compliance:** No dedicated staging areas are provided, or staging areas are not shown in design documents.

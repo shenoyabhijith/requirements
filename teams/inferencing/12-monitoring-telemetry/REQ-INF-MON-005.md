@@ -29,6 +29,8 @@ In a 20,000-GPU inference environment, a fault affecting a single rack or leaf s
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates fault isolation to individual leaf, rack, or link level within 60 seconds, with a topology model that defines fault-domain boundaries and alarm context that includes domain identifier and service scope.
 2. **Partial Compliance:** Vendor can isolate faults to a pod or service block but not to individual leaf or rack level, or fault localization exceeds 60 seconds.
 3. **Non-Compliance:** Vendor provides only device-level alarms with no topology-aware fault-domain context, or cannot localize faults below the pod or fabric level.

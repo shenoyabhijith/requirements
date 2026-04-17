@@ -29,6 +29,8 @@ Training clusters are sensitive to accidental power interruption, cable disturba
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a controlled work permit process for all construction within 20 meters of live training infrastructure, with 24-hour advance notification, complete permit documentation, and on-site supervision.
 2. **Partial Compliance:** Vendor has a work permit process but does not enforce the 20-meter control zone or 24-hour notification requirement.
 3. **Non-Compliance:** Vendor has no controlled work permit process for construction near live training infrastructure.

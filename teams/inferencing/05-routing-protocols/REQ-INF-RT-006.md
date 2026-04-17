@@ -29,6 +29,8 @@ Large inference platforms serve many models across different GPU pools — some 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** At least 50 BGP community values supported; communities used for route filtering and traffic steering; community assignment automatable; standard, extended, or large community format supported.
 2. **Partial Compliance:** Community-based steering is supported but with fewer than 50 values, or automation is not available.
 3. **Non-Compliance:** No BGP community support for traffic steering, or all inference traffic uses static routing to model clusters.

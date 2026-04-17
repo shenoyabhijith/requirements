@@ -29,6 +29,8 @@ Training collective operations such as all-reduce are extremely sensitive to jit
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates physically separate backend and frontend networks with dedicated switches, cabling, and NICs for each domain, verified under simultaneous all-reduce and frontend storage I/O traffic load.
 2. **Partial Compliance:** Vendor provides logical separation on shared physical infrastructure with strict traffic isolation guarantees, but cannot demonstrate zero cross-domain impact under worst-case concurrent load.
 3. **Non-Compliance:** Backend and frontend traffic share physical links without isolation, or frontend congestion measurably impacts backend collective-operation throughput or latency.

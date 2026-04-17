@@ -30,6 +30,8 @@ Construction near live training clusters introduces risks including accidental p
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates a documented work authorization process for construction within 15 meters of live training infrastructure, with physical barriers, scope-limited credentials, and continuous boundary surveillance.
 2. **Partial Compliance:** Vendor has a work authorization process but does not enforce physical barriers or issues credentials that are valid in production zones.

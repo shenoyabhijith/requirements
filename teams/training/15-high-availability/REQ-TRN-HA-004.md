@@ -30,6 +30,8 @@ Hardware failures are routine in a fabric with thousands of links, transceivers,
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates continued fabric operation after a single link, transceiver, or switch failure; failure domains are documented with blast-radius analysis; all failures are detected and alerted within 60 seconds; no traffic blackholing occurs.
 2. **Partial Compliance:** Fabric tolerates single-component failures but failure domains are not documented, or alerting exceeds 60 seconds, or transient blackholing occurs during convergence.
 3. **Non-Compliance:** A single link, transceiver, or switch failure causes fabric-level outage or uncontrolled traffic loss beyond the convergence window.

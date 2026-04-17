@@ -30,6 +30,8 @@ Inference workloads serve latency-sensitive client requests and require predicta
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates deterministic optical connectivity across all four tiers with per-link rates at or above 400 Gbps and measured latency variation within 10% across parallel paths in each tier.
 2. **Partial Compliance:** Vendor meets bandwidth requirements but latency variation is between 10% and 20% in one or two tiers, or one tier uses a lower data rate with documented justification.
 3. **Non-Compliance:** Vendor cannot demonstrate 400 Gbps per-link capacity, or latency variation exceeds 20% in any tier, or connectivity to one or more tiers is undefined.

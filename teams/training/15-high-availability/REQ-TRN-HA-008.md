@@ -29,6 +29,8 @@ Distributed training collective operations (AllReduce, AllGather) involve thousa
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that a single link or switch failure does not terminate any active training job; collective throughput recovers to at least 90% within 5 seconds; no participating node becomes unreachable.
 2. **Partial Compliance:** Training jobs survive single failures but throughput recovery takes 5-30 seconds, or recovery reaches only 80-89% of pre-failure rate.
 3. **Non-Compliance:** A single link or switch failure causes training job termination, or collective throughput does not recover within 30 seconds.

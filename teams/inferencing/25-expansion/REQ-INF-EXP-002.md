@@ -29,6 +29,8 @@ Inference services require high availability and predictable blast radius during
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a modular service-block model with blocks of 128 to 1,024 GPUs, each aligned to a single fault domain, internally complete, and with failure blast radius limited to 5% or less of total inference capacity.
 2. **Partial Compliance:** Vendor uses a modular approach but blocks share dependencies across fault domains, or blast radius exceeds 5%.
 3. **Non-Compliance:** Vendor does not use fault-domain-aligned service blocks for inference growth.

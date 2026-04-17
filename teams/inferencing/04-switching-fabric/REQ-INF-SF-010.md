@@ -30,6 +30,8 @@ While cut-through forwarding is the primary mode for AI fabric switches, certain
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates store-and-forward latency of 5 microseconds or less per hop with 9000-byte frames at 400 Gbps or above under conditions where cut-through is unavailable, with documented conditions that trigger store-and-forward fallback.
 2. **Partial Compliance:** Store-and-forward latency is between 5 and 8 microseconds per hop, or the conditions triggering fallback are not fully documented.
 3. **Non-Compliance:** Store-and-forward latency exceeds 8 microseconds per hop with 9000-byte frames at 400 Gbps, or the switch does not support graceful fallback from cut-through to store-and-forward.

@@ -30,6 +30,8 @@ A switch failure is more disruptive than a single link failure because every pre
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates that upon a single leaf or spine switch failure, ECMP forwarding to all reachable destinations reconverges within 500 milliseconds, with convergence time independent of the number of prefixes withdrawn, using hardware-offloaded failure detection.
 2. **Partial Compliance:** Vendor achieves reconvergence within 1 second, or convergence time scales with prefix count but remains under 500 milliseconds at the required fabric scale.

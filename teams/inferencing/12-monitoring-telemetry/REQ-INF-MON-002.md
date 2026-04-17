@@ -30,6 +30,8 @@ Multi-tenant inference environments serve different models and customers with va
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates per-service and per-tenant telemetry for latency, saturation, failure, and availability metrics across at least 64 contexts per leaf switch, exported at intervals of 10 seconds or less.
 2. **Partial Compliance:** Vendor supports per-service or per-tenant granularity but not both, or supports fewer than 64 contexts per leaf switch.
 3. **Non-Compliance:** Vendor provides only aggregate metrics with no per-service or per-tenant breakdown.

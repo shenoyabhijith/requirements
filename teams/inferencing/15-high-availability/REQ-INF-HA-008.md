@@ -29,6 +29,8 @@ Inference gateways and front-end load balancers are the entry point for all clie
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Gateways are deployed across at least 2 independent physical locations with independent power, cooling, and network; client traffic is distributed; loss of one location does not cause unavailability.
 2. **Partial Compliance:** Gateways are in multiple locations but share some infrastructure (e.g., common power feed or ToR switch).
 3. **Non-Compliance:** All gateways are in a single rack or zone, or no physical diversity exists.

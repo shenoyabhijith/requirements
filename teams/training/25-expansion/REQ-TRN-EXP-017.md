@@ -29,6 +29,8 @@ Training clusters scale most efficiently when growth occurs in standardized incr
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a pod-based or block-based deployment model with units of 256 to 2,048 GPUs, each internally complete across all subsystems, following a consistent template, and integrable within 5 business days of commissioning.
 2. **Partial Compliance:** Vendor uses a modular deployment approach but unit sizes fall outside the specified range, or integration exceeds 5 business days.
 3. **Non-Compliance:** Vendor does not use a standardized deployment unit model for training infrastructure growth.

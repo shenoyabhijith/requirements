@@ -30,6 +30,8 @@ Inference traffic patterns are inherently bursty. Product launches, viral events
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that the load balancer absorbs traffic at 200% of the configured steady-state rate for at least 5 seconds with zero request drops. Queued requests are forwarded within 10 seconds or returned with a configurable timeout response.
 2. **Partial Compliance:** Vendor absorbs bursts of at least 150% of steady-state rate for 5 seconds without drops, or absorbs 200% for less than 5 seconds but at least 2 seconds.
 3. **Non-Compliance:** Vendor load balancer drops requests immediately when traffic exceeds steady-state rate, or cannot sustain bursts above 150% for any duration.

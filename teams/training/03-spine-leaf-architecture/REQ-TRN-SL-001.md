@@ -29,6 +29,8 @@ Distributed training workloads generate intensive east-west traffic during colle
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor proposes a spine-leaf Clos architecture with documented uniform hop count for all leaf-to-leaf paths, covering the full GPU compute environment.
 2. **Partial Compliance:** Vendor proposes a spine-leaf architecture but introduces asymmetric paths or exceptions for certain traffic classes without engineering justification.
 3. **Non-Compliance:** Vendor proposes a non-Clos topology (e.g., traditional three-tier core-aggregation-access) or a topology with variable hop counts and no mitigation plan.

@@ -29,6 +29,8 @@ If the network cannot distinguish real-time inference requests from batch scorin
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** At least 6 traffic types are distinguishable via unique DSCP markings applied at the source; markings are consistent across 100% of hosts; classification is documented.
 2. **Partial Compliance:** Traffic types are distinguishable but markings are applied at the switch rather than the source, or fewer than 6 types are classified.
 3. **Non-Compliance:** No traffic classification exists, or real-time and batch inference traffic are indistinguishable.

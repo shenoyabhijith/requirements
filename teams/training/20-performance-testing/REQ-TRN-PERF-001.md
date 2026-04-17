@@ -30,6 +30,8 @@ All-reduce is the dominant collective operation in distributed training, synchro
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates NCCL all-reduce bus bandwidth ≥ 90% of theoretical link speed at 256 MB message size across ≥ 1,024 GPU compute nodes, with test logs and methodology provided.
 2. **Partial Compliance:** Vendor demonstrates ≥ 90% bus bandwidth at small scale (fewer than 1,024 nodes) or at message sizes smaller than 256 MB, but cannot provide pod-scale results; or achieves ≥ 80% bus bandwidth at full pod scale.

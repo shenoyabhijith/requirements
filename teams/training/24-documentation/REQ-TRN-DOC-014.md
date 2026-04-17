@@ -30,6 +30,8 @@ During incident response in a facility with 20,000 GPUs, operations teams need i
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Documentation is stored in a version-controlled, access-logged system with full-text search, and a timed demonstration confirms that any individual document can be retrieved within 2 minutes.
 2. **Partial Compliance:** Documentation is stored in a version-controlled system, but access logging or full-text search is incomplete, or retrieval time exceeds 2 minutes but is within 5 minutes.
 3. **Non-Compliance:** Documentation is not stored in a version-controlled system, or no access logging exists, or retrieval time exceeds 5 minutes.

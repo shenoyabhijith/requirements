@@ -28,6 +28,8 @@ Temporary conditions that persist beyond their intended duration become undocume
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a change management process that logs all temporary conditions before installation, enforces removal within 30 days of phase completion, and includes a post-phase audit confirming no unresolved temporary conditions remain.
 2. **Partial Compliance:** Vendor documents temporary conditions but does not enforce a removal deadline or does not conduct post-phase audits.
 3. **Non-Compliance:** Vendor has no process for tracking or removing temporary conditions introduced during expansion.

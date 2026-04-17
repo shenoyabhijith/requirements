@@ -29,6 +29,8 @@ QoS policies configured on individual devices may interact in unexpected ways wh
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** QoS is validated host-to-host across at least 3 representative paths; each traffic class is tested independently; DSCP, queue assignment, scheduling, PFC, ECN, and latency are verified; validation is completed before production deployment.
 2. **Partial Compliance:** Validation covers fewer than 3 paths, or not all traffic classes are tested, or validation occurs after production deployment begins.
 3. **Non-Compliance:** No host-to-host QoS validation is performed, or validation is limited to individual device configuration checks.

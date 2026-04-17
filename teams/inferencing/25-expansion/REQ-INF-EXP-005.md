@@ -30,6 +30,8 @@ Inference operations depend on clear service-zone boundaries and ownership assig
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers updated topology diagrams, dependency maps, service-zone definitions, and ownership assignments before new inference capacity enters production, with formal acceptance by the operations team.
 2. **Partial Compliance:** Vendor delivers updated documentation but after new capacity has entered production, or documentation is incomplete for some areas.
 3. **Non-Compliance:** Vendor does not update documentation after inference expansion.

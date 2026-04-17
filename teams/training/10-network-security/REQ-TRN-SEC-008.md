@@ -30,6 +30,8 @@ Training clusters process high-value intellectual property including proprietary
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates hardware root of trust, full secure boot chain verification, cryptographic firmware signing, and OCP S.A.F.E. assessment for all switch and DPU firmware. Vendor provides NIST SP 800-193 alignment documentation.
 2. **Partial Compliance:** Vendor provides secure boot and firmware signing but has not completed OCP S.A.F.E. assessment, or hardware root of trust is absent on some device types.

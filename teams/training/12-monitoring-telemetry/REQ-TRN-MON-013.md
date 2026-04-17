@@ -30,6 +30,8 @@ AI training workloads generate bursty traffic patterns during collective operati
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 1-second or faster sampling for all critical metrics, configurable sampling for steady-state metrics, and event-driven telemetry for state transitions.
 2. **Partial Compliance:** Vendor supports 1-second sampling for some but not all critical metrics, or event-driven telemetry is not available.
 3. **Non-Compliance:** Vendor minimum sampling interval exceeds 1 second for critical metrics or supports only polling-based collection.

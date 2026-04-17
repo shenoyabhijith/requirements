@@ -29,6 +29,8 @@ Misalignment between network fault domains and facility infrastructure boundarie
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a fault-domain map showing one-to-one alignment between network pods and facility infrastructure zones (power and cooling), with no cross-domain dependencies, and minimum 2N power redundancy per network pod.
 2. **Partial Compliance:** Vendor demonstrates alignment for most pods but identifies minor boundary mismatches with documented risk acceptance and mitigation measures.
 3. **Non-Compliance:** Network fault domains span multiple electrical or cooling zones without mitigation, or vendor does not provide a fault-domain alignment analysis.

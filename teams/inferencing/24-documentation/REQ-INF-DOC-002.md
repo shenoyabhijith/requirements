@@ -29,6 +29,8 @@ Inference service domains depend on reliable electrical power, adequate cooling,
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All four dependency categories are documented for 100% of inference service domains, each dependency references specific equipment identifiers, and shared infrastructure is explicitly identified.
 2. **Partial Compliance:** At least three of four dependency categories are documented, or coverage is at least 90% of inference service domains, with a completion plan within 30 days.
 3. **Non-Compliance:** Fewer than three dependency categories are documented, or coverage falls below 90% of inference service domains.

@@ -29,6 +29,8 @@ Reactive congestion management — waiting until a training job fails or degrade
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** System monitors congestion indicators over rolling windows and generates alerts within 10 seconds when thresholds are exceeded for 60 consecutive seconds; alert thresholds are configurable; operators receive actionable alerts before training job degradation.
 2. **Partial Compliance:** Trend-based alerting is available but thresholds are not configurable, or alert delivery exceeds 10 seconds.
 3. **Non-Compliance:** No trend-based congestion alerting is available, or congestion is only detected after training job performance has degraded.

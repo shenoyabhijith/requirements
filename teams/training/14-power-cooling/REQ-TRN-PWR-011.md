@@ -31,6 +31,8 @@ Room dimensions, structural floor loading, and pathway penetrations are among th
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides floor plans and structural calculations demonstrating that electrical rooms, mechanical rooms, and CDU spaces accommodate full 30,000-GPU buildout equipment, with conduit, cable tray, and piping penetrations pre-installed or sleeved, and floor loading rated at minimum 2,500 kg/m².
 2. **Partial Compliance:** Vendor sizes rooms for full buildout but pathways or penetrations are not pre-provisioned, or floor loading documentation is incomplete.
 3. **Non-Compliance:** Rooms are sized only for initial-phase equipment, or structural capacity is insufficient for full buildout equipment loads.

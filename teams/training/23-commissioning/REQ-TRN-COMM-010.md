@@ -30,6 +30,8 @@ Unresolved deficiencies that carry forward into production become latent risks. 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a deficiency tracking process with documented classification, correction, re-testing, and a zero-critical-open gate at final acceptance.
 2. **Partial Compliance:** Vendor tracks deficiencies but does not require re-testing after correction, or permits critical deficiencies to remain open at acceptance.
 3. **Non-Compliance:** Vendor does not maintain a formal deficiency log, or does not require resolution before acceptance.

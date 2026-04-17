@@ -30,6 +30,8 @@ Full-mesh traffic patterns represent the worst-case bandwidth demand on a non-bl
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates zero packet loss at 100% line rate under full-mesh traffic sustained for at least 60 seconds across all frame sizes (64B, 1518B, 9000B).
 2. **Partial Compliance:** Zero packet loss at 100% line rate for jumbo frames (9000B) but measurable loss (less than 0.001%) at minimum frame size (64B) due to packet-per-second limitations.
 3. **Non-Compliance:** Fabric cannot sustain line-rate forwarding under full-mesh traffic, or packet loss exceeds 0.001% at any frame size.

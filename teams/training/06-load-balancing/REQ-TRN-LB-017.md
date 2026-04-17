@@ -29,6 +29,8 @@ Standard ECMP rehashes all flows across the remaining paths when a link fails, c
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that a link failure reassigns only flows mapped to the failed path while preserving all other flow-to-path assignments; reassignment completes within 50 milliseconds; link restoration does not disrupt existing flow mappings; resilient hash table supports at least 1,000,000 concurrent flows.
 2. **Partial Compliance:** Vendor supports resilient hashing but reassignment time exceeds 50 milliseconds, or link restoration causes partial flow disruption, or hash table capacity is below 1,000,000 entries.
 3. **Non-Compliance:** Vendor uses standard ECMP rehashing that reassigns all flows upon any link failure, or does not support resilient hashing.

@@ -31,6 +31,8 @@ Training has explicit switch failure recovery requirements (TRN-PERF-009) but in
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fabric reconverges within 5 seconds of switch failure; inference throughput recovers to at least 90% within 10 seconds; request drop rate is below 1%; tested under 50% frontend load for both leaf and spine failure scenarios.
 2. **Partial Compliance:** Reconvergence takes 5-15 seconds, or throughput recovery reaches only 80-89%, or only one switch failure type (leaf or spine) is tested.
 3. **Non-Compliance:** Reconvergence exceeds 15 seconds, or throughput recovery is below 80%, or switch failure testing is not performed.

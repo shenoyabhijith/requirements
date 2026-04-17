@@ -30,6 +30,8 @@ Complete fire and life safety documentation enables the facility operations team
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Turnover package includes all specified documentation categories; delivered in PDF and native format within 30 days of substantial completion; as-built drawings reflect installed conditions; and a document retention policy is in place.
 2. **Partial Compliance:** Turnover package is delivered but is missing one or more documentation categories, or delivery exceeds 30 days.
 3. **Non-Compliance:** No formal turnover package for fire and life safety documentation, or critical documents (as-builts, commissioning records) are absent.

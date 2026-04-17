@@ -29,6 +29,8 @@ GPU-Direct RDMA eliminates CPU-mediated data copies between GPU memory and the N
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates GPU-Direct RDMA transfers between remote GPU memories across the network without CPU involvement, verified with RDMA bandwidth and latency benchmarks showing NIC-to-GPU direct path utilization.
 2. **Partial Compliance:** GPU-Direct RDMA is supported but requires specific PCIe topology constraints that limit deployment flexibility, or achieves less than 90% of theoretical line-rate throughput for GPU-to-GPU RDMA transfers.
 3. **Non-Compliance:** Backend NICs do not support GPU-Direct RDMA, or all inter-node GPU communication requires CPU-mediated memory copies.

@@ -29,6 +29,8 @@ ECN‑enabled congestion control
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 Full: Meets throughput and loss targets
 
 Partial: Throughput <3 Tbps

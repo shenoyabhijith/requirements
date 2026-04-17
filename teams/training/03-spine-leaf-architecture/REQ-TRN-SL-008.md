@@ -29,6 +29,8 @@ In a properly designed Clos fabric, spine switches provide equal-cost paths betw
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that loss of a single spine switch reduces aggregate bandwidth by exactly 1/N, with no packet loss or session resets on unaffected paths after the convergence window (not exceeding 1 second).
 2. **Partial Compliance:** Vendor demonstrates proportional bandwidth reduction but convergence time exceeds 1 second (up to 3 seconds), or minor transient packet loss occurs on unaffected paths during convergence.
 3. **Non-Compliance:** Loss of a single spine switch causes cascading failures, persistent packet loss on unaffected paths, or bandwidth reduction greater than 1/N.

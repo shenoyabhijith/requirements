@@ -30,6 +30,8 @@ Inferencing clusters with 20,000 GPU compute nodes plus network switches and man
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides DHCP infrastructure supporting 25,000+ concurrent leases with hot-standby failover within 30 seconds, and DNS with forward and reverse records for all management endpoints. Both services are hosted on the OOB management network.
 2. **Partial Compliance:** Vendor provides DHCP at the required scale but without hot-standby redundancy, or DNS covers only forward resolution without reverse records, or failover exceeds 30 seconds.

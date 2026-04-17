@@ -29,6 +29,8 @@ Inconsistent naming across infrastructure elements creates ambiguity during oper
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** A naming convention document is delivered, and 100% of documented elements across all eight element types conform to the convention with no duplicate names within scope.
 2. **Partial Compliance:** A naming convention document is delivered, and at least 95% of documented elements conform, with a remediation plan for non-conforming elements.
 3. **Non-Compliance:** No naming convention document exists, or fewer than 95% of documented elements conform to any consistent standard.

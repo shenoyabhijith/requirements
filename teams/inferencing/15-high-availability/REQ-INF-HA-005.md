@@ -29,6 +29,8 @@ When a failure removes some GPU compute capacity from the serving pool, the rema
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Throughput reduces proportionally to lost capacity (within ±10%); no cascade failures occur on surviving backends; overload protection prevents secondary failures; throughput recovers within 30 seconds of restoration.
 2. **Partial Compliance:** Graceful degradation occurs but throughput reduction exceeds proportional expectation by more than 10%, or recovery exceeds 30 seconds.
 3. **Non-Compliance:** A partial failure causes full service interruption, or no graceful degradation mechanism exists.

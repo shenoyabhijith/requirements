@@ -29,6 +29,8 @@ Expansion becomes costly and disruptive when space, power, cooling, or pathway c
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides design documentation showing reserved floor space, power capacity (at least 50% above initial), cooling capacity (at least 50% above initial), and cable pathway capacity (at least 40% spare) for all planned expansion phases, with physical or administrative protections against premature consumption.
 2. **Partial Compliance:** Vendor reserves some but not all resource categories, or reserved capacity falls below the specified thresholds.
 3. **Non-Compliance:** Vendor does not document or protect reserved capacity for expansion phases.

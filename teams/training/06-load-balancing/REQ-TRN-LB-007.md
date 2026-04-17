@@ -29,6 +29,8 @@ Certain services in a GPU compute environment benefit from application-layer tra
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates Layer 7 load balancing with support for HTTP/1.1, HTTP/2, and HTTPS; content-based routing using URL path, headers, or metadata; TLS 1.3 termination at 50 Gbps or greater; and application policy enforcement including rate limiting and connection throttling.
 2. **Partial Compliance:** Vendor supports Layer 7 load balancing but with limited protocol coverage (e.g., HTTP/1.1 only), TLS throughput below 50 Gbps, or missing one or more policy types.
 3. **Non-Compliance:** Vendor does not support Layer 7 load balancing in any form.

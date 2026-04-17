@@ -30,6 +30,8 @@ Construction and expansion phases are periods of elevated security risk due to i
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates that access control, surveillance, and intrusion detection remain at 100% availability in production zones during construction, with documented security continuity plans and temporary measures for affected boundaries.
 2. **Partial Compliance:** Vendor maintains most security controls but allows temporary gaps in surveillance or intrusion detection in production zones during construction.

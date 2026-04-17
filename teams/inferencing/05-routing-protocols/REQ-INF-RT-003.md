@@ -29,6 +29,8 @@ Inference workloads are frequently scheduled, migrated, or scaled across racks b
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates the same gateway IP and MAC address active on every leaf within a tenant segment; inference endpoints migrated between racks maintain connectivity without re-learning the gateway; anycast gateway operates across all tenant VRFs simultaneously.
 2. **Partial Compliance:** Vendor supports anycast gateway but only on a subset of leaves or VRFs, or a brief traffic disruption occurs during workload migration.
 3. **Non-Compliance:** Vendor uses a primary/backup gateway model requiring failover, or the gateway IP/MAC differs across leaf switches.

@@ -29,6 +29,8 @@ When traffic crosses a boundary — entering the fabric from a service mesh, tra
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All remarking points are documented with source/destination values; translations are validated via packet capture or telemetry; a complete translation table exists; changes require validation.
 2. **Partial Compliance:** Remarking points are documented but not validated, or the translation table is incomplete.
 3. **Non-Compliance:** Remarking occurs without documentation, or translations are not validated.

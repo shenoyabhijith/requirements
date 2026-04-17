@@ -30,6 +30,8 @@ Inferencing clusters serve multiple tenants on shared infrastructure, where each
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates per-tenant VRF and VXLAN VNI isolation with ingress ACLs, achieving zero cross-tenant leakage under normal operation and during simulated link or switch failures. At least 64 concurrent tenants are supported.
 2. **Partial Compliance:** Vendor provides VXLAN VNI separation but without per-tenant VRF or ingress ACLs, or cross-tenant isolation is not verified during failure scenarios, or tenant scale is below 64.

@@ -32,6 +32,8 @@ Visibility into power and cooling performance is essential for capacity planning
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** All power and cooling equipment exports the specified metrics at 30-second or shorter intervals via at least one of the specified protocols, with data retained at full resolution for a minimum of 90 days and integrated into the site monitoring framework.
 2. **Partial Compliance:** Most equipment exports telemetry but some components lack protocol support or exceed the 30-second interval, or data retention is less than 90 days.
 3. **Non-Compliance:** Power and cooling equipment does not export telemetry via standard protocols, or telemetry is not integrated into the site monitoring framework.

@@ -30,6 +30,8 @@ Concentrating too many fiber paths in a single physical pathway creates a large 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a blast radius analysis for all shared pathways, no single pathway failure affects more than 25% of links in any tier, and at least two physically diverse routes exist for all backbone trunks.
 2. **Partial Compliance:** Vendor provides blast radius documentation but one or two pathway segments affect between 25% and 35% of links in a tier, or pathway diversity covers at least 80% of backbone trunks.
 3. **Non-Compliance:** Vendor does not provide blast radius analysis, or a single pathway failure can affect more than 35% of links in any tier, or no pathway diversity exists for backbone trunks.

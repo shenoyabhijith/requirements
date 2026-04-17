@@ -29,6 +29,8 @@ In multi-tenant inference environments, one tenant's traffic burst — a large b
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** When one tenant generates 200% of allocated bandwidth, other tenants experience no more than 10% P99 latency degradation; isolation is verified with at least 4 concurrent tenants; per-tenant queue separation or rate limiting is deployed.
 2. **Partial Compliance:** Latency degradation is between 10% and 20%, or isolation is verified with fewer than 4 tenants.
 3. **Non-Compliance:** Noisy-neighbor congestion causes more than 20% latency degradation on other tenants, or no isolation mechanism exists.

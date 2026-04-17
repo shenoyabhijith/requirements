@@ -30,6 +30,8 @@ Phased datacenter construction creates periods where construction activity and l
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Life safety systems remain operational in all occupied areas during construction and expansion; impairment management procedures are documented and filed with the AHJ; fire watch is deployed for any impairment; and system restoration is verified by functional test.
 2. **Partial Compliance:** Impairment management procedures exist but fire watch response times or impairment notification times exceed specified thresholds.
 3. **Non-Compliance:** Life safety systems are disabled during construction without fire watch or impairment management plan.

@@ -30,6 +30,8 @@ Inference services grow as new models are deployed and client demand increases. 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a cabling plant sized for 50% service growth, 30% burst headroom, and 800 Gbps link-speed migration without fiber re-pull, using fiber types and strand counts compatible with IEEE 802.3df 800G specifications.
 2. **Partial Compliance:** Vendor supports 50% growth and burst headroom but 800 Gbps migration requires partial fiber upgrades in select pathways, or burst headroom is between 20% and 30%.
 3. **Non-Compliance:** Vendor's plant does not support 50% growth without re-architecture, burst headroom is below 20%, or 800 Gbps migration requires wholesale fiber replacement.

@@ -30,6 +30,8 @@ Training collective operations such as all-reduce create synchronized incast pat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates leaf switches with at least 128 MB shared buffer and spine switches with at least 256 MB shared buffer, using a shared memory architecture, verified under 128:1 incast representative of all-reduce traffic.
 2. **Partial Compliance:** Leaf switches provide between 64 MB and 128 MB of shared buffer, or spine switches provide between 128 MB and 256 MB, with demonstrated PFC pause mitigation under incast conditions.
 3. **Non-Compliance:** Leaf switch shared buffer falls below 64 MB, or spine switch shared buffer falls below 128 MB, or the switch architecture relies on per-port dedicated buffers without shared pool capability.

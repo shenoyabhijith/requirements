@@ -29,6 +29,8 @@ Each GPU in a distributed inference deployment must have a dedicated network pat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a 1:1 NIC-to-GPU mapping with each NIC providing dedicated 400 Gbps or greater bandwidth to its assigned GPU, with direct PCIe connectivity and no shared NIC resources between GPUs.
 2. **Partial Compliance:** Vendor provides 1:1 NIC-to-GPU mapping but NICs share PCIe root complexes or bus bandwidth, resulting in measurable contention under concurrent GPU communication.
 3. **Non-Compliance:** NIC-to-GPU ratio is less than 1:1 (e.g., 4 NICs shared across 8 GPUs), or NIC bandwidth is shared across multiple GPUs.

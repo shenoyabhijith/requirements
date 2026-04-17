@@ -32,6 +32,8 @@ Large-scale AI training jobs run continuously for days or weeks at near-maximum 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates through thermal modeling or commissioning test data that all rack inlet temperatures remain at or below 27°C during 72 continuous hours of 100% GPU utilization, with cooling plant sized for the local 0.4% annual design temperature.
 2. **Partial Compliance:** Vendor meets the temperature requirement for shorter durations (less than 72 hours) or under less than 100% GPU utilization, or cooling plant is sized for a less conservative design temperature.
 3. **Non-Compliance:** Vendor cannot demonstrate that rack inlet temperatures remain within the ASHRAE A1 recommended envelope under sustained full load, or cooling capacity is sized for average rather than peak load.

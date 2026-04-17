@@ -29,6 +29,8 @@ Large-scale training jobs span thousands of GPUs and depend on continuous backbo
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides physically diverse redundant pathways for all backbone and spine-tier links, with primary and redundant paths routed through separate fire zones or maintaining at least 3 m separation, and documents single-event survivability for all redundant path pairs.
 2. **Partial Compliance:** Vendor provides diverse pathways for most backbone links but some spine-tier links share a common pathway segment, or separation is less than 3 m in constrained areas with documented mitigation.
 3. **Non-Compliance:** Vendor does not provide physically diverse pathways for backbone links, or primary and redundant paths share common trays or conduits with no diversity.

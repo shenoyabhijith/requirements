@@ -29,6 +29,8 @@ Training collective operations generate elephant flows with low entropy in RDMA 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates at least 64-way ECMP with adaptive routing or packet spraying enabled, achieving link utilization variance of 10% or less across spine links under all-reduce training traffic patterns.
 2. **Partial Compliance:** 64-way ECMP is supported but adaptive routing is not available; static ECMP achieves utilization variance of 15% or less. Or adaptive routing is supported but ECMP width is between 32 and 64.
 3. **Non-Compliance:** ECMP path count is below 32, or link utilization variance exceeds 25% under training collective traffic, indicating persistent hash polarization.

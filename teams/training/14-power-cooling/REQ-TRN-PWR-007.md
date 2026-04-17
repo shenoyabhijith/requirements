@@ -31,6 +31,8 @@ AI training jobs running across thousands of GPUs represent significant compute 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates through single-line diagrams and failure-mode analysis that no single major component failure causes loss of power or cooling to more than 12.5% of total production capacity, and that N+1 redundancy exists for all specified component classes.
 2. **Partial Compliance:** Vendor provides N+1 redundancy for most component classes but one class (e.g., CDUs) lacks N+1 protection, or a single failure could affect more than 12.5% but less than 25% of production capacity.
 3. **Non-Compliance:** A single major component failure can result in loss of power or cooling to the entire production environment, or no redundancy analysis is provided.

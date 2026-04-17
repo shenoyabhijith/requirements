@@ -29,6 +29,8 @@ Misalignment between electrical capacity and cooling capacity at any tier create
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates a coordinated design where electrical and mechanical capacity are within 5% at each distribution tier, diversity factors are derived from a common load model, and expansion increments for both disciplines are synchronized.
 2. **Partial Compliance:** Vendor demonstrates coordination at most tiers but has a capacity mismatch exceeding 5% at one tier, or expansion increments are not fully synchronized.
 3. **Non-Compliance:** Electrical and mechanical designs are produced independently with no demonstrated capacity alignment or synchronized growth plan.

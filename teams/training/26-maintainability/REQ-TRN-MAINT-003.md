@@ -28,6 +28,8 @@ Dense GPU compute environments pack substantial power, cooling, and networking e
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Floor plans and elevation drawings confirm a minimum of 1 meter clearance on all serviceable sides of every maintainable equipment item, verified during design review and commissioning.
 2. **Partial Compliance:** Most equipment meets the 1-meter clearance requirement, but specific locations have documented exceptions with alternative access provisions.
 3. **Non-Compliance:** Equipment clearances are below 1 meter on serviceable sides with no documented alternative access provisions.

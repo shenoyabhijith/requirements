@@ -33,6 +33,8 @@ Accurate as-built documentation is essential for ongoing operations, capacity pl
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers all specified as-built documentation within 30 days of each phase, in both electronic and printable formats, including optical loss test results for every link, and commits to updating records within 30 days of any change.
 2. **Partial Compliance:** Vendor delivers documentation within 60 days, or provides most deliverables but omits fiber strand maps or test results for some links.
 3. **Non-Compliance:** Vendor does not provide as-built documentation, delivers it more than 60 days after phase completion, or provides only partial records without test results.

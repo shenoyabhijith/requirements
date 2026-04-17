@@ -30,6 +30,8 @@ High-density 400 Gbps and 800 Gbps transceivers generate significant heat, with 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that all transceiver bays maintain operating temperatures within manufacturer limits at full port utilization, provides thermal analysis or test data, and confirms individual transceiver hot-swap capability without powering down adjacent ports.
 2. **Partial Compliance:** Vendor meets thermal requirements at partial port utilization (75% or more) but cannot guarantee full utilization temperatures, or hot-swap requires temporary disruption to one adjacent port.
 3. **Non-Compliance:** Vendor cannot demonstrate thermal compliance at full port utilization, or transceiver replacement requires powering down multiple adjacent ports.

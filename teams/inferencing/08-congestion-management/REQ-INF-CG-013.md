@@ -29,6 +29,8 @@ A network congestion event only matters if it affects application performance. O
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Network and application metrics are time-aligned to 1-second accuracy; all devices use NTP/PTP; metrics are exportable to a common platform; correlation by port, rack, pod, tenant, and service is supported.
 2. **Partial Compliance:** Time alignment is coarser than 1 second (up to 5 seconds), or correlation dimensions are limited (e.g., port only, not tenant).
 3. **Non-Compliance:** No capability exists to correlate network congestion with application performance, or time synchronization is not deployed.

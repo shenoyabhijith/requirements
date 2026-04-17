@@ -30,6 +30,8 @@ Training cluster provisioning and recovery operations depend on reliable DHCP an
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides DHCP supporting 25,000+ concurrent leases with hot-standby failover within 30 seconds, and DNS with forward and reverse records for all management endpoints. Services run on the OOB management network.
 2. **Partial Compliance:** Vendor provides DHCP at the required scale but without hot-standby redundancy, or DNS lacks reverse records, or failover exceeds 30 seconds.

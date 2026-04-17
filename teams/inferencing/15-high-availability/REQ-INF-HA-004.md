@@ -30,6 +30,8 @@ Inference services serve external clients who expect continuous availability. A 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No single element failure causes inference service unavailability; load balancers, gateways, service nodes, and fabric elements are all redundant; a documented SPOF analysis with mitigations is provided.
 2. **Partial Compliance:** Most elements are redundant but one element (e.g., a shared management node) remains a single point of failure with documented risk acceptance.
 3. **Non-Compliance:** One or more single points of failure exist without documentation or mitigation.

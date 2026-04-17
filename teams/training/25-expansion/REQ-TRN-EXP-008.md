@@ -29,6 +29,8 @@ Construction activities generate airborne particulates, mechanical vibration, an
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates dust control to ISO 14644-1 Class 8, vibration limits of 0.5 mm/s or less at production equipment, minimum 2-meter physical barriers, and rigid pathway protection for all live cables within 5 meters of construction.
 2. **Partial Compliance:** Vendor addresses some but not all protection categories, or specified thresholds are not met for one or more categories.
 3. **Non-Compliance:** Vendor has no documented plan to protect live production from construction impacts.

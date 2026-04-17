@@ -30,6 +30,8 @@ Large-scale training jobs commonly run for days or weeks without interruption. T
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates continuous trending across thermal, power, and network metrics for 72 hours or more at full collection resolution, with visualization and export capabilities.
 2. **Partial Compliance:** Vendor supports trending but downsamples data before 72 hours, or trending is available for some but not all specified metric categories.

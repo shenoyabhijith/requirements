@@ -30,6 +30,8 @@ Batched inference requests create periodic incast patterns where multiple GPU co
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates leaf switches with at least 64 MB shared buffer and spine switches with at least 256 MB shared buffer, using a shared memory architecture that dynamically allocates buffer across all ports.
 2. **Partial Compliance:** Leaf switches meet the 64 MB minimum but spine switches provide between 128 MB and 256 MB of shared buffer, or buffer architecture uses per-port dedicated allocation rather than fully shared.
 3. **Non-Compliance:** Leaf switch shared buffer falls below 64 MB, or spine switch shared buffer falls below 128 MB, or the switch architecture does not support shared buffer pools.

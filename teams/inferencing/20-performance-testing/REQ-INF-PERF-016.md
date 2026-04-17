@@ -31,6 +31,8 @@ Loading a large inference model (70B+ parameters) from storage to GPU memory gen
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Model loading test conducted with 70B+ parameter model; at least 4 concurrent loads; loading completes within time budget; active service P99 latency degrades by no more than 20%; measurements documented.
 2. **Partial Compliance:** Testing conducted with smaller models (under 70B), or fewer than 4 concurrent loads, or active service impact exceeds 20% (up to 30%).
 3. **Non-Compliance:** No model loading performance test is conducted, or model loading causes active service degradation exceeding 30%.

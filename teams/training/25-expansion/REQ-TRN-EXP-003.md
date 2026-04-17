@@ -28,6 +28,8 @@ Requiring a full redesign of core systems for each expansion phase introduces un
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that each expansion phase can be executed by adding incremental capacity to pre-planned core systems, with no more than 10% of existing core system design documents requiring revision.
 2. **Partial Compliance:** Vendor can expand without full redesign but requires revision of more than 10% of core system design documents for one or more phases.
 3. **Non-Compliance:** Vendor expansion requires full or substantial redesign of one or more core facility systems.

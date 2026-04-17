@@ -29,6 +29,8 @@ Collective operations (AllReduce, AllGather, ReduceScatter) are the critical pat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that aggregate collective throughput does not fall below 80% of baseline under single-point congestion events including 128:1 incast; throughput recovers to 90% within 5 seconds after congestion clears; DCQCN rate reduction is proportional across flows.
 2. **Partial Compliance:** Collective throughput drops below 80% but remains above 60%, or recovery exceeds 5 seconds, or DCQCN causes disproportionate rate reduction on some flows.
 3. **Non-Compliance:** Congestion events cause collective throughput collapse below 60% of baseline, or no mechanism exists to protect collective throughput during congestion.

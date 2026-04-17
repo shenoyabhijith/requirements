@@ -30,6 +30,8 @@ GPU cluster deployments grow in phases as demand increases. Requiring a full fab
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor documents a spine-leaf design that supports 20,000 GPUs at initial deployment and scales to 30,000 GPUs by adding leaf switches and uplinks, with no changes to existing spine switches, IP addressing, or routing policy.
 2. **Partial Compliance:** Vendor demonstrates scalability to 30,000 GPUs but requires minor spine-tier modifications such as additional spine switches or optic upgrades, with documented justification.
 3. **Non-Compliance:** Vendor design requires a complete fabric redesign, spine replacement, or re-addressing to reach 30,000 GPUs.

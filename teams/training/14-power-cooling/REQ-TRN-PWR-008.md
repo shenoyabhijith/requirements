@@ -30,6 +30,8 @@ GPU compute node power consumption increases with each hardware generation, and 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides single-line diagrams showing distribution capacity at each tier with at least 30% headroom above initial deployment load, rack PDUs rated for full rack load in redundant configuration, and documentation of growth capacity at each distribution tier.
 2. **Partial Compliance:** Vendor provides adequate initial capacity but headroom is less than 30% at one or more distribution tiers, or rack PDU sizing does not support full redundancy at maximum rack density.
 3. **Non-Compliance:** Distribution system is sized only for initial deployment load with no documented headroom, or rack-level power delivery cannot support the specified minimum per-rack demands.

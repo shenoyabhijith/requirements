@@ -29,6 +29,8 @@ Security incidents, access policy violations, and equipment tampering may not be
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates 90-day or greater retention for all surveillance recordings on tamper-resistant storage, with documented retrieval capability within 4 hours and storage capacity sized for full continuous recording.
 2. **Partial Compliance:** Vendor retains recordings for at least 90 days but lacks tamper-resistant storage, or retrieval exceeds 4 hours.

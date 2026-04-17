@@ -31,6 +31,8 @@ Different traffic classes have different optimal MTU sizes. RDMA and storage tra
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** MTU is defined per traffic class; RDMA and storage at 9,000+ bytes; management at 1,500 bytes; MTU verified end-to-end on 100% of paths per class; DF bit set on jumbo-frame classes.
 2. **Partial Compliance:** MTU policy is defined but not verified on all paths, or some paths have mismatched MTU within a class.
 3. **Non-Compliance:** No per-class MTU policy exists, or all traffic uses a single MTU regardless of class.

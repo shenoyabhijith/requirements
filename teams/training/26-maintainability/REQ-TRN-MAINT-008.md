@@ -28,6 +28,8 @@ Hidden dependencies between power, cooling, network, and compute systems cause u
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design demonstrates that no serviceable component requires more than 3 sequential dependency steps for isolation, and dependency maps are documented and updated at least quarterly.
 2. **Partial Compliance:** Most components meet the 3-step limit but exceptions exist, or dependency maps are documented but not updated quarterly.
 3. **Non-Compliance:** Sequential dependency steps exceed 3 for multiple components, or dependency maps do not exist.

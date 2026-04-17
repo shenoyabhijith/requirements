@@ -29,6 +29,8 @@ Expansion activities require coordinated logistics including vehicle access, mat
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides documented procedures covering construction access, staging, commissioning, and cutover for each expansion phase, with designated access routes that avoid active production areas and defined rollback criteria.
 2. **Partial Compliance:** Vendor provides procedures for some but not all expansion phases, or procedures do not cover all four areas (access, staging, commissioning, cutover).
 3. **Non-Compliance:** Vendor has no documented expansion procedures, or construction access routes traverse active production areas without mitigation.

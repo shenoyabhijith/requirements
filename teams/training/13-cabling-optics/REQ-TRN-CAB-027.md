@@ -30,6 +30,8 @@ Large AI training fabrics require thousands of high-speed transceivers operating
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates 64 or more transceivers per 1U operating at full line rate with thermal measurements confirming no throttling under sustained load, and total transceiver power within the per-rack budget.
 2. **Partial Compliance:** Vendor supports 48 to 63 transceivers per 1U, or full density requires reduced line rate on a subset of ports to meet thermal limits.
 3. **Non-Compliance:** Vendor supports fewer than 48 transceivers per 1U, or thermal conditions cause throttling or shutdown at full population.

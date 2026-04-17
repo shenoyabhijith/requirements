@@ -30,6 +30,8 @@ The facility perimeter is the first physical defense layer protecting infrastruc
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates perimeter barriers at or above 2.4 meters, controlled entry at all gates, continuous surveillance with no blind spots, intrusion detection on all barriers and gates, and access logs retained for at least 90 days.
 2. **Partial Compliance:** Vendor provides perimeter barriers and some surveillance but has coverage gaps, lacks intrusion detection on some segments, or retains logs for fewer than 90 days.

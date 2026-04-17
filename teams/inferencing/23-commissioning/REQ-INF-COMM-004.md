@@ -30,6 +30,8 @@ Inference services must maintain availability during infrastructure maintenance 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates validated maintenance and expansion procedures achieving no more than 2% capacity reduction and zero service-domain outages, with documented simulation results.
 2. **Partial Compliance:** Vendor documents procedures but does not validate them during commissioning, or validated procedures exceed the 2% capacity reduction threshold.
 3. **Non-Compliance:** Vendor does not address maintenance or expansion impact on live inference services, or procedures require full service-domain shutdowns.

@@ -30,6 +30,8 @@ High-density training clusters with tightly packed racks and cable infrastructur
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Rack row aisles maintain 44-inch minimum clear width; primary corridors maintain 60-inch minimum; fire control points are within 150 feet of emergency entry; aisles are marked; and no obstructions exist in designated access paths.
 2. **Partial Compliance:** Aisle widths meet minimums in most areas but localized obstructions or unmarked aisles exist.
 3. **Non-Compliance:** Aisle widths are below minimums, or fire control points are not accessible within 150 feet of emergency entry.

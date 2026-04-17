@@ -30,6 +30,8 @@ Not all training traffic has the same sensitivity profile. RDMA collective opera
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** RDMA traffic receives lossless treatment with PFC and ECN; CNP traffic receives strict-priority scheduling; storage and management traffic have separate queues with appropriate treatment; scheduling discipline and weights are documented.
 2. **Partial Compliance:** Priority treatment is implemented but CNP is not strict-priority, or storage traffic shares a queue with management traffic.
 3. **Non-Compliance:** All traffic classes receive identical forwarding treatment, or RDMA traffic is not in a lossless queue.

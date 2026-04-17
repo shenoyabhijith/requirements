@@ -29,6 +29,8 @@ Multicast traffic in a 20,000 to 30,000 GPU training fabric can include IGMP/MLD
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor address plan allocates dedicated, non-overlapping multicast address ranges for each network domain where multicast is deployed; ranges are documented with their domain and purpose; boundary filtering prevents multicast leaking between domains.
 2. **Partial Compliance:** Vendor allocates multicast ranges but does not separate them by domain, or documentation does not map ranges to specific domains and purposes.
 3. **Non-Compliance:** Vendor does not allocate dedicated multicast ranges, or multicast addressing is undefined when multicast services are part of the design.

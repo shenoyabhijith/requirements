@@ -29,6 +29,8 @@ Without fairness enforcement, a single tenant with a popular model or a batch in
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No tenant exceeds 150% of allocated bandwidth on any shared link; enforcement is at leaf ingress; fairness is verified with at least 4 concurrent tenants.
 2. **Partial Compliance:** Fairness is enforced but some tenants exceed 150% (up to 200%), or verification covers fewer than 4 tenants.
 3. **Non-Compliance:** No fairness controls exist, or a single tenant can monopolize shared links without restriction.

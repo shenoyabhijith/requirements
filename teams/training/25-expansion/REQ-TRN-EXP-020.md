@@ -29,6 +29,8 @@ Training clusters rely on precise knowledge of network topology, power and cooli
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor delivers updated topology diagrams, dependency maps, and fault-domain records before new training capacity enters production, with formal acceptance by the operations team.
 2. **Partial Compliance:** Vendor delivers updated records but after new capacity has already entered production, or records are incomplete for some subsystems.
 3. **Non-Compliance:** Vendor does not update topology, dependency, or fault-domain records after training expansion.

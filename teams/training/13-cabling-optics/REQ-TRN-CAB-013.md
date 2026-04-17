@@ -31,6 +31,8 @@ Violating bend radius or tension limits causes micro-bending losses in fiber and
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor documents compliance with all bend radius, tension, support interval, and separation specifications and provides installation quality assurance procedures including post-installation testing to verify compliance.
 2. **Partial Compliance:** Vendor meets bend radius and tension limits but support intervals exceed specified maximums in some areas, or separation from EMI sources is not documented.
 3. **Non-Compliance:** Vendor does not document or enforce bend radius, tension, or support interval requirements, or installed cabling shows visible bend radius violations.

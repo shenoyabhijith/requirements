@@ -31,6 +31,8 @@ RDMA performance is highly sensitive to end-host configuration. A single GPU com
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor verifies NIC settings, MTU, QoS mappings, congestion control parameters, and firmware compatibility on 100% of GPU compute nodes before RDMA performance testing; verification results are documented per-node with pass/fail status; any non-conforming node is remediated before testing proceeds.
 2. **Partial Compliance:** Vendor performs end-host verification but on a statistical sample rather than 100% of nodes, or one or more configuration categories (NIC settings, MTU, QoS, congestion control, firmware) are not verified.
 3. **Non-Compliance:** Vendor does not perform end-host configuration verification before RDMA performance testing, or RDMA testing proceeds with known configuration inconsistencies.

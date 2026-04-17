@@ -30,6 +30,8 @@ Poorly placed sensors can produce misleading readings that mask real problems or
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides sensor placement documentation with engineering rationale, installs sensors at locations validated to produce representative data, and verifies accuracy during commissioning.
 2. **Partial Compliance:** Vendor installs sensors in standard locations but lacks engineering documentation for placement rationale or commissioning validation.
 3. **Non-Compliance:** Vendor provides no sensor placement plan or installs sensors in locations that do not produce representative operational data.

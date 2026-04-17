@@ -31,6 +31,8 @@ Enabling PFC globally across all traffic classes causes head-of-line blocking wh
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates PFC enabled on exactly one priority class dedicated to RDMA traffic; PFC is disabled on all other priority classes; DSCP-to-priority mappings for RoCEv2 and CNP traffic are consistent across all NICs and switches; CNP traffic is in a separate strict-priority queue; configuration is verified on 100% of RDMA-carrying ports.
 2. **Partial Compliance:** Vendor enables PFC on the RDMA traffic class but also enables PFC on one or more additional non-RDMA priority classes, or DSCP-to-priority mappings are inconsistent across some devices.
 3. **Non-Compliance:** Vendor enables PFC globally on all priority classes, or does not configure a dedicated lossless priority class for RDMA traffic.

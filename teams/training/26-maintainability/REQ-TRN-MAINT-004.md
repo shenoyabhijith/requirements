@@ -28,6 +28,8 @@ In a 20,000-GPU facility, power, cooling, cabling, and monitoring systems are ti
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design demonstrates dedicated access provisions for all four system types, with documented access paths from staging areas reachable within 5 minutes, and no cross-system disassembly required.
 2. **Partial Compliance:** Access provisions exist for most systems but one or more systems require partial disassembly of unrelated equipment or access times exceed 5 minutes.
 3. **Non-Compliance:** Service access to power, cooling, cabling, or monitoring requires removal of unrelated equipment, or access paths are not documented.

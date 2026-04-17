@@ -30,6 +30,8 @@ RDMA transport (RoCEv2) is highly sensitive to packet loss and reordering. Durin
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates total disruption of 200 milliseconds or less for single failure events; BFD detection at 150 ms or less; PIC failover at 50 ms or less; packet reordering below 0.1%; P99 latency returns to within 2x baseline within 500 milliseconds.
 2. **Partial Compliance:** Total disruption is between 200 and 500 milliseconds, or reordering exceeds 0.1% but remains below 1%, or latency recovery takes longer than 500 milliseconds.
 3. **Non-Compliance:** Total disruption exceeds 500 milliseconds, or failover causes sustained packet loss or routing instability.

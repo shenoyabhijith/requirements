@@ -29,6 +29,8 @@ Commingled network plane cabling increases the risk of cross-connection errors, 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides physically separated or clearly identified cabling for all five network planes, with dedicated patch panel sections and a documented color-coding or labeling scheme, and no shared cross-connects between production and out-of-band networks.
 2. **Partial Compliance:** Vendor separates most network planes but combines two non-security planes on shared patch panels with labeling-only differentiation.
 3. **Non-Compliance:** Vendor does not provide physical or visual separation between network planes, or production and out-of-band cabling share cross-connect fields.

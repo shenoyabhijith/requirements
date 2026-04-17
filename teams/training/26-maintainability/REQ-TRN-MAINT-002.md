@@ -28,6 +28,8 @@ AI datacenter deployments grow in phases. If maintainability is scoped only for 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design documents demonstrate maintainability provisions for all major systems at 20,000 GPUs and include explicit provisions for expansion to 30,000 GPUs without redesign of access, isolation, or service routes.
 2. **Partial Compliance:** Maintainability is addressed for 20,000 GPUs but expansion provisions are incomplete or require partial redesign.
 3. **Non-Compliance:** Maintainability provisions do not cover all major systems, or expansion to 30,000 GPUs requires fundamental redesign of maintenance infrastructure.

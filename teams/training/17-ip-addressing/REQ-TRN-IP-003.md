@@ -30,6 +30,8 @@ Inconsistent subnet sizing across hundreds of racks leads to address waste, frag
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor address plan specifies a uniform prefix length for each segment type; all racks use the same compute subnet size; fabric links use /31 or BGP unnumbered; loopbacks use /32; management and storage segments have dedicated, consistently sized subnets.
 2. **Partial Compliance:** Vendor defines standard sizes for most segment types but uses inconsistent sizing for one or more segments, or does not separate management and storage into dedicated subnets.
 3. **Non-Compliance:** Vendor does not define standard subnet sizes per segment type, or uses variable-length subnets across racks without justification.

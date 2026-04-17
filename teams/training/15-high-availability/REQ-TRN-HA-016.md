@@ -30,6 +30,8 @@ Dual-power designs exist to protect against the most common electrical failure m
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates that every dual-powered network device continues operating at full load after single-cord, single-feed, and single-PDU failures; surviving power path has sufficient capacity; failure tests are performed during commissioning.
 2. **Partial Compliance:** Dual-power design is implemented but not validated through failure testing, or surviving path capacity is marginal (above 90% utilization at full device load).
 3. **Non-Compliance:** Dual-power design is specified but a single-cord, feed, or PDU failure causes device outage, or failure testing is not performed.

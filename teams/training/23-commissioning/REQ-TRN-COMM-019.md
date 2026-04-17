@@ -30,6 +30,8 @@ Large-scale training jobs are expensive to restart and sensitive to infrastructu
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates validated expansion procedures that achieve zero unplanned job aborts and no more than 5% capacity reduction, with documented simulation results during commissioning.
 2. **Partial Compliance:** Vendor documents expansion procedures but does not validate them during commissioning, or validated procedures exceed the 5% capacity reduction threshold.
 3. **Non-Compliance:** Vendor does not address expansion impact on live clusters, or expansion procedures are not documented.

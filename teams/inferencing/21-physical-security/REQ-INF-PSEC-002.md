@@ -29,6 +29,8 @@ Segmenting inferencing infrastructure into small security zones limits the blast
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates at least 4 independently controlled inferencing zones, each containing no more than 25% of total inferencing GPU capacity, with no cross-zone access paths.
 2. **Partial Compliance:** Vendor segments inferencing infrastructure but exceeds the 25% threshold per zone or has shared access paths between zones.

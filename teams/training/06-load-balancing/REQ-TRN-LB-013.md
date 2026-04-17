@@ -29,6 +29,8 @@ Distributed training collective operations and inferencing fan-out queries gener
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates at least 64 equal-cost paths between any two leaf switches in the same spine tier; a single link failure reduces available paths by no more than 25%; forward and reverse path symmetry is maintained; path count is verifiable through traceroute or equivalent tooling.
 2. **Partial Compliance:** Vendor provides multipath forwarding but with fewer than 64 equal-cost paths, or path diversity drops below 75% after a single link failure, or path symmetry is not guaranteed.
 3. **Non-Compliance:** Vendor provides single-path forwarding between leaf switches, or the design does not support equal-cost multipath across the spine tier.

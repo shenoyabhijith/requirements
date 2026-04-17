@@ -30,6 +30,8 @@ AI datacenter deployments typically grow in phases aligned with GPU procurement 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor provides a phased buildout plan with at least three capacity increments, demonstrating that core electrical distribution, cooling plant, and thermal distribution require zero redesign across all phases, and that prior phases maintain 99.9% availability during expansion.
 2. **Partial Compliance:** Vendor supports phased buildout but requires minor modifications to core systems (e.g., firmware upgrades, control-system reconfiguration) during one or more phases.
 3. **Non-Compliance:** Vendor design requires replacement or major redesign of core electrical or mechanical systems to accommodate additional phases.

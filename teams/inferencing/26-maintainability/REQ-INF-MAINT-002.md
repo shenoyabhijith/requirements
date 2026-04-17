@@ -28,6 +28,8 @@ Inference services are organized into service blocks with distinct operational o
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Maintenance boundaries align with service blocks and operational ownership boundaries, every maintenance action affects at most one service block, and boundary definitions are documented and reviewed semi-annually.
 2. **Partial Compliance:** Most maintenance boundaries align with service blocks but specific shared infrastructure elements cross boundaries with documented mitigations.
 3. **Non-Compliance:** Maintenance boundaries do not align with service blocks or ownership boundaries, or boundary definitions are not documented.

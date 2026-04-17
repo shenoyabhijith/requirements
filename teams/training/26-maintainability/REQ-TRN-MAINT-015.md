@@ -28,6 +28,8 @@ A 20,000-GPU facility cannot achieve its availability and maintainability object
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Operations and maintenance procedures covering 100% of installed systems are delivered at turnover, with documented evidence of at least one witnessed test or walkthrough per procedure.
 2. **Partial Compliance:** Procedures are delivered for most systems but coverage gaps exist, or validation evidence is incomplete.
 3. **Non-Compliance:** Operations and maintenance procedures are not delivered at turnover, or procedures are delivered without any validation.

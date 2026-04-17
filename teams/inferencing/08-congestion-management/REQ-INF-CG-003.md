@@ -29,6 +29,8 @@ When congestion occurs, the system must make a choice: degrade all traffic equal
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Inference request traffic receives scheduling priority during congestion; real-time inference is guaranteed minimum 60% bandwidth; background traffic is rate-limited; priority hierarchy is enforced across all ports.
 2. **Partial Compliance:** Priority scheduling is implemented but bandwidth guarantee is below 60%, or background traffic rate limiting is not enforced.
 3. **Non-Compliance:** All traffic classes receive equal treatment during congestion, or inference traffic has no priority over best-effort.

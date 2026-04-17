@@ -29,6 +29,8 @@ RDMA over Converged Ethernet (RoCEv2) relies on lossless transport with extremel
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor design ensures RDMA traffic (RoCEv2) does not traverse stateful load balancing devices; if any exception exists, vendor provides documented validation test results proving that RDMA latency, throughput, and completion rate are unaffected.
 2. **Partial Compliance:** Vendor design routes some RDMA traffic through stateful devices but provides partial validation evidence, or the separation is implemented but not consistently enforced across all pods.
 3. **Non-Compliance:** Vendor places RDMA traffic behind stateful load balancing devices without validation, or the design does not distinguish RDMA traffic from general application traffic for load balancing purposes.

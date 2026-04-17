@@ -29,6 +29,8 @@ Inferencing services expose API endpoints to clients through virtual IP addresse
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor address plan includes dedicated, non-overlapping blocks for at least 1,000 service VIP addresses and infrastructure anycast addresses; blocks are documented with their purpose; both IPv4 and IPv6 VIP blocks are allocated where dual-stack is required.
 2. **Partial Compliance:** Vendor allocates VIP addresses but from shared blocks that overlap with compute or management space, or capacity is less than 1,000 VIPs.
 3. **Non-Compliance:** Vendor does not allocate dedicated address blocks for service VIPs, or VIP addresses are assigned ad-hoc from general compute subnets.

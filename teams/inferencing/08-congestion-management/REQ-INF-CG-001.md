@@ -29,6 +29,8 @@ Inference services have strict latency SLAs — clients expect consistent sub-se
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** P99 latency stays within 2x baseline during transient congestion and 5x during sustained congestion; request drop rate is below 0.1% under normal peak; congestion mechanisms prioritize latency stability.
 2. **Partial Compliance:** P99 latency exceeds 2x but remains below 5x during transient events, or request drop rate is between 0.1% and 1%.
 3. **Non-Compliance:** Congestion causes unbounded latency spikes, or request drop rate exceeds 1% under normal peak conditions.

@@ -30,6 +30,8 @@ Final acceptance is the formal gate between construction and operations. Accepti
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates final acceptance criteria that require 100% test completion, full documentation turnover, 100% critical deficiency resolution, and at least 90% major deficiency resolution with action plans for the remainder.
 2. **Partial Compliance:** Vendor has acceptance criteria but permits final acceptance with incomplete testing, missing documentation, or unresolved critical deficiencies.
 3. **Non-Compliance:** Vendor has no formal final acceptance criteria, or acceptance is based on schedule rather than completion of defined requirements.

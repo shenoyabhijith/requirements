@@ -29,6 +29,8 @@ Operations and maintenance manuals are the primary reference for facility teams 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** O&M manuals are delivered for 100% of major installed systems, each containing all four required content sections with specific maintenance intervals defined.
 2. **Partial Compliance:** O&M manuals are delivered for at least 90% of major installed systems, or some manuals are missing one of the four required sections, with a completion plan within 30 days.
 3. **Non-Compliance:** O&M manuals are delivered for fewer than 90% of major installed systems, or manuals lack two or more required content sections.

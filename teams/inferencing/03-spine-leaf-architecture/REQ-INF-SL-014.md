@@ -30,6 +30,8 @@ Network interface speeds are progressing from 400 Gbps to 800 Gbps (IEEE 802.3df
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates spine switches with ports supporting both 400G and 800G operation via transceiver change, with at least 50% aggregate bandwidth headroom above the initial 400G deployment, and a documented migration path to 800G and 1.6T.
 2. **Partial Compliance:** Vendor supports 400G to 800G migration on spine switches but with less than 50% bandwidth headroom, or migration requires partial spine reconfiguration.
 3. **Non-Compliance:** Spine switches cannot support 800G ports, or migration to higher speeds requires full spine-tier replacement.

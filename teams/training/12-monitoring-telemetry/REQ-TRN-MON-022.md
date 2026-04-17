@@ -32,6 +32,8 @@ Training workloads generate sustained, bursty collective communication patterns 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor demonstrates streaming export of all specified metric categories at intervals of 5 seconds or less across 100% of training infrastructure components.
 2. **Partial Compliance:** Vendor exports some but not all specified metric categories at the required interval, or some components export at intervals greater than 5 seconds.

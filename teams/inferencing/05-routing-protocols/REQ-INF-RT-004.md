@@ -29,6 +29,8 @@ Inference traffic is predominantly north-south — clients send requests inbound
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** No gateway carries more than 40% of ingress; at least 3 independent ingress paths exist; failure redistribution within 5 seconds; distribution mechanism is documented.
 2. **Partial Compliance:** Multiple ingress paths exist but one gateway carries 40-60% of traffic, or redistribution exceeds 5 seconds.
 3. **Non-Compliance:** All inference ingress through a single gateway, or no traffic engineering for north-south traffic.

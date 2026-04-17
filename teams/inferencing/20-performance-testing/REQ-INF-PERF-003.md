@@ -30,6 +30,8 @@ Time to first token is the primary user-facing latency metric for LLM inferencin
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 
 1. **Full Compliance:** Vendor provides timestamped measurement results demonstrating one-way network transit latency P99 ≤ 500 µs from GPU compute node NIC egress to frontend load balancer ingress under production inference load, with methodology and tooling documented.
 2. **Partial Compliance:** Vendor demonstrates P99 ≤ 500 µs under reduced load (e.g., 50% of production request rate) or with a shorter measurement path (single hop only), but cannot demonstrate compliance under full production load.

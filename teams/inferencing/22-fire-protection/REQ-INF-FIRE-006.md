@@ -30,6 +30,8 @@ Inferencing operations teams must make rapid decisions during fire events to red
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire protection zones use service block naming; an operational response matrix exists and is current; drawings integrate fire zones with service topology; documentation is updated within 14 days of changes; and records are electronically accessible.
 2. **Partial Compliance:** Fire protection records exist but do not use service block naming, or the operational response matrix is incomplete.
 3. **Non-Compliance:** Fire protection documentation is not organized by service zone, and no operational response matrix exists.

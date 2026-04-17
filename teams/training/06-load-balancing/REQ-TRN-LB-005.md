@@ -29,6 +29,8 @@ Unbalanced traffic distribution causes hot spots where individual GPU compute no
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor supports at least three distribution algorithms (round-robin, weighted round-robin, least-connections); under steady-state load no single backend node exceeds 150% of the pool average over any 60-second window; per-node weights are configurable; connection draining is supported during planned node removal.
 2. **Partial Compliance:** Vendor supports distribution algorithms but does not meet the 150% imbalance threshold, or connection draining is not supported, or weight assignment is not configurable.
 3. **Non-Compliance:** Vendor uses a fixed distribution method with no configurability, or traffic distribution results in persistent overutilization of individual nodes under normal operating conditions.

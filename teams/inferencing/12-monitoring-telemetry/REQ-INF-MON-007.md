@@ -30,6 +30,8 @@ Inference services are user-facing and time-sensitive; delays in alarm delivery 
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates critical alarm delivery within 30 seconds and high-priority alarm delivery within 60 seconds via at least two independent channels, with configurable suppression and mandatory acknowledgment for critical alarms.
 2. **Partial Compliance:** Vendor delivers critical alarms within 60 seconds but exceeds the 30-second target, or supports only a single delivery channel.
 3. **Non-Compliance:** Vendor cannot deliver critical alarms within 60 seconds, or provides no alarm prioritization mechanism.

@@ -30,6 +30,8 @@ Mixing production GPU collective traffic with storage, management, or out-of-ban
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates logical or physical separation of all four traffic domains, with cross-domain traffic controlled through explicit policy enforcement points, and out-of-band management on a physically independent network.
 2. **Partial Compliance:** Vendor separates production GPU and out-of-band traffic but co-mingles storage and management traffic on shared infrastructure with QoS-based isolation and documented justification.
 3. **Non-Compliance:** Vendor places all traffic types on a single shared fabric without separation mechanisms, or out-of-band management shares the production data plane.

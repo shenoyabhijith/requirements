@@ -29,6 +29,8 @@ A cabling design where a single pathway failure can isolate the entire productio
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Vendor demonstrates through design documentation and failure analysis that no single pathway, tray, conduit, or patch panel failure isolates the production environment or reduces backbone bandwidth by more than 25%, with at least two independent pathway groups per backbone tier.
 2. **Partial Compliance:** Vendor meets the non-isolation requirement but a single pathway failure can reduce backbone bandwidth by more than 25% but less than 50%, or some patch panels terminate more than 25% of backbone capacity.
 3. **Non-Compliance:** Vendor's design contains single points of failure where a pathway, tray, or patch panel failure could isolate the production environment, or a single failure reduces backbone bandwidth by more than 50%.

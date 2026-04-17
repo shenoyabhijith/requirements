@@ -28,6 +28,8 @@ In a large-scale GPU facility, a component failure or scheduled replacement in o
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Design demonstrates that any single component replacement is contained within one fault domain, with no disruption to systems outside that domain, and components are accessible using standard datacenter tools.
 2. **Partial Compliance:** Most component replacements are contained within one fault domain but specific exceptions cross domain boundaries with documented mitigations.
 3. **Non-Compliance:** Component replacement routinely affects systems in multiple fault domains, or components require specialized tools not included in the standard toolkit.

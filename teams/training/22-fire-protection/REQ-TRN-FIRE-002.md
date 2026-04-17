@@ -30,6 +30,8 @@ GPU datacenter deployments grow in phases. Fire protection infrastructure that c
 
 ## Compliance Criteria
 
+Describe how a vendor response will be evaluated:
+
 1. **Full Compliance:** Fire protection design documents demonstrate scalability from 20,000 to 30,000 GPUs; fire alarm panel has at least 30% spare capacity at initial deployment; suppression piping provisions exist for expansion areas; and detection system head-end supports additional zones without replacement.
 2. **Partial Compliance:** System supports initial deployment but expansion requires partial head-end replacement or suppression piping redesign.
 3. **Non-Compliance:** Fire protection system cannot accommodate expansion beyond initial deployment without full redesign.
