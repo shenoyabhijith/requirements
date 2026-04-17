@@ -19,7 +19,8 @@ generative LLM training at 20,000 GPU scale.
 | Student | Focus Area | Categories |
 |---------|-----------|------------|
 | Student 1 | Fabric & Topology | 01-network-topology, 02-gpu-interconnect, 03-spine-leaf-architecture, 04-switching-fabric, 13-cabling-optics |
-| Student 2 | Transport & Performance | 05-routing-protocols, 06-load-balancing, 07-quality-of-service, 08-congestion-management, 09-rdma-transport, 15-high-availability, 17-ip-addressing, 20-performance-testing |
+| Student 2 | Transport & Performance | 05-routing-protocols, 06-load-balancing, 09-rdma-transport, 15-high-availability, 17-ip-addressing, 20-performance-testing |
+| Dave Perez | QoS & Congestion | 07-quality-of-service, 08-congestion-management |
 | Student 3 | Traffic & Reliability | 14-power-cooling, 18-storage-networking |
 | Student 4 | Operations & Security | 10-network-security, 11-out-of-band-management, 12-monitoring-telemetry, 16-network-automation, 19-external-connectivity |
 
