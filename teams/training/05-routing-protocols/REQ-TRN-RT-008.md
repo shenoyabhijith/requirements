@@ -30,7 +30,6 @@ During planned control-plane restarts such as software upgrades or process resta
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates per-peer configuration that suppresses BFD session teardown during BGP Graceful Restart, with forwarding state preserved in hardware for the full GR restart period, and BFD remaining active on all other peers not undergoing maintenance.
 2. **Partial Compliance:** Vendor supports GR and BFD independently but requires disabling BFD globally or per-interface rather than per-peer during maintenance, or forwarding state preservation is limited to less than 120 seconds.

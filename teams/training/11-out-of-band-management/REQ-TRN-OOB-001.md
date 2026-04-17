@@ -29,7 +29,6 @@ Training clusters run long-duration jobs that can span days or weeks. When the t
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor design shows physically separate management NICs, management switches, and management cabling with no shared infrastructure. Management network remains fully operational when the training fabric is entirely down. Vendor provides a test procedure demonstrating management access during simulated data-plane failure.
 2. **Partial Compliance:** Vendor provides dedicated management NICs but shares some switching infrastructure (e.g., management VLAN on training ToR switches), or management access depends on training fabric links for some nodes.

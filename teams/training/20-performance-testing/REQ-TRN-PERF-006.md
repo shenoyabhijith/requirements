@@ -30,7 +30,6 @@ Modern large language model training relies on parallelism strategies — includ
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides NCCL `all_gather_perf` and `reduce_scatter_perf` results demonstrating ≥ 90% bus bandwidth efficiency at 256 MB message size across ≥ 1,024 GPU compute nodes for both collective types, with test logs and methodology documented.
 2. **Partial Compliance:** Vendor demonstrates ≥ 90% efficiency for one of the two collective types but not both; or achieves ≥ 90% efficiency at smaller scale (fewer than 1,024 nodes); or achieves 80–89% efficiency at full pod scale for both types.

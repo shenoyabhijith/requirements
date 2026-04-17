@@ -30,7 +30,6 @@ Per-switch forwarding validation provides the baseline evidence that each networ
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides RFC 2544 test results for 100% of fabric switches demonstrating ≤ 0.001% frame loss at line rate and ≤ 5 µs per-hop latency across all three specified frame sizes.
 2. **Partial Compliance:** Vendor provides RFC 2544 results for a representative subset of switches (e.g., one per SKU) but not all deployed devices, or results meet the frame loss threshold but latency is measured only at a single frame size.

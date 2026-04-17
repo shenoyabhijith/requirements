@@ -30,7 +30,6 @@ Compromised switch or DPU firmware can undermine all higher-layer security contr
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates a hardware root of trust on all switches and DPUs, cryptographic signature verification of firmware at boot, and runtime integrity monitoring that generates alerts on tamper detection. Vendor references NIST SP 800-193 alignment.
 2. **Partial Compliance:** Vendor provides secure boot with signature verification but lacks runtime integrity monitoring, or hardware root of trust is not present on all device types (e.g., DPUs lack secure boot).

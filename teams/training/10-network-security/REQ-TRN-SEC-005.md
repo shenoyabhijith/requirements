@@ -30,7 +30,6 @@ Training clusters run concurrent jobs for different research groups, each proces
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates per-group VRF and per-job VNI isolation with zero inter-job traffic leakage. Isolation policies are dynamically provisioned at job scheduling and removed at job completion. Isolation is maintained during simulated failures.
 2. **Partial Compliance:** Vendor provides group-level VRF isolation but not per-job VNI separation, or isolation policies require manual provisioning rather than automated lifecycle management.

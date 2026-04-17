@@ -30,7 +30,6 @@ Inferencing clusters contain hundreds of switches with management interfaces and
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates automated TLS certificate provisioning and renewal via ACME or equivalent on all switch management interfaces and control-plane sessions, with 90-day maximum validity and automated renewal. Certificate revocation takes effect within 4 hours.
 2. **Partial Compliance:** Vendor supports automated certificate management but with validity periods exceeding 90 days, or revocation response time exceeds 4 hours, or automation is limited to management interfaces only (no control-plane coverage).

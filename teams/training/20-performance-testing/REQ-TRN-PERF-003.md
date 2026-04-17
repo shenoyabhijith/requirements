@@ -30,7 +30,6 @@ Distributed training jobs for large language models routinely run for days to we
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides continuous NCCL benchmark logs covering ≥ 72 hours with zero collective errors and ≤ 2% throughput degradation from start to end of the test window, at ≥ 1,024 GPU compute nodes.
 2. **Partial Compliance:** Vendor provides logs for a shorter continuous test window (e.g., 24–48 hours) with zero errors and ≤ 2% degradation, but cannot demonstrate a full 72-hour run; or achieves 72 hours with ≤ 1 recoverable error and ≤ 5% throughput degradation.

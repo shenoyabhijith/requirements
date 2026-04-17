@@ -29,7 +29,6 @@ Inferencing services are user-facing and latency-sensitive, requiring continuous
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates 2N power path redundancy with automatic transfer within 10 ms, concurrent maintenance capability, and non-disruptive transfer switch testing.
 2. **Partial Compliance:** Vendor provides 2N redundancy but transfer time exceeds 10 ms, or concurrent maintenance requires partial load reduction.

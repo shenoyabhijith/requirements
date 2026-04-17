@@ -29,7 +29,6 @@ Shared access paths between inferencing production zones and non-production area
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates physically separate access paths for inferencing zones with no shared corridors, doors, or access control points with non-production areas, and visual isolation preventing observation from non-production paths.
 2. **Partial Compliance:** Vendor provides separate access points but shares some corridors or lacks visual isolation.

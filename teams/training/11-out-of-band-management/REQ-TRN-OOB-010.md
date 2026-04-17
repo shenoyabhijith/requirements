@@ -30,7 +30,6 @@ Training fabric failures can render nodes unreachable via the data plane, but tr
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates complete node recovery — power cycle, serial console access, and OS re-provisioning — performed entirely via the OOB management network with the training data-plane fabric disabled. Recovery is possible for any node in the cluster.
 2. **Partial Compliance:** Vendor provides power control and console access via OOB but OS re-provisioning requires data-plane connectivity, or recovery is limited to a subset of nodes.

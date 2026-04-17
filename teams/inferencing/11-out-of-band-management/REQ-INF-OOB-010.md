@@ -30,7 +30,6 @@ The management network is the lifeline for incident response and disaster recove
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates telemetry export from all management switches with alerting on link or switch failures within 60 seconds. Monitoring path is independent of the production data-plane fabric. Alerts integrate with the operational alerting system.
 2. **Partial Compliance:** Vendor provides management switch telemetry but alerting latency exceeds 60 seconds, or monitoring depends partially on the production fabric, or alert integration is limited.

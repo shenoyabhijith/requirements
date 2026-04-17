@@ -30,7 +30,6 @@ Inferencing clusters require periodic BMC firmware updates for security patches 
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates 100 or more concurrent Redfish SimpleUpdate operations completing within 15 minutes per node, with automated post-update verification. Full cluster update completes within 36 hours.
 2. **Partial Compliance:** Vendor supports parallel updates but concurrency is below 100, or full cluster update exceeds 36 hours, or post-update verification is manual.

@@ -30,7 +30,6 @@ Frontend service zones are the entry point for all user-facing inferencing traff
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates locked enclosures, electronic access control, continuous 1080p surveillance, and intrusion detection for all frontend service zones, with documented protection level equal to or exceeding backend compute zone controls.
 2. **Partial Compliance:** Vendor protects frontend zones but at a lower level than backend compute zones, or lacks one of the required control types (surveillance, intrusion detection, or electronic access control).

@@ -26,7 +26,6 @@ Diverse fiber paths
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 Full: Demonstrated failover <1 second
 

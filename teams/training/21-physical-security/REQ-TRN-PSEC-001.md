@@ -28,7 +28,6 @@ A defense-in-depth approach ensures that compromise of one security layer does n
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates a security design with at least seven independently controlled zones, each with its own access control boundary and policy enforcement point, and no credential bypasses more than two consecutive layers.
 2. **Partial Compliance:** Vendor provides layered security but combines two or more critical zones under a single access boundary or allows credentials to bypass three or more layers.

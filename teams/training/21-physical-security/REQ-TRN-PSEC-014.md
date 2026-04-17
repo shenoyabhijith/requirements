@@ -29,7 +29,6 @@ Broad access credentials increase the blast radius of a compromised credential a
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates that no credential accesses more than 3 critical room categories without documented, management-approved exception, and exceptions are reviewed at least every 90 days.
 2. **Partial Compliance:** Vendor limits credential scope but does not enforce a specific maximum or lacks an exception review process.

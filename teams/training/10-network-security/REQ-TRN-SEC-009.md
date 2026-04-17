@@ -30,7 +30,6 @@ Training clusters dynamically schedule and de-schedule jobs that each require ne
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates 16,000+ hardware TCAM entries per switch with dynamic ACL provisioning and removal within 5 seconds via API. Both IPv4 and IPv6 ACLs are enforced at line rate.
 2. **Partial Compliance:** Vendor provides 16,000+ TCAM entries but dynamic provisioning exceeds 5 seconds, or ACL lifecycle management requires manual intervention rather than API-driven automation.

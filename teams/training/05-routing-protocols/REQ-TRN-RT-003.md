@@ -32,7 +32,6 @@ Training jobs execute collective operations continuously across thousands of GPU
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates that upon a single link failure, ECMP forwarding reconverges to all remaining paths within 50 milliseconds, with convergence time independent of prefix count, using hardware-offloaded failure detection.
 2. **Partial Compliance:** Vendor achieves reconvergence within 500 milliseconds, or convergence time scales with prefix count but remains under 50 milliseconds at the required fabric scale.

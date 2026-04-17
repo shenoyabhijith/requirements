@@ -29,7 +29,6 @@ High-density GPU training racks can draw 40 kW or more per rack. Clear branch ci
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides 2N redundant feeds per rack, complete rack-to-branch-to-breaker-to-transformer mapping, branch loading under 80%, and demonstrated single-feed failover capability.
 2. **Partial Compliance:** Vendor provides redundant feeds but lacks complete mapping documentation, or branch loading exceeds 80% on some circuits.

@@ -29,7 +29,6 @@ Large-scale training deployments may span multiple pods managed by different ope
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates training pods segmented into independently controlled security zones, credential scope limited to 2 zones without exception, and exceptions reviewed at least every 90 days.
 2. **Partial Compliance:** Vendor segments pods but does not enforce credential scope limits or lacks exception review processes.

@@ -30,7 +30,6 @@ Inferencing infrastructure serves live user-facing requests where physical disru
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates electronic access control on all inferencing racks and control system enclosures, tamper detection on all rack doors, per-rack access logging, and real-time alerting within 60 seconds.
 2. **Partial Compliance:** Vendor provides rack-level locking but uses mechanical keys without logging, or lacks tamper detection or alerting.

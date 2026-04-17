@@ -31,7 +31,6 @@ Determining whether a network congestion event, power fluctuation, or cooling an
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates time-aligned correlation across network, power, cooling, and compute telemetry sources with verified clock drift of 1 second or less and UTC timestamps at millisecond precision or better.
 2. **Partial Compliance:** Vendor supports time alignment for some telemetry sources but clock drift exceeds 1 second for certain infrastructure domains, or timestamps lack sub-second precision.

@@ -29,7 +29,6 @@ Expansion activities introduce external contractors, construction equipment, and
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates physical barriers between expansion and production areas, independent access controls preventing cross-zone credential use, environmental isolation measures, and surveillance at expansion zone boundaries.
 2. **Partial Compliance:** Vendor provides barriers but shares credentials between expansion and production zones or lacks environmental isolation.

@@ -29,7 +29,6 @@ Prolonged training runs at full GPU utilization produce spatially uniform heat l
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates inlet temperature differential within 5°C across all rack positions in a pod/hall during sustained full-load operation, with all inlets within ASHRAE A1 limits and monitoring at 60-second or finer intervals.
 2. **Partial Compliance:** Vendor meets ASHRAE A1 inlet limits but inlet differentials exceed 5°C in some locations, or monitoring intervals exceed 60 seconds.

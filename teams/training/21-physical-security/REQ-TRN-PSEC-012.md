@@ -30,7 +30,6 @@ Auditable access records are essential for investigating security incidents, ver
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates that all electronically controlled doors generate logs with all required fields, logs are tamper-resistant, retained for at least 180 days, and retrievable within 1 hour.
 2. **Partial Compliance:** Vendor logs access events but omits some required fields, retains logs for fewer than 180 days, or lacks tamper protection.

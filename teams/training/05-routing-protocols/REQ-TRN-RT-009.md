@@ -30,7 +30,6 @@ Training workloads communicate via RoCEv2 over a routed Layer 3 fabric and do no
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates EVPN Type-5 IP-VRF overlay without MAC-VRF or MAC learning on GPU backend traffic. If multi-tenancy is not required, vendor confirms the fabric operates as a pure Layer 3 routed underlay without overlay.
 2. **Partial Compliance:** Vendor deploys EVPN with Type-5 routes but also enables MAC-VRF on some segments, or applies VXLAN encapsulation to intra-VRF traffic that could be routed natively.

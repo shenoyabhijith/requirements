@@ -30,7 +30,6 @@ Large-scale training deployments with liquid-cooled GPU nodes require robust lea
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates per-row isolation valves, continuous leak detection at all joints and manifolds with 1 mL/min sensitivity, automated isolation within 30 seconds, and single-row maintenance isolation capability.
 2. **Partial Compliance:** Vendor provides leak detection and isolation but at pod-level rather than row-level granularity, or automated response exceeds 30 seconds.

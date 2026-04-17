@@ -30,7 +30,6 @@ Inferencing clusters must handle both average daily loads and peak demand events
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates 120% cooling capacity relative to peak thermal load, PUE at or below 1.4 across the 40%-100% load range, and ASHRAE A1 compliance at peak load.
 2. **Partial Compliance:** Vendor provides adequate peak cooling capacity but PUE exceeds 1.4 at some operating points, or headroom is below 20%.

@@ -30,7 +30,6 @@ Accurate security documentation is essential for effective access management, in
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates current documentation covering all required elements for all inferencing zones, with documented review within the last 6 months, change-triggered updates within 30 days, and availability within 1 hour.
 2. **Partial Compliance:** Vendor maintains some documentation but lacks one or more required elements, has not reviewed within 6 months, or does not update after infrastructure changes.

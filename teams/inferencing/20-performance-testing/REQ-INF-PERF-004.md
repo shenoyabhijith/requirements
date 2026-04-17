@@ -30,7 +30,6 @@ Inferencing clusters are routinely operated as multi-tenant environments serving
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates that per-tenant throughput degradation does not exceed 5% for any of the ≥ 4 concurrent tenant streams under 80% aggregate frontend load, with per-tenant throughput measurements and baseline comparisons provided.
 2. **Partial Compliance:** Vendor demonstrates isolation with 2–3 tenant streams but cannot provide results for ≥ 4 concurrent tenants; or per-tenant degradation stays within 10% for all tenants under multi-tenant load.

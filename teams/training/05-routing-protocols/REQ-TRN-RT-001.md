@@ -29,7 +29,6 @@ Distributed training jobs rely on lossless collective operations (all-reduce, al
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates an eBGP-based Layer 3 routed underlay with unique ASN assignment per leaf switch and per spine tier, supporting the required fabric scale, with Layer 2 domains confined to a single rack.
 2. **Partial Compliance:** Vendor provides a Layer 3 routed underlay using BGP but uses a shared ASN across multiple leaf switches, or permits Layer 2 domains to span more than one rack.

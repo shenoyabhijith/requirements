@@ -30,7 +30,6 @@ Inferencing deployments are phased by service block to match demand growth. Rack
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides documented rack power at specified minimums, independent per-service-block energization, branch loading under 80%, and complete electrical mapping per rack.
 2. **Partial Compliance:** Vendor meets rack power minimums but service blocks share electrical dependencies, or documentation is incomplete.

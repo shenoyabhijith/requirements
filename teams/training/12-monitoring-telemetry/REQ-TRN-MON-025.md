@@ -30,7 +30,6 @@ Training workloads drive sustained, near-maximum power draw and heat dissipation
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates continuous monitoring of all specified electrical and cooling components with configurable threshold alerts at 80%, 90%, and 95% of rated capacity, triggered after sustained operation above the threshold for 60 seconds or more.
 2. **Partial Compliance:** Vendor monitors some but not all specified components, or alert thresholds are not configurable, or sustained-load detection logic is absent.

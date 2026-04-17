@@ -31,7 +31,6 @@ Disaggregated inference architectures separate the prefill phase (prompt process
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates P99 RDMA transfer completion of 50 microseconds or less for 1 MB KV-cache transfers between prefill and decode GPU compute nodes under concurrent inference load.
 2. **Partial Compliance:** Vendor achieves P99 completion between 50 and 100 microseconds for 1 MB transfers, or meets the 50-microsecond target for transfers up to 512 KB but not 1 MB.

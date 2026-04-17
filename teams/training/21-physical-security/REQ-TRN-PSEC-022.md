@@ -30,7 +30,6 @@ Training GPU compute nodes and network switches are high-value assets whose unau
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates documented authorization, badge-authenticated access, chain-of-custody logging with all required fields, 180-day retention, and monthly inventory reconciliation.
 2. **Partial Compliance:** Vendor requires authorization but chain-of-custody records are incomplete, or inventory reconciliation occurs less frequently than monthly.

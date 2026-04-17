@@ -30,7 +30,6 @@ When a distributed training job slows or stalls, every minute of delay wastes GP
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates a correlated monitoring workflow that enables root-cause identification within 15 minutes across network, power, cooling, and environmental domains, with a unified event timeline and drill-down capability to individual components.
 2. **Partial Compliance:** Vendor provides correlated views across some domains but root-cause identification requires manual cross-referencing between separate tools, or the 15-minute target cannot be consistently met.

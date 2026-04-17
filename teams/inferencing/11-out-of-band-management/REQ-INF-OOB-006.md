@@ -30,7 +30,6 @@ Inferencing clusters require sufficient management bandwidth for concurrent BMC 
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides 1 GbE per BMC port on all GPU compute nodes, 10 GbE uplinks from management ToR switches to the management spine, and 48-port or higher management ToR switches with an oversubscription ratio of 4.8:1 or better.
 2. **Partial Compliance:** Vendor provides 1 GbE per BMC but management ToR uplinks are less than 10 GbE, or oversubscription ratio exceeds 4.8:1.

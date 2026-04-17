@@ -30,7 +30,6 @@ Inferencing clusters require rapid, automated management actions to maintain ser
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates Redfish DSP0266 v1.20+ on all GPU compute node BMCs, with functional SSE event subscriptions, firmware update via SimpleUpdate, power control, and sensor telemetry over HTTPS.
 2. **Partial Compliance:** Vendor supports Redfish but at a version earlier than 1.20, or lacks SSE eventing support (polling only), or does not support SimpleUpdate for firmware lifecycle management.

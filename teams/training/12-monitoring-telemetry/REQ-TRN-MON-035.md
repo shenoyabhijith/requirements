@@ -30,7 +30,6 @@ Operating training monitoring as an isolated silo forces operators to switch bet
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates integration of training telemetry into a site-wide observability framework via standard APIs, with training metrics and alarms accessible through the unified interface alongside other datacenter monitoring data.
 2. **Partial Compliance:** Vendor supports data export to the site-wide platform but integration requires manual configuration or custom adapters, or alarm forwarding is not real-time.

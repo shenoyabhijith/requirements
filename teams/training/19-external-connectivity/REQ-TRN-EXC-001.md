@@ -33,7 +33,6 @@ Sub‑millisecond metro latency
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 Full: Demonstrated ability to sustain 5 Tbps and burst to 10 Tbps
 

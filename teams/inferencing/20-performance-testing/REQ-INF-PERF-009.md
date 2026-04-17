@@ -30,7 +30,6 @@ Inferencing services operate continuously in production, often serving user traf
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides traffic monitoring logs covering ≥ 24 continuous hours at 70% frontend load showing ≤ 1% throughput degradation from start to end of the test window and zero unplanned forwarding interruptions, with timestamped throughput samples at ≤ 5-minute intervals.
 2. **Partial Compliance:** Vendor provides a 12–23-hour continuous test log showing ≤ 1% degradation and zero interruptions; or achieves 24 hours with ≤ 2% degradation and zero interruptions.

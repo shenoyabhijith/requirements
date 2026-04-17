@@ -30,7 +30,6 @@ Without a structured test documentation package, individual benchmark results ca
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides a structured acceptance test document with a pass/fail result, methodology description, tooling specification, and raw measurement data for each test phase defined in REQ-TRN-PERF-001 through REQ-TRN-PERF-009, including MLPerf Training logs for applicable phases.
 2. **Partial Compliance:** Vendor provides pass/fail results and methodology for all required test phases but omits MLPerf Training logs; or provides complete documentation for a subset of the required test phases.

@@ -30,7 +30,6 @@ Training clusters must detect security anomalies that could compromise long-runn
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates centralized security event export at 500,000+ EPS peak with 30-second or less delivery latency. Security events include training job identifier metadata where the event is associated with job-specific traffic. All device types export logs.
 2. **Partial Compliance:** Vendor exports security logs at the required rate but without training job correlation, or delivery latency exceeds 30 seconds, or DPU security events are not included.

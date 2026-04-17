@@ -30,7 +30,6 @@ Inferencing service disruptions directly affect end users and require rapid root
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates correlated retrieval of access logs, surveillance footage, and intrusion events for any inferencing zone within 1 hour, covering any period within the retention window, in a consolidated format.
 2. **Partial Compliance:** Vendor can retrieve individual data types but cannot correlate them within 1 hour, or correlation is limited to a subset of zones.

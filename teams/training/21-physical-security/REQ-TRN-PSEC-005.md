@@ -29,7 +29,6 @@ Not all areas of an AI datacenter carry the same risk. Zones containing live GPU
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates at least three documented security classifications with corresponding access policies and monitoring levels, applied to all zones, reviewed annually.
 2. **Partial Compliance:** Vendor defines security classifications but does not apply them consistently across all zones or lacks documented review frequency.

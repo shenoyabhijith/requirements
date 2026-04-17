@@ -29,7 +29,6 @@ Loading docks and staging areas are high-traffic transition points where equipme
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates permanent physical separation between staging and production zones, independent access controls at the boundary, full surveillance coverage, and anti-tailgate measures.
 2. **Partial Compliance:** Vendor provides some separation but uses shared access credentials between staging and production or lacks anti-tailgate measures.

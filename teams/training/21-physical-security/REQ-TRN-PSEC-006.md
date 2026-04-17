@@ -29,7 +29,6 @@ Different personnel categories present different risk profiles and operational n
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates at least four role-specific access policies with least-privilege zone assignments, automatic expiration for temporary credentials within 24 hours, and delivery access restricted to loading and staging areas.
 2. **Partial Compliance:** Vendor provides role differentiation but does not enforce automatic credential expiration or allows delivery personnel beyond staging areas.

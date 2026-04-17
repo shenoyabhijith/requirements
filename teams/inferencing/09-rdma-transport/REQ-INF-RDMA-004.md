@@ -32,7 +32,6 @@ Inference deployments commonly share leaf switch uplinks between GPU-to-GPU RDMA
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates zero RDMA packet loss and less than 10% P99 latency increase when frontend traffic simultaneously drives shared uplinks to 80% utilization, with documented traffic class configuration and buffer allocation.
 2. **Partial Compliance:** Vendor achieves zero packet loss but RDMA P99 latency increase is between 10% and 20% under the coexistence scenario, or the solution requires separate physical uplinks rather than traffic class separation.

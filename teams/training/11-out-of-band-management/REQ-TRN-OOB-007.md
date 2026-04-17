@@ -30,7 +30,6 @@ Training clusters process proprietary datasets and models whose integrity depend
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates MFA-protected access via bastion hosts to all BMC and management switch interfaces. Management VRF isolation is enforced. SSH uses public-key authentication. All sessions are logged with full audit detail including commands executed.
 2. **Partial Compliance:** Vendor requires MFA but allows some direct BMC access without bastion host, or management VRF is not implemented, or audit logging omits command-level detail.

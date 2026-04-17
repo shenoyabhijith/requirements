@@ -30,7 +30,6 @@ GPU hardware generations increase in power density with each release cycle, and 
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates infrastructure capacity accommodating 25% GPU density growth, 20% network density growth, and 10% service-layer allocation without structural modifications, with a documented 3-year capacity plan.
 2. **Partial Compliance:** Vendor accommodates some growth margins but not all three categories, or minor structural modifications are required.

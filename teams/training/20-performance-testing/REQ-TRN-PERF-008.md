@@ -31,7 +31,6 @@ Backend fabric links carry RDMA traffic for gradient synchronization during dist
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides post-FEC BER measurements per IEEE 802.3df methodology for 100% of backend fabric links at 400 Gbps or higher, demonstrating BER ≤ 1×10⁻¹³ across the acceptance test period.
 2. **Partial Compliance:** Vendor provides post-FEC BER measurements for a representative sample of links (not all links) showing BER ≤ 1×10⁻¹³; or all links meet the IEEE 802.3df standard floor of ≤ 1×10⁻¹² but not the more stringent 1×10⁻¹³ RFP target.

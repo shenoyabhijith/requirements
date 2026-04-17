@@ -30,7 +30,6 @@ Inferencing racks and service aggregation points are critical to maintaining rea
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates electronic badge authentication at all inferencing racks and aggregation points, tamper-resistant audit logs with all required fields, 180-day retention, and report generation within 2 hours.
 2. **Partial Compliance:** Vendor provides electronic access control but logs lack some required fields, retention falls below 180 days, or logs are not tamper-resistant.

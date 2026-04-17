@@ -29,7 +29,6 @@ AI datacenter deployments grow rapidly as workload demand increases. Physical se
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates a physical security architecture that supports 20,000 GPUs at initial deployment and scales to at least 30,000 GPUs without replacing core security infrastructure, with documented headroom for credentials, readers, cameras, and storage.
 2. **Partial Compliance:** Vendor supports 20,000 GPUs but requires partial infrastructure replacement or significant reconfiguration to reach 30,000 GPUs.

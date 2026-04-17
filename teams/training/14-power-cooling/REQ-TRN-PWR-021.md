@@ -29,7 +29,6 @@ Large-scale distributed training jobs run for days or weeks with all GPUs drawin
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates power delivery architecture capable of sustaining 20,000 GPUs at 100% utilization for 72+ hours without derating, with documented headroom and voltage stability measurements.
 2. **Partial Compliance:** Vendor provides capacity for full GPU count but cannot sustain 72 continuous hours without derating, or headroom is below 15%.

@@ -29,7 +29,6 @@ Visitors and contractors who are unfamiliar with facility operations and securit
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates documented escort procedures with mandatory accompaniment in restricted zones, escort ratios of 5:1 or better, complete sign-in/sign-out records, and qualified escort personnel.
 2. **Partial Compliance:** Vendor has escort procedures but does not enforce a maximum ratio, lacks documentation, or allows unescorted access in some restricted zones.

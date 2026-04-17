@@ -30,7 +30,6 @@ Inferencing services handle real-time user requests and are sensitive to even mo
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates documented work authorization, physical barriers, and lockout/tagout procedures for all maintenance within 10 meters of live inferencing infrastructure, with operations team notification.
 2. **Partial Compliance:** Vendor has work authorization but lacks physical barriers or lockout/tagout procedures within the threshold distance.

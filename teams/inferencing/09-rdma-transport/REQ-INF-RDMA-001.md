@@ -30,7 +30,6 @@ Large language model inference increasingly uses tensor parallelism to split a s
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates P99 RDMA latency of 10 microseconds or less between GPUs in an 8-GPU tensor-parallel group spanning 2 GPU compute nodes, under concurrent inference serving load representative of production.
 2. **Partial Compliance:** Vendor achieves P99 RDMA latency between 10 and 15 microseconds, or meets the 10-microsecond target only within a single GPU compute node but not across nodes.

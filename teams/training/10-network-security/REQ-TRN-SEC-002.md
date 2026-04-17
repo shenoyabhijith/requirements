@@ -30,7 +30,6 @@ Large training clusters run multiple concurrent jobs that share the same backend
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates DPU-enforced per-job traffic isolation at 400 Gbps line rate, with policy updates applied within 5 seconds of job scheduling and zero cross-job traffic leakage under test.
 2. **Partial Compliance:** Vendor provides job isolation at the ToR or spine switch level rather than the DPU, or policy update latency exceeds 5 seconds, or isolation is achieved through VLAN assignment without DPU enforcement.

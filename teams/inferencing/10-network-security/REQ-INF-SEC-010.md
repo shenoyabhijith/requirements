@@ -30,7 +30,6 @@ The frontend network carries inference API requests, model weights loaded from s
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates IPsec or PSP encryption on frontend network traffic at 400 Gbps per node with DPU hardware offload, zero host CPU utilization for encryption, and no measurable increase in inference request latency under load.
 2. **Partial Compliance:** Vendor supports IPsec or PSP but throughput with encryption enabled falls below 400 Gbps, or some host CPU cycles are consumed, or encryption is available only on a subset of frontend flows.

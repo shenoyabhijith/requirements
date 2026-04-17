@@ -30,7 +30,6 @@ Training jobs run for days or weeks, and rebooting a node for a BMC firmware upd
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates 100+ concurrent BMC firmware updates via Redfish SimpleUpdate without requiring host reboots. Rolling update strategy avoids disrupting active training jobs. Automated post-update verification is included.
 2. **Partial Compliance:** Vendor supports parallel updates but BMC firmware activation requires a host reboot, or concurrency is below 100, or rolling strategy does not account for active training job placement.

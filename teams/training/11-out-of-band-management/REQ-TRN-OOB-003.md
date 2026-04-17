@@ -30,7 +30,6 @@ Training jobs run for extended durations and a single unresponsive node can stal
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides console servers at 48 ports per 1U or higher density, with serial access to 100% of training cluster network devices and GPU compute nodes at 115200 baud. SSH-based encrypted access and session logging are functional.
 2. **Partial Compliance:** Vendor provides console coverage for network switches but not all GPU compute nodes, or density is below 48 ports per 1U, or session logging is not available.

@@ -30,7 +30,6 @@ Expansion equipment transits multiple handling stages between delivery and produ
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor demonstrates access-controlled staging areas with surveillance, documented chain-of-custody from receipt to installation, mandatory pre-deployment physical inspection, and staging duration tracking.
 2. **Partial Compliance:** Vendor has staging areas but lacks chain-of-custody documentation, pre-deployment inspection, or staging duration controls.

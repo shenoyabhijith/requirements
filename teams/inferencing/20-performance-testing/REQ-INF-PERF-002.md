@@ -30,7 +30,6 @@ Switching latency accumulates across each fabric hop between a GPU compute node 
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides latency measurement results demonstrating P99 ≤ 10 µs across a 4-hop path at 70% sustained load using 1-KB frames, with methodology, tooling, and raw percentile distributions documented.
 2. **Partial Compliance:** Vendor demonstrates P99 ≤ 10 µs at lower load levels (e.g., 50%) or for shorter paths (2-hop), but cannot demonstrate compliance at 70% load across a full 4-hop path.

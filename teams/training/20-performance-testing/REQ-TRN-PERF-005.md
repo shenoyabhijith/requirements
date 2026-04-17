@@ -30,7 +30,6 @@ GPU utilization during collective operations is the definitive measure of whethe
 
 ## Compliance Criteria
 
-Describe how a vendor response will be evaluated:
 
 1. **Full Compliance:** Vendor provides GPU utilization telemetry showing average utilization ≥ 85% across all GPU compute nodes during a sustained collective-operation training window of ≥ 30 minutes at full cluster scale, with per-node utilization distributions and measurement methodology documented.
 2. **Partial Compliance:** Vendor demonstrates average GPU utilization of 75–84% at full scale, or ≥ 85% at reduced scale (e.g., single pod) but cannot provide full-cluster results.
