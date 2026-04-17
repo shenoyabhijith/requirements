@@ -54,8 +54,8 @@ Describe how a vendor response will be evaluated:
 
 ---
 
-*Author: Claude Code Draft*  
-*Team: Training*  
-*Date Created: 2026-04-16*  
-*Last Updated: 2026-04-16*  
+*Author: Claude Code Draft*
+*Team: Training*
+*Date Created: 2026-04-16*
+*Last Updated: 2026-04-16*
 *Status: Draft*

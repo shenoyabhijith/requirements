@@ -50,8 +50,8 @@ Describe how a vendor response will be evaluated:
 
 ---
 
-*Author: Jesus*  
-*Team: Inferencing*  
-*Date Created: 2026-04-06*  
-*Last Updated: 2026-04-06*  
+*Author: Jesus*
+*Team: Inferencing*
+*Date Created: 2026-04-06*
+*Last Updated: 2026-04-06*
 *Status: Draft*
