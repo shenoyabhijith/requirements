@@ -6,7 +6,7 @@ As-Built Documentation Accurately Reflects Installed Condition at Turnover
 
 ## Requirement Statement
 
-All as-built documentation **SHALL** accurately reflect the installed condition of all infrastructure systems at the time of turnover, with zero known discrepancies between documented and actual configurations.
+All as-built documentation **SHALL** accurately reflect the installed condition of all infrastructure systems at the time of turnover, with zero known discrepancies between documented and actual configurations, including validation during the commissioning process.
 
 ## Rationale
 
@@ -25,6 +25,7 @@ As-built documents that do not match the installed state create dangerous assump
 | Accuracy target | 100% alignment between documentation and installed condition at turnover |
 | Verification method | Field walkdown of a minimum 10% random sample of documented items |
 | Discrepancy resolution | All identified discrepancies **SHALL** be corrected before final acceptance |
+| Commissioning validation | As-built accuracy verified during commissioning with 10% sample walkdown |
 
 ## Compliance Criteria
 

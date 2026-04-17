@@ -26,6 +26,8 @@ In a facility with 20,000 GPUs, the cabling infrastructure consists of tens of t
 | Traceability | Each record **SHALL** include source endpoint, destination endpoint, pathway route, cable type, and unique identifier |
 | Optic records | Each optic assignment **SHALL** include module type, wavelength, reach rating, and installed location |
 | Update latency | Records **SHALL** be updated within 5 business days of any infrastructure change |
+| Cable map format | Cable records available in CAD/BIM-compatible and machine-readable (CSV/JSON) formats |
+| Topology alignment | Cable documentation aligned with network topology, fault domains, and pod architecture |
 
 ## Compliance Criteria
 

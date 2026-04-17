@@ -6,7 +6,7 @@ Phased Facility Expansion from 20,000 to 30,000 GPUs
 
 ## Requirement Statement
 
-The facility **SHALL** be designed to support phased expansion from an initial capacity of 20,000 GPUs to a minimum of 30,000 GPUs without requiring replacement of previously installed core infrastructure.
+The facility **SHALL** be designed to support phased expansion at the facility infrastructure level from an initial capacity of 20,000 GPUs to a minimum of 30,000 GPUs without requiring replacement of previously installed core infrastructure.
 
 ## Rationale
 
