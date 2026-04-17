@@ -55,6 +55,12 @@ CATEGORY_INFO = [
     ("18-storage-networking", "STOR", "Storage Networking"),
     ("19-external-connectivity", "EXT", "External Connectivity"),
     ("20-performance-testing", "PERF", "Performance Testing"),
+    ("21-physical-security", "PSEC", "Physical Security"),
+    ("22-fire-protection", "FIRE", "Fire Protection"),
+    ("23-commissioning", "COMM", "Commissioning"),
+    ("24-documentation", "DOC", "Documentation"),
+    ("25-expansion", "EXP", "Expansion"),
+    ("26-maintainability", "MAINT", "Maintainability"),
 ]
 
 CATEGORY_DIR_TO_CODE = {directory: code for directory, code, _ in CATEGORY_INFO}
@@ -67,7 +73,7 @@ VALID_APPLICABILITY = {"Inferencing", "Training", "Both"}
 APPLICABILITY_ALIASES = {"Both (Inferencing and Training)": "Both"}
 VALID_STATUS = {"Draft", "Review", "Final"}
 
-REQ_ID_RE = re.compile(r"^REQ-(INF|TRN)-([A-Z]{2,4})-(\d{3})$")
+REQ_ID_RE = re.compile(r"^REQ-(INF|TRN)-([A-Z]{2,5})-(\d{3})$")
 REQ_ID_SEARCH_RE = re.compile(r"REQ-(INF|TRN)-[A-Z]{2,4}-\d{3}")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RFC2119_RE = re.compile(r"\*\*(SHALL NOT|SHALL|SHOULD NOT|SHOULD|MAY)\*\*|\b(SHALL NOT|SHALL|SHOULD NOT|SHOULD|MAY)\b")
@@ -323,7 +329,7 @@ def validate_metadata(metadata: dict[str, str], file_path: Path, result: Validat
 
 
 def build_md_record(file_path: Path, content: str, sections: dict[str, str], metadata: dict[str, str]) -> RequirementRecord | None:
-    req_id_match = re.search(r"^# Requirement:\s*(REQ-(?:INF|TRN)-[A-Z]{2,4}-\d{3})\s*$", content, re.MULTILINE)
+    req_id_match = re.search(r"^# Requirement:\s*(REQ-(?:INF|TRN)-[A-Z]{2,5}-\d{3})\s*$", content, re.MULTILINE)
     if not req_id_match:
         return None
     req_id = req_id_match.group(1)
@@ -352,7 +358,7 @@ def validate_requirement_md(file_path: Path) -> ValidationResult:
     sections = extract_md_sections(content)
     metadata = extract_md_metadata(content)
 
-    req_id_match = re.search(r"^# Requirement:\s*(REQ-(?:INF|TRN)-[A-Z]{2,4}-\d{3})\s*$", content, re.MULTILINE)
+    req_id_match = re.search(r"^# Requirement:\s*(REQ-(?:INF|TRN)-[A-Z]{2,5}-\d{3})\s*$", content, re.MULTILINE)
     if not req_id_match:
         result.error("Missing or invalid requirement header (expected '# Requirement: REQ-{INF|TRN}-{CAT}-{NNN}')")
         req_id = ""
@@ -641,7 +647,7 @@ def render_requirement_latex(file_path: Path) -> str:
         content = file_path.read_text(encoding="utf-8")
         sections = extract_md_sections(content)
         metadata = extract_md_metadata(content)
-        req_id_match = re.search(r"^# Requirement:\s*(REQ-(?:INF|TRN)-[A-Z]{2,4}-\d{3})\s*$", content, re.MULTILINE)
+        req_id_match = re.search(r"^# Requirement:\s*(REQ-(?:INF|TRN)-[A-Z]{2,5}-\d{3})\s*$", content, re.MULTILINE)
         req_id = req_id_match.group(1) if req_id_match else file_path.stem
         title = sections.get("Title", "").strip()
         statement = sections.get("Requirement Statement", "").strip()
