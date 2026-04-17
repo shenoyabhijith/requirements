@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- Open Compute Project — Data Center Facility v2.0
-- BICSI 002 — Data Center Design and Implementation Best Practices
+- Open Compute Project (Data Center Facility v2.0)
+- BICSI 002 (Data Center Design and Implementation Best Practices)
 
 ---
 

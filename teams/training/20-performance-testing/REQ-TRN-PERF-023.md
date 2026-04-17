@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-606-C — Administration Standard for Telecommunications Infrastructure
-- TIA-568.3-D — Optical Fiber Cabling and Components Standard
+- TIA-606-C (Administration Standard for Telecommunications Infrastructure)
+- TIA-568.3-D (Optical Fiber Cabling and Components Standard)
 - `research/topics/800g-optics-cabling.md`
 
 ---

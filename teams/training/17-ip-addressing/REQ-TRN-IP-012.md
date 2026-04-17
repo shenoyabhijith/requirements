@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 2131 — Dynamic Host Configuration Protocol (DHCP)
-- RFC 1035 — Domain Names — Implementation and Specification
+- RFC 2131 (Dynamic Host Configuration Protocol (DHCP))
+- RFC 1035 (Domain Names — Implementation and Specification)
 - `research/topics/ip-addressing-scale.md`
 - `research/topics/oob-management.md`
 

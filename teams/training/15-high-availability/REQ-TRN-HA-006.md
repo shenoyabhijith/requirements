@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 2992 — Analysis of an Equal-Cost Multi-Path Algorithm
-- IEEE 802.1Qbb — Priority-based Flow Control (PFC)
-- IETF draft-ietf-rtgwg-bgp-pic — BGP Prefix Independent Convergence
+- RFC 2992 (Analysis of an Equal-Cost Multi-Path Algorithm)
+- IEEE 802.1Qbb (Priority-based Flow Control (PFC))
+- IETF draft-ietf-rtgwg-bgp-pic (BGP Prefix Independent Convergence)
 - `research/topics/high-availability-convergence.md`
 - `research/topics/lossless-ethernet.md`
 

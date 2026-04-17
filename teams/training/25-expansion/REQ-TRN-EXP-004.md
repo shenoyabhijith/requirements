@@ -41,7 +41,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NFPA 70E — Standard for Electrical Safety in the Workplace
+- NFPA 70E (Standard for Electrical Safety in the Workplace)
 - Uptime Institute Tier Standard: Operational Sustainability
 
 ---

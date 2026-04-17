@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
-- IETF RFC 8239 — Data Center Benchmarking Methodology
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
+- IETF RFC 8239 (Data Center Benchmarking Methodology)
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/switching-fabric-performance.md`
 

@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
-- NFPA 70 — National Electrical Code (selective coordination requirements)
-- IEEE 3006.5 — Recommended Practice for the Design of Power Systems
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
+- NFPA 70 (National Electrical Code (selective coordination requirements))
+- IEEE 3006.5 (Recommended Practice for the Design of Power Systems)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

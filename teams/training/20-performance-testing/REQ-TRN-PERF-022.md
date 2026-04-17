@@ -45,8 +45,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.3df — Physical Layer Specifications for 800 Gbps Ethernet (RS(544,514) FEC)
-- OIF-FLEXE-02.1 — FlexE Implementation Agreement (FEC interleaving)
+- IEEE 802.3df (Physical Layer Specifications for 800 Gbps Ethernet (RS(544,514) FEC))
+- OIF-FLEXE-02.1 (FlexE Implementation Agreement (FEC interleaving))
 - `research/topics/800g-optics-cabling.md`
 - `research/topics/switching-fabric-performance.md`
 

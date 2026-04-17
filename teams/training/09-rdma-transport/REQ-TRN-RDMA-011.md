@@ -46,9 +46,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- DCQCN — Y. Zhu et al., "Congestion Control for Large-Scale RDMA Deployments" (SIGCOMM 2015)
-- IETF RFC 3168 — Explicit Congestion Notification
-- IEEE 802.1Qbb — Priority-based Flow Control
+- DCQCN (Y. Zhu et al., "Congestion Control for Large-Scale RDMA Deployments" (SIGCOMM 2015))
+- IETF RFC 3168 (Explicit Congestion Notification)
+- IEEE 802.1Qbb (Priority-based Flow Control)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/nic-hardware-offload.md`
 

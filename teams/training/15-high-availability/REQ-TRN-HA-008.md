@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 5880 — Bidirectional Forwarding Detection (BFD)
-- IETF draft-ietf-rtgwg-bgp-pic — BGP Prefix Independent Convergence
+- RFC 5880 (Bidirectional Forwarding Detection (BFD))
+- IETF draft-ietf-rtgwg-bgp-pic (BGP Prefix Independent Convergence)
 - `research/topics/gpu-collective-operations.md`
 - `research/topics/high-availability-convergence.md`
 

@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.3df-2024 — 800 Gigabit Ethernet (fiber reach specifications)
-- TIA-568 — Commercial Building Telecommunications Cabling Standard
+- IEEE 802.3df-2024 (800 Gigabit Ethernet (fiber reach specifications))
+- TIA-568 (Commercial Building Telecommunications Cabling Standard)
 - `research/topics/800g-optics-cabling.md`
 - `research/topics/spine-leaf-fabric-design.md`
 

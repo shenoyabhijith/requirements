@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 5424 — The Syslog Protocol
-- NIST SP 800-92 — Guide to Computer Security Log Management
-- NIST SP 800-53 Rev. 5 — AU-6 (Audit Record Review, Analysis, and Reporting)
+- RFC 5424 (The Syslog Protocol)
+- NIST SP 800-92 (Guide to Computer Security Log Management)
+- NIST SP 800-53 Rev. 5 (AU-6 (Audit Record Review, Analysis, and Reporting))
 - `research/topics/network-security-zero-trust.md`
 
 ---

@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-568.3-D — Optical Fiber Cabling and Components Standard
-- IEC 61746-1 — Calibration of OTDR
-- IEC 61280-4-2 — Installed cable plant attenuation and ORL measurement
+- TIA-568.3-D (Optical Fiber Cabling and Components Standard)
+- IEC 61746-1 (Calibration of OTDR)
+- IEC 61280-4-2 (Installed cable plant attenuation and ORL measurement)
 - `research/topics/800g-optics-cabling.md`
 
 ---

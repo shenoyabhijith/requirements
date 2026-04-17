@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — IR-4 (Incident Handling), AU-6 (Audit Review, Analysis, and Reporting)
-- TIA-942-B — Section 5.3.5 (Security Monitoring and Incident Response)
+- NIST SP 800-53 Rev. 5 (IR-4 (Incident Handling), AU-6 (Audit Review, Analysis, and Reporting))
+- TIA-942-B (Section 5.3.5 (Security Monitoring and Incident Response))
 
 ---
 

@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
-- NFPA 70 — National Electrical Code
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
+- NFPA 70 (National Electrical Code)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4632 — Classless Inter-domain Routing (CIDR)
+- RFC 4632 (Classless Inter-domain Routing (CIDR))
 - `research/topics/ip-addressing-scale.md`
 
 ---

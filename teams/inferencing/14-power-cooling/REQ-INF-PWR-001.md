@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
-- NFPA 70 — National Electrical Code
-- IEEE C57.12.00 — Standard for General Requirements for Liquid-Immersed Distribution, Power, and Regulating Transformers
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
+- NFPA 70 (National Electrical Code)
+- IEEE C57.12.00 (Standard for General Requirements for Liquid-Immersed Distribution, Power, and Regulating Transformers)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

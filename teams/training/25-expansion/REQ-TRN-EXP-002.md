@@ -40,8 +40,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE Guideline 0 — The Commissioning Process
-- IEEE 3006.5 — Recommended Practice for the Use of Probability Methods for Conducting a Reliability Analysis of Industrial and Commercial Power Systems
+- ASHRAE Guideline 0 (The Commissioning Process)
+- IEEE 3006.5 (Recommended Practice for the Use of Probability Methods for Conducting a Reliability Analysis of Industrial and Commercial Power Systems)
 
 ---
 

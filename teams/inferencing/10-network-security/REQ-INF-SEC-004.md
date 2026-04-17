@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 8907 — The TACACS+ Protocol
-- RFC 9887 — TACACS+ over TLS 1.3
-- NIST SP 800-53 Rev. 5 — AC-2 (Account Management), AU-2 (Audit Events)
+- RFC 8907 (The TACACS+ Protocol)
+- RFC 9887 (TACACS+ over TLS 1.3)
+- NIST SP 800-53 Rev. 5 (AC-2 (Account Management), AU-2 (Audit Events))
 - `research/topics/network-security-zero-trust.md`
 
 ---

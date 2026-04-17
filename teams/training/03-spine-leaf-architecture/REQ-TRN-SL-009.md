@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-568 — Commercial Building Telecommunications Cabling Standard
-- TIA-606 — Administration Standard for Telecommunications Infrastructure
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
+- TIA-568 (Commercial Building Telecommunications Cabling Standard)
+- TIA-606 (Administration Standard for Telecommunications Infrastructure)
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 - `research/topics/800g-optics-cabling.md`
 
 ---

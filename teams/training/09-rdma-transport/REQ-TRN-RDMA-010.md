@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- InfiniBand Trade Association — RoCEv2 Specification
-- PCIe 5.0/6.0 Specification — Peer-to-Peer Access
+- InfiniBand Trade Association (RoCEv2 Specification)
+- PCIe 5.0/6.0 Specification (Peer-to-Peer Access)
 - `research/topics/nic-hardware-offload.md`
 - `research/topics/gpu-collective-operations.md`
 

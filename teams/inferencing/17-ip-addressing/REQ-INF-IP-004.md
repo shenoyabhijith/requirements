@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 2131 — Dynamic Host Configuration Protocol (DHCP)
+- RFC 2131 (Dynamic Host Configuration Protocol (DHCP))
 - `research/topics/ip-addressing-scale.md`
 - `research/topics/network-automation-intent.md`
 

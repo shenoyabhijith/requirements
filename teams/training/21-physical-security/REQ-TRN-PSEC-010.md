@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-6 (Monitoring Physical Access), AU-11 (Audit Record Retention)
-- TIA-942-B — Section 5.3.5 (Video Surveillance)
+- NIST SP 800-53 Rev. 5 (PE-6 (Monitoring Physical Access), AU-11 (Audit Record Retention))
+- TIA-942-B (Section 5.3.5 (Video Surveillance))
 
 ---
 

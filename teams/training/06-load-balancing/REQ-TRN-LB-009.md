@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4391 — Transmission of IP Datagrams over InfiniBand
-- Supplement to InfiniBand Architecture Specification Volume 1, Release 1.2.1 — RoCEv2
+- RFC 4391 (Transmission of IP Datagrams over InfiniBand)
+- Supplement to InfiniBand Architecture Specification Volume 1, Release 1.2.1 (RoCEv2)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/gpu-collective-operations.md`
 

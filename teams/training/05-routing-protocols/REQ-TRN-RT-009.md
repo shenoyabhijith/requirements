@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 7432 — BGP MPLS-Based Ethernet VPN (EVPN)
-- IETF RFC 8365 — A Network Virtualization Overlay Solution Using EVPN
+- IETF RFC 7432 (BGP MPLS-Based Ethernet VPN (EVPN))
+- IETF RFC 8365 (A Network Virtualization Overlay Solution Using EVPN)
 - `research/topics/bgp-fabric-routing.md`
 
 ---

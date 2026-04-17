@@ -43,10 +43,10 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
-- IETF RFC 2889 — Benchmarking Methodology for LAN Switching Devices
-- NVIDIA NCCL Tests — `all_reduce_perf` benchmark (github.com/NVIDIA/nccl-tests)
-- MLCommons MLPerf Training — standardized benchmark with defined convergence targets (mlcommons.org)
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
+- IETF RFC 2889 (Benchmarking Methodology for LAN Switching Devices)
+- NVIDIA NCCL Tests (`all_reduce_perf` benchmark (github.com/NVIDIA/nccl-tests))
+- MLCommons MLPerf Training (standardized benchmark with defined convergence targets (mlcommons.org))
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/switching-fabric-performance.md`
 

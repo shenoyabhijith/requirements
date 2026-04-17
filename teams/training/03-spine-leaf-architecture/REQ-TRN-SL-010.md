@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-606 — Administration Standard for Telecommunications Infrastructure
+- TIA-606 (Administration Standard for Telecommunications Infrastructure)
 - `research/topics/spine-leaf-fabric-design.md`
 - `research/topics/800g-optics-cabling.md`
 

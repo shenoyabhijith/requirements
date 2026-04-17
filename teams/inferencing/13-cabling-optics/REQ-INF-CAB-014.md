@@ -45,7 +45,7 @@ Describe how a vendor response will be evaluated:
 
 - TIA-568 Structured Cabling Standard
 - TIA-606 Administration Standard for Telecommunications Infrastructure
-- IEEE 802.3df — Physical Layer Specifications for 400 Gbps and 800 Gbps Ethernet
+- IEEE 802.3df (Physical Layer Specifications for 400 Gbps and 800 Gbps Ethernet)
 
 ---
 

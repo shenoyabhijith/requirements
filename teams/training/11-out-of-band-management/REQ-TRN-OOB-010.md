@@ -46,7 +46,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- DMTF DSP0266 — Redfish Scalable Platforms Management API
+- DMTF DSP0266 (Redfish Scalable Platforms Management API)
 - `research/topics/oob-management.md`
 
 ---

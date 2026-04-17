@@ -45,7 +45,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- InfiniBand Trade Association — RoCEv2 Specification
+- InfiniBand Trade Association (RoCEv2 Specification)
 - IEEE 802.1Qbb (Priority-based Flow Control)
 - IETF RFC 3168 (Explicit Congestion Notification)
 - `research/topics/lossless-ethernet.md`

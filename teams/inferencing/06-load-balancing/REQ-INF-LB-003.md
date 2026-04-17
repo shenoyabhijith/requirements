@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 6585 — Additional HTTP Status Codes (429 Too Many Requests)
-- RFC 9110 — HTTP Semantics
-- IETF draft-ietf-httpapi-ratelimit-headers — RateLimit Header Fields for HTTP
+- RFC 6585 (Additional HTTP Status Codes (429 Too Many Requests))
+- RFC 9110 (HTTP Semantics)
+- IETF draft-ietf-httpapi-ratelimit-headers (RateLimit Header Fields for HTTP)
 - `research/topics/external-connectivity-dci.md`
 
 ---

@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.3df-2024 — 800 Gigabit Ethernet
-- RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
+- IEEE 802.3df-2024 (800 Gigabit Ethernet)
+- RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
 - `research/topics/switching-fabric-performance.md`
 - `research/topics/spine-leaf-fabric-design.md`
 

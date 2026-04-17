@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 5880 — Bidirectional Forwarding Detection (BFD)
+- IETF RFC 5880 (Bidirectional Forwarding Detection (BFD))
 - `research/topics/high-availability-convergence.md`
 
 ---

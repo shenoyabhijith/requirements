@@ -44,7 +44,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/lossless-ethernet.md`
 

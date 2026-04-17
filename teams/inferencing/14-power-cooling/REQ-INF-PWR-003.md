@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers (Tier III/IV)
-- NFPA 70 — National Electrical Code
-- IEEE 3006.7 — Recommended Practice for Determining the Reliability of 7x24 Continuous Power Systems
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers (Tier III/IV))
+- NFPA 70 (National Electrical Code)
+- IEEE 3006.7 (Recommended Practice for Determining the Reliability of 7x24 Continuous Power Systems)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

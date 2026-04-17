@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-3 (Physical Access Control), PE-16 (Delivery and Removal)
-- TIA-942-B — Section 5.3.2 (Shipping and Receiving)
+- NIST SP 800-53 Rev. 5 (PE-3 (Physical Access Control), PE-16 (Delivery and Removal))
+- TIA-942-B (Section 5.3.2 (Shipping and Receiving))
 
 ---
 

@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-3 (Physical Access Control), CP-2 (Contingency Plan)
-- TIA-942-B — Section 5.3 (Facility Expansion and Phasing)
+- NIST SP 800-53 Rev. 5 (PE-3 (Physical Access Control), CP-2 (Contingency Plan))
+- TIA-942-B (Section 5.3 (Facility Expansion and Phasing))
 
 ---
 

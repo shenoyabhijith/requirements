@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.1Qbb — Priority-based Flow Control (PFC)
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- IEEE 802.1Qbb (Priority-based Flow Control (PFC))
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/rail-optimized-topologies.md`
 - `research/topics/high-availability-convergence.md`
 - `research/topics/lossless-ethernet.md`

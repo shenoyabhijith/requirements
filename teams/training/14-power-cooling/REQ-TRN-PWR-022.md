@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 519 — Standard for Harmonic Control in Electric Power Systems
-- NFPA 70 — National Electrical Code
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
+- IEEE 519 (Standard for Harmonic Control in Electric Power Systems)
+- NFPA 70 (National Electrical Code)
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

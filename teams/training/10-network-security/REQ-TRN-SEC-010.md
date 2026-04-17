@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4301 — Security Architecture for the Internet Protocol (IPsec)
-- RFC 4303 — IP Encapsulating Security Payload (ESP)
-- PSP Security Protocol — Google Open Source (2022)
+- RFC 4301 (Security Architecture for the Internet Protocol (IPsec))
+- RFC 4303 (IP Encapsulating Security Payload (ESP))
+- PSP Security Protocol (Google Open Source (2022))
 - `research/topics/network-security-zero-trust.md`
 
 ---

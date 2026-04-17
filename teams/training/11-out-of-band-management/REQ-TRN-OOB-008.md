@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 2131 — Dynamic Host Configuration Protocol (DHCPv4)
-- RFC 8415 — Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+- RFC 2131 (Dynamic Host Configuration Protocol (DHCPv4))
+- RFC 8415 (Dynamic Host Configuration Protocol for IPv6 (DHCPv6))
 - `research/topics/oob-management.md`
 
 ---

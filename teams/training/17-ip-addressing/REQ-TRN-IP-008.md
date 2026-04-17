@@ -44,11 +44,11 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 8200 — Internet Protocol, Version 6 (IPv6) Specification
-- RFC 8950 — Advertising IPv4 NLRI with an IPv6 Next Hop
-- RFC 6164 — Using 127-Bit IPv6 Prefixes on Inter-Router Links
-- RFC 4213 — Basic Transition Mechanisms for IPv6 Hosts and Routers
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- RFC 8200 (Internet Protocol, Version 6 (IPv6) Specification)
+- RFC 8950 (Advertising IPv4 NLRI with an IPv6 Next Hop)
+- RFC 6164 (Using 127-Bit IPv6 Prefixes on Inter-Router Links)
+- RFC 4213 (Basic Transition Mechanisms for IPv6 Hosts and Routers)
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/ip-addressing-scale.md`
 - `research/topics/bgp-fabric-routing.md`
 

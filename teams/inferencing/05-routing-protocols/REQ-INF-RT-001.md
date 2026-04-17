@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
-- RFC 5880/5881 — Bidirectional Forwarding Detection
-- draft-ietf-rtgwg-bgp-pic-23 — BGP Prefix Independent Convergence
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- RFC 5880/5881 (Bidirectional Forwarding Detection)
+- draft-ietf-rtgwg-bgp-pic-23 (BGP Prefix Independent Convergence)
 - `research/topics/high-availability-convergence.md`
 - `research/topics/bgp-fabric-routing.md`
 

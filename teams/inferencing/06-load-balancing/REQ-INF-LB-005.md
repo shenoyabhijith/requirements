@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 9110 — HTTP Semantics
+- RFC 9110 (HTTP Semantics)
 - `research/topics/external-connectivity-dci.md`
 - `research/topics/network-automation-intent.md`
 

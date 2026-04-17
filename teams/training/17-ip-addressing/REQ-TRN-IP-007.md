@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 1918 — Address Allocation for Private Internets
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- RFC 1918 (Address Allocation for Private Internets)
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/ip-addressing-scale.md`
 
 ---

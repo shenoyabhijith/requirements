@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- UEFI Specification 2.5+ — HTTP Boot
-- RFC 2131 — Dynamic Host Configuration Protocol (DHCPv4)
-- RFC 8415 — Dynamic Host Configuration Protocol for IPv6 (DHCPv6)
+- UEFI Specification 2.5+ (HTTP Boot)
+- RFC 2131 (Dynamic Host Configuration Protocol (DHCPv4))
+- RFC 8415 (Dynamic Host Configuration Protocol for IPv6 (DHCPv6))
 - `research/topics/oob-management.md`
 
 ---

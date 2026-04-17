@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 5880 — Bidirectional Forwarding Detection (BFD)
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- RFC 5880 (Bidirectional Forwarding Detection (BFD))
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/high-availability-convergence.md`
 - `research/topics/switching-fabric-performance.md`
 

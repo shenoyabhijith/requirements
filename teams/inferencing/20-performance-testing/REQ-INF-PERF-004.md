@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
-- IETF RFC 2889 — Benchmarking Methodology for LAN Switching Devices (many-to-one patterns)
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
+- IETF RFC 2889 (Benchmarking Methodology for LAN Switching Devices (many-to-one patterns))
 - `research/topics/performance-testing-acceptance.md`
 
 ---

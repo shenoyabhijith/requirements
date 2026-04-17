@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 1191 — Path MTU Discovery
-- IETF RFC 4821 — Packetization Layer Path MTU Discovery
-- InfiniBand Trade Association — RoCEv2 Specification
+- IETF RFC 1191 (Path MTU Discovery)
+- IETF RFC 4821 (Packetization Layer Path MTU Discovery)
+- InfiniBand Trade Association (RoCEv2 Specification)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/nic-hardware-offload.md`
 

@@ -45,7 +45,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE Standard 135, BACnet — A Data Communication Protocol for Building Automation and Control Networks
+- ASHRAE Standard 135, BACnet (A Data Communication Protocol for Building Automation and Control Networks)
 - IEEE Std 1815, Standard for Electric Power Systems Communications (DNP3)
 - Modbus Organization, Modbus Application Protocol Specification
 - TIA-942-B, Telecommunications Infrastructure Standard for Data Centers

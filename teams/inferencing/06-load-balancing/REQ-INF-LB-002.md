@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 9110 — HTTP Semantics
-- RFC 9113 — HTTP/2
+- RFC 9110 (HTTP Semantics)
+- RFC 9113 (HTTP/2)
 - `research/topics/external-connectivity-dci.md`
 
 ---

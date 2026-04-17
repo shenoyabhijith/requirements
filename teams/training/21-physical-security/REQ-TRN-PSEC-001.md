@@ -41,9 +41,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE (Physical and Environmental Protection) family
-- TIA-942-B — Telecommunications Infrastructure Standard for Data Centers, Section 5 (Architectural)
-- NIST SP 800-46 — Guide to Enterprise Telework, Remote Access, and BYOD Security (physical access principles)
+- NIST SP 800-53 Rev. 5 (PE (Physical and Environmental Protection) family)
+- TIA-942-B (Telecommunications Infrastructure Standard for Data Centers, Section 5 (Architectural))
+- NIST SP 800-46 (Guide to Enterprise Telework, Remote Access, and BYOD Security (physical access principles))
 
 ---
 

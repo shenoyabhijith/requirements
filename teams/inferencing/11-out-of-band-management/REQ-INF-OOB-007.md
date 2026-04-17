@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-63B — Digital Identity Guidelines: Authentication and Lifecycle Management
-- NIST SP 800-53 Rev. 5 — IA-2 (Identification and Authentication)
+- NIST SP 800-63B (Digital Identity Guidelines: Authentication and Lifecycle Management)
+- NIST SP 800-53 Rev. 5 (IA-2 (Identification and Authentication))
 - `research/topics/oob-management.md`
 - `research/topics/network-security-zero-trust.md`
 

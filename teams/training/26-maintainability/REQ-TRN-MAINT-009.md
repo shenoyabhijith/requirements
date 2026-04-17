@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Topology
-- ISO 22237-1 Information Technology — Data Centre Facilities and Infrastructures
+- ISO 22237-1 Information Technology (Data Centre Facilities and Infrastructures)
 
 ---
 

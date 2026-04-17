@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 6824 — TCP Extensions for Multipath Operation with Multiple Addresses
+- RFC 6824 (TCP Extensions for Multipath Operation with Multiple Addresses)
 - `research/topics/high-availability-convergence.md`
 
 ---

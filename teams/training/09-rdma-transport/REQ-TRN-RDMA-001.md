@@ -46,8 +46,8 @@ Describe how a vendor response will be evaluated:
 - IEEE 802.1Qbb (Priority-based Flow Control)
 - IEEE 802.1Qaz (Enhanced Transmission Selection)
 - IETF RFC 3168 (Explicit Congestion Notification)
-- InfiniBand Trade Association — RoCEv2 Specification
-- OCP Future Technologies — AI Networking Requirements
+- InfiniBand Trade Association (RoCEv2 Specification)
+- OCP Future Technologies (AI Networking Requirements)
 
 ---
 

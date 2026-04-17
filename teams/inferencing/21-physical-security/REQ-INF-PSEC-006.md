@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-3 (Physical Access Control), PE-18 (Location of Information System Components)
-- TIA-942-B — Section 5.3.3 (Traffic Flow and Access Path Design)
+- NIST SP 800-53 Rev. 5 (PE-3 (Physical Access Control), PE-18 (Location of Information System Components))
+- TIA-942-B (Section 5.3.3 (Traffic Flow and Access Path Design))
 
 ---
 

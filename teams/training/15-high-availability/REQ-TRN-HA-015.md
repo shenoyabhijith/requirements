@@ -41,7 +41,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 - `research/topics/power-cooling-network-switches.md`
 - `research/topics/high-availability-convergence.md`
 

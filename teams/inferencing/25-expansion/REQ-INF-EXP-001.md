@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Operational Sustainability
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 
 ---
 

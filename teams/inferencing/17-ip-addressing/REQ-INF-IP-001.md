@@ -41,8 +41,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 1918 — Address Allocation for Private Internets
-- RFC 4291 — IP Version 6 Addressing Architecture
+- RFC 1918 (Address Allocation for Private Internets)
+- RFC 4291 (IP Version 6 Addressing Architecture)
 - `research/topics/ip-addressing-scale.md`
 
 ---

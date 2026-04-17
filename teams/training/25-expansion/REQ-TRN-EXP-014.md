@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Topology
-- NFPA 70E — Standard for Electrical Safety in the Workplace
+- NFPA 70E (Standard for Electrical Safety in the Workplace)
 
 ---
 

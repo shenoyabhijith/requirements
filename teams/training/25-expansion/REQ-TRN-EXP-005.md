@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- BICSI 002 — Data Center Design and Implementation Best Practices
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
+- BICSI 002 (Data Center Design and Implementation Best Practices)
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 
 ---
 

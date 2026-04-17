@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- SFF-8472 — Diagnostic Monitoring Interface for Optical Transceivers
-- SFF-8636 — Management Interface for 4-lane Modules and Cables
-- CMIS 5.0 — Common Management Interface Specification (for OSFP/QSFP-DD800)
+- SFF-8472 (Diagnostic Monitoring Interface for Optical Transceivers)
+- SFF-8636 (Management Interface for 4-lane Modules and Cables)
+- CMIS 5.0 (Common Management Interface Specification (for OSFP/QSFP-DD800))
 - `research/topics/800g-optics-cabling.md`
 
 ---

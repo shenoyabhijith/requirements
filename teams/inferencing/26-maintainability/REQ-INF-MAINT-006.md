@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - BICSI 002 Data Center Design and Implementation Best Practices
-- ISO 22237-1 Information Technology — Data Centre Facilities and Infrastructures
+- ISO 22237-1 Information Technology (Data Centre Facilities and Infrastructures)
 
 ---
 

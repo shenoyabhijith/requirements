@@ -41,7 +41,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ITIL 4 — Change Enablement Practice
+- ITIL 4 (Change Enablement Practice)
 - Uptime Institute Tier Standard: Operational Sustainability
 
 ---

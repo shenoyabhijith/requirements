@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-207 — Zero Trust Architecture
+- NIST SP 800-207 (Zero Trust Architecture)
 - `research/topics/network-security-zero-trust.md`
 - `research/topics/multi-tenant-gpu-networking.md`
 

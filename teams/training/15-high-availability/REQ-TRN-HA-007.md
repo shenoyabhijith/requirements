@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 5880 — Bidirectional Forwarding Detection (BFD)
-- IETF RFC 5881 — BFD for IPv4 and IPv6 (Single Hop)
-- IETF draft-ietf-rtgwg-bgp-pic — BGP Prefix Independent Convergence
+- IETF RFC 5880 (Bidirectional Forwarding Detection (BFD))
+- IETF RFC 5881 (BFD for IPv4 and IPv6 (Single Hop))
+- IETF draft-ietf-rtgwg-bgp-pic (BGP Prefix Independent Convergence)
 - `research/topics/high-availability-convergence.md`
 - `research/topics/bgp-fabric-routing.md`
 

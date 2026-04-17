@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 1918 — Address Allocation for Private Internets
+- RFC 1918 (Address Allocation for Private Internets)
 - `research/topics/ip-addressing-scale.md`
 - `research/topics/network-automation-intent.md`
 

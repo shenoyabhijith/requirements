@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/adaptive-routing.md`
 - `research/topics/switching-fabric-performance.md`
 

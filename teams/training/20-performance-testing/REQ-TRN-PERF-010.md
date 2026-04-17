@@ -51,10 +51,10 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
 - MLCommons MLPerf Training (mlcommons.org)
 - NVIDIA NCCL Tests (github.com/NVIDIA/nccl-tests)
-- Ultra Ethernet Consortium 1.0 — compliance testing framework
+- Ultra Ethernet Consortium 1.0 (compliance testing framework)
 - `research/topics/performance-testing-acceptance.md`
 
 ---

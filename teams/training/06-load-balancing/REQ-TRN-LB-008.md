@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 9232 — Network Telemetry Framework
+- RFC 9232 (Network Telemetry Framework)
 - `research/topics/streaming-telemetry.md`
 
 ---

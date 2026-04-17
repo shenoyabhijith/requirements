@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- InfiniBand Trade Association — RoCEv2 Specification
-- IEEE 802.1Qbb — Priority-based Flow Control
+- InfiniBand Trade Association (RoCEv2 Specification)
+- IEEE 802.1Qbb (Priority-based Flow Control)
 - `research/topics/lossless-ethernet.md`
 
 ---

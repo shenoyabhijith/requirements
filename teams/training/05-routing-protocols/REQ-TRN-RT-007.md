@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 5880 — Bidirectional Forwarding Detection (BFD)
-- IETF RFC 5881 — Bidirectional Forwarding Detection for IPv4 and IPv6 (Single Hop)
+- IETF RFC 5880 (Bidirectional Forwarding Detection (BFD))
+- IETF RFC 5881 (Bidirectional Forwarding Detection for IPv4 and IPv6 (Single Hop))
 - `research/topics/bgp-fabric-routing.md`
 - `research/topics/high-availability-convergence.md`
 

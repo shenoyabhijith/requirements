@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 5765 — Security Issues Found with Session Initiation Protocol (for health-check pattern references)
+- RFC 5765 (Security Issues Found with Session Initiation Protocol (for health-check pattern references))
 - `research/topics/high-availability-convergence.md`
 
 ---

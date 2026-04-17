@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 2992 — Analysis of an Equal-Cost Multi-Path Algorithm
-- RFC 6790 — The Use of Entropy Labels in MPLS Forwarding
+- RFC 2992 (Analysis of an Equal-Cost Multi-Path Algorithm)
+- RFC 6790 (The Use of Entropy Labels in MPLS Forwarding)
 - `research/topics/adaptive-routing.md`
 
 ---

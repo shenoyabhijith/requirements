@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.3bs — 200 Gbps and 400 Gbps Ethernet
-- IETF RFC 4821 — Packetization Layer Path MTU Discovery
+- IEEE 802.3bs (200 Gbps and 400 Gbps Ethernet)
+- IETF RFC 4821 (Packetization Layer Path MTU Discovery)
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/800g-optics-cabling.md`
 

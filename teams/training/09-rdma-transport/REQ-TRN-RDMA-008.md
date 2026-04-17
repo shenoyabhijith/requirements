@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.1Qbb — Priority-based Flow Control
-- IEEE 802.1Qaz — Enhanced Transmission Selection
-- IETF RFC 3168 — Explicit Congestion Notification
+- IEEE 802.1Qbb (Priority-based Flow Control)
+- IEEE 802.1Qaz (Enhanced Transmission Selection)
+- IETF RFC 3168 (Explicit Congestion Notification)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/qos-traffic-classification.md`
 

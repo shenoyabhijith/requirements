@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-3 (Physical Access Control), PE-6 (Monitoring Physical Access)
-- TIA-942-B — Section 5.3.1 (Site Selection and Perimeter Protection)
+- NIST SP 800-53 Rev. 5 (PE-3 (Physical Access Control), PE-6 (Monitoring Physical Access))
+- TIA-942-B (Section 5.3.1 (Site Selection and Perimeter Protection))
 
 ---
 

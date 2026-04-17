@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-3 (Physical Access Control), RA-3 (Risk Assessment)
-- TIA-942-B — Section 5.3 (Security Zones)
+- NIST SP 800-53 Rev. 5 (PE-3 (Physical Access Control), RA-3 (Risk Assessment))
+- TIA-942-B (Section 5.3 (Security Zones))
 
 ---
 

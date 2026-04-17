@@ -41,8 +41,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
-- Open Compute Project — Data Center Facility v2.0
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
+- Open Compute Project (Data Center Facility v2.0)
 
 ---
 

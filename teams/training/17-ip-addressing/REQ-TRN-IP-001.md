@@ -44,10 +44,10 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 1918 — Address Allocation for Private Internets
-- RFC 4632 — Classless Inter-domain Routing (CIDR)
-- RFC 7938 — Use of BGP in Large-Scale Data Centers (Section 5, addressing guidance)
-- RFC 8365 — A Network Virtualization Overlay Solution Using EVPN
+- RFC 1918 (Address Allocation for Private Internets)
+- RFC 4632 (Classless Inter-domain Routing (CIDR))
+- RFC 7938 (Use of BGP in Large-Scale Data Centers (Section 5, addressing guidance))
+- RFC 8365 (A Network Virtualization Overlay Solution Using EVPN)
 - `research/topics/ip-addressing-scale.md`
 - `research/topics/bgp-fabric-routing.md`
 

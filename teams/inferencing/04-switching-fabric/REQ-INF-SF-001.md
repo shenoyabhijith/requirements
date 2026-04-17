@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 
 - IEEE 802.3bs (400 Gigabit Ethernet)
 - IEEE 802.3df (800 Gigabit Ethernet)
-- OCP Future Technologies — AI Networking Specifications
+- OCP Future Technologies (AI Networking Specifications)
 
 ---
 

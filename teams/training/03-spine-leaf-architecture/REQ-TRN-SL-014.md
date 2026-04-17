@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4364 — BGP/MPLS IP Virtual Private Networks (VPNs)
-- IEEE 802.1Q — Virtual Bridged Local Area Networks
+- RFC 4364 (BGP/MPLS IP Virtual Private Networks (VPNs))
+- IEEE 802.1Q (Virtual Bridged Local Area Networks)
 - `research/topics/oob-management.md`
 - `research/topics/spine-leaf-fabric-design.md`
 

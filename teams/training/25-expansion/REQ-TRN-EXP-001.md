@@ -43,7 +43,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Topology
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
 
 ---
 

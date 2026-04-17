@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 5880/5881 — Bidirectional Forwarding Detection (BFD)
-- draft-ietf-rtgwg-bgp-pic — BGP Prefix Independent Convergence
+- IETF RFC 5880/5881 (Bidirectional Forwarding Detection (BFD))
+- draft-ietf-rtgwg-bgp-pic (BGP Prefix Independent Convergence)
 - NVIDIA NCCL Tests (github.com/NVIDIA/nccl-tests)
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/high-availability-convergence.md`

@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 9110 — HTTP Semantics
-- RFC 9113 — HTTP/2
-- RFC 8446 — The Transport Layer Security (TLS) Protocol Version 1.3
+- RFC 9110 (HTTP Semantics)
+- RFC 9113 (HTTP/2)
+- RFC 8446 (The Transport Layer Security (TLS) Protocol Version 1.3)
 
 ---
 

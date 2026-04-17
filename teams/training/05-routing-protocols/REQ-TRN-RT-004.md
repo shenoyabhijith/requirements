@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 8950 — Advertising IPv4 Network Layer Reachability Information (NLRI) with an IPv6 Next Hop
-- IETF RFC 7938 — Use of BGP in Large-Scale Data Centers
-- IETF RFC 2545 — Use of BGP-4 Multiprotocol Extensions for IPv6 Inter-Domain Routing
+- IETF RFC 8950 (Advertising IPv4 Network Layer Reachability Information (NLRI) with an IPv6 Next Hop)
+- IETF RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- IETF RFC 2545 (Use of BGP-4 Multiprotocol Extensions for IPv6 Inter-Domain Routing)
 - `research/topics/bgp-fabric-routing.md`
 
 ---

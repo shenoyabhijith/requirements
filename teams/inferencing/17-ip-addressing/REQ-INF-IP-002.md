@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4364 — BGP/MPLS IP Virtual Private Networks (VPNs)
-- RFC 8365 — A Network Virtualization Overlay Solution Using EVPN
+- RFC 4364 (BGP/MPLS IP Virtual Private Networks (VPNs))
+- RFC 8365 (A Network Virtualization Overlay Solution Using EVPN)
 - `research/topics/ip-addressing-scale.md`
 
 ---

@@ -42,11 +42,11 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 3021 — Using 31-Bit Prefixes on IPv4 Point-to-Point Links
-- RFC 6164 — Using 127-Bit IPv6 Prefixes on Inter-Router Links
-- RFC 1918 — Address Allocation for Private Internets
-- RFC 4193 — Unique Local IPv6 Unicast Addresses
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- RFC 3021 (Using 31-Bit Prefixes on IPv4 Point-to-Point Links)
+- RFC 6164 (Using 127-Bit IPv6 Prefixes on Inter-Router Links)
+- RFC 1918 (Address Allocation for Private Internets)
+- RFC 4193 (Unique Local IPv6 Unicast Addresses)
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/ip-addressing-scale.md`
 
 ---

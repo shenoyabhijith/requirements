@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.3df-2024 — 800GbE PHY, RS(544,514) FEC, post-FEC BER requirements
-- IEEE 802.3bs — 400GbE Ethernet standard
+- IEEE 802.3df-2024 (800GbE PHY, RS(544,514) FEC, post-FEC BER requirements)
+- IEEE 802.3bs (400GbE Ethernet standard)
 - `research/topics/switching-fabric-performance.md`
 - `research/topics/performance-testing-acceptance.md`
 

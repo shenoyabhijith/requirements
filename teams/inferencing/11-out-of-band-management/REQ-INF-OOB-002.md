@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- DMTF DSP0266 — Redfish Scalable Platforms Management API
-- DMTF DSP2051 — Redfish Telemetry
+- DMTF DSP0266 (Redfish Scalable Platforms Management API)
+- DMTF DSP2051 (Redfish Telemetry)
 - `research/topics/oob-management.md`
 
 ---

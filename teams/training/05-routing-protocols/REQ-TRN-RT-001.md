@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 7938 — Use of BGP in Large-Scale Data Centers
-- IETF RFC 4271 — A Border Gateway Protocol 4 (BGP-4)
+- IETF RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- IETF RFC 4271 (A Border Gateway Protocol 4 (BGP-4))
 - `research/topics/bgp-fabric-routing.md`
 
 ---

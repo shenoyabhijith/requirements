@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Topology
-- BICSI 002 — Data Center Design and Implementation Best Practices
+- BICSI 002 (Data Center Design and Implementation Best Practices)
 
 ---
 

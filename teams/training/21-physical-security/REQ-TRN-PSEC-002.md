@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-3 (Physical Access Control)
-- TIA-942-B — Section 5.3 (Facility Expansion Considerations)
+- NIST SP 800-53 Rev. 5 (PE-3 (Physical Access Control))
+- TIA-942-B (Section 5.3 (Facility Expansion Considerations))
 
 ---
 

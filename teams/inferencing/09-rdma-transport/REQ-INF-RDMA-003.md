@@ -44,7 +44,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- InfiniBand Trade Association — RoCEv2 Specification
+- InfiniBand Trade Association (RoCEv2 Specification)
 - `research/topics/multi-tenant-gpu-networking.md`
 - `research/topics/nic-hardware-offload.md`
 - `research/topics/lossless-ethernet.md`

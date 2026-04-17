@@ -41,8 +41,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 793 — Transmission Control Protocol
-- RFC 768 — User Datagram Protocol
+- RFC 793 (Transmission Control Protocol)
+- RFC 768 (User Datagram Protocol)
 
 ---
 

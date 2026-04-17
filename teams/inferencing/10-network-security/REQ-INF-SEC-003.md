@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-207 — Zero Trust Architecture (August 2020)
-- NIST SP 800-207A — Zero Trust Architecture for Cloud-Native Multi-Cloud
-- NIST SP 800-53 Rev. 5 — Security and Privacy Controls
+- NIST SP 800-207 (Zero Trust Architecture (August 2020))
+- NIST SP 800-207A (Zero Trust Architecture for Cloud-Native Multi-Cloud)
+- NIST SP 800-53 Rev. 5 (Security and Privacy Controls)
 - `research/topics/network-security-zero-trust.md`
 
 ---

@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
-- IEEE 802.3df-2024 — 800 Gbps Ethernet
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- IEEE 802.3df-2024 (800 Gbps Ethernet)
 - `research/topics/spine-leaf-fabric-design.md`
 - `research/topics/rail-optimized-topologies.md`
 

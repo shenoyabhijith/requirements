@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEC 61300-3-35 — Fibre optic interconnecting devices and passive components — Endface visual inspection
-- TIA-568.3-D — Optical Fiber Cabling and Components Standard
+- IEC 61300-3-35 (Fibre optic interconnecting devices and passive components — Endface visual inspection)
+- TIA-568.3-D (Optical Fiber Cabling and Components Standard)
 - `research/topics/800g-optics-cabling.md`
 
 ---

@@ -41,9 +41,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 1997 — BGP Communities Attribute
-- RFC 4360 — BGP Extended Communities Attribute
-- RFC 8092 — BGP Large Communities Attribute
+- RFC 1997 (BGP Communities Attribute)
+- RFC 4360 (BGP Extended Communities Attribute)
+- RFC 8092 (BGP Large Communities Attribute)
 - `research/topics/bgp-fabric-routing.md`
 
 ---

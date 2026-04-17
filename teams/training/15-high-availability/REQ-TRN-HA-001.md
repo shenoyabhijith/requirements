@@ -41,8 +41,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
-- RFC 2992 — Analysis of an Equal-Cost Multi-Path Algorithm
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- RFC 2992 (Analysis of an Equal-Cost Multi-Path Algorithm)
 - `research/topics/high-availability-convergence.md`
 - `research/topics/spine-leaf-fabric-design.md`
 

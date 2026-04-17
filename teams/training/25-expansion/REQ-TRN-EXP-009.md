@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Operational Sustainability
-- ASHRAE Guideline 0 — The Commissioning Process
+- ASHRAE Guideline 0 (The Commissioning Process)
 
 ---
 

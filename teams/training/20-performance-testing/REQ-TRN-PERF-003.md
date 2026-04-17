@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
-- NVIDIA NCCL Tests — `all_reduce_perf`, `all_gather_perf`, `reduce_scatter_perf` (github.com/NVIDIA/nccl-tests)
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
+- NVIDIA NCCL Tests (`all_reduce_perf`, `all_gather_perf`, `reduce_scatter_perf` (github.com/NVIDIA/nccl-tests))
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/lossless-ethernet.md`
 

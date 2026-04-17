@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PL-2 (System Security Plan), PE-3 (Physical Access Control)
-- TIA-942-B — Section 5.3 (Security Documentation and Operations)
+- NIST SP 800-53 Rev. 5 (PL-2 (System Security Plan), PE-3 (Physical Access Control))
+- TIA-942-B (Section 5.3 (Security Documentation and Operations))
 
 ---
 

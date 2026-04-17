@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE Guideline 0 — The Commissioning Process
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
-- NETA ATS — Acceptance Testing Specifications for Electrical Power Equipment and Systems
+- ASHRAE Guideline 0 (The Commissioning Process)
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
+- NETA ATS (Acceptance Testing Specifications for Electrical Power Equipment and Systems)
 
 ---
 

@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 9110 — HTTP Semantics
-- RFC 7230 — Hypertext Transfer Protocol (HTTP/1.1): Message Syntax and Routing
+- RFC 9110 (HTTP Semantics)
+- RFC 7230 (Hypertext Transfer Protocol (HTTP/1.1): Message Syntax and Routing)
 - `research/topics/external-connectivity-dci.md`
 
 ---

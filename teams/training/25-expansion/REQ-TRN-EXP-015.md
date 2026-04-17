@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- Open Compute Project — Data Center Facility v2.0
+- Open Compute Project (Data Center Facility v2.0)
 - Uptime Institute Tier Standard: Operational Sustainability
 
 ---

@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 9110 — HTTP Semantics
-- RFC 6455 — The WebSocket Protocol
+- RFC 9110 (HTTP Semantics)
+- RFC 6455 (The WebSocket Protocol)
 - `research/topics/high-availability-convergence.md`
 
 ---

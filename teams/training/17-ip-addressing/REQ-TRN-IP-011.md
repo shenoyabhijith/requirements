@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 5771 — IANA Guidelines for IPv4 Multicast Address Assignments
-- RFC 4291 — IP Version 6 Addressing Architecture (Section 2.7, Multicast Addresses)
-- RFC 2365 — Administratively Scoped IP Multicast
+- RFC 5771 (IANA Guidelines for IPv4 Multicast Address Assignments)
+- RFC 4291 (IP Version 6 Addressing Architecture (Section 2.7, Multicast Addresses))
+- RFC 2365 (Administratively Scoped IP Multicast)
 - `research/topics/ip-addressing-scale.md`
 
 ---

@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.1Qbb — Priority-based Flow Control
-- IETF RFC 3168 — Explicit Congestion Notification
-- Microsoft "RDMA over Commodity Ethernet at Scale" (SIGCOMM 2016) — packet loss impact on RDMA throughput
+- IEEE 802.1Qbb (Priority-based Flow Control)
+- IETF RFC 3168 (Explicit Congestion Notification)
+- Microsoft "RDMA over Commodity Ethernet at Scale" (SIGCOMM 2016) (packet loss impact on RDMA throughput)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/switching-fabric-performance.md`

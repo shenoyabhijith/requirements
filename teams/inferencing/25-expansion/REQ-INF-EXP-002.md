@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 ## References
 
 - Uptime Institute Tier Standard: Topology
-- Open Compute Project — Data Center Facility v2.0
+- Open Compute Project (Data Center Facility v2.0)
 
 ---
 

@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- InfiniBand Trade Association — RoCEv2 Specification (connection management)
-- IETF RFC 5765 — Security Issues Found with Session Initiation Protocol
+- InfiniBand Trade Association (RoCEv2 Specification (connection management))
+- IETF RFC 5765 (Security Issues Found with Session Initiation Protocol)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/high-availability-convergence.md`
 

@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE Guideline 0 — The Commissioning Process
-- NFPA 70 — National Electrical Code
+- ASHRAE Guideline 0 (The Commissioning Process)
+- NFPA 70 (National Electrical Code)
 
 ---
 

@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 8555 — Automatic Certificate Management Environment (ACME)
-- RFC 8446 — Transport Layer Security (TLS) Protocol Version 1.3
-- NIST SP 800-57 — Recommendation for Key Management (cryptoperiods)
+- RFC 8555 (Automatic Certificate Management Environment (ACME))
+- RFC 8446 (Transport Layer Security (TLS) Protocol Version 1.3)
+- NIST SP 800-57 (Recommendation for Key Management (cryptoperiods))
 - `research/topics/network-security-zero-trust.md`
 
 ---

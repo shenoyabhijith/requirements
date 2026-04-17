@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-193 — Platform Firmware Resiliency Guidelines (May 2018)
-- OCP S.A.F.E. — Security Audit Framework and Evaluation (October 2023)
+- NIST SP 800-193 (Platform Firmware Resiliency Guidelines (May 2018))
+- OCP S.A.F.E. (Security Audit Framework and Evaluation (October 2023))
 - `research/topics/network-security-zero-trust.md`
 
 ---

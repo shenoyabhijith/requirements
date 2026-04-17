@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 8326 — Graceful BGP Session Shutdown
-- RFC 7938 — Use of BGP for Routing in Large-Scale Data Centers
+- RFC 8326 (Graceful BGP Session Shutdown)
+- RFC 7938 (Use of BGP for Routing in Large-Scale Data Centers)
 - `research/topics/high-availability-convergence.md`
 
 ---

@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
-- ASHRAE 90.4 — Energy Standard for Data Centers
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
+- ASHRAE 90.4 (Energy Standard for Data Centers)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

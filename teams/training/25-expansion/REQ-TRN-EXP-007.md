@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- OSHA 29 CFR 1926 — Safety and Health Regulations for Construction
-- ASHRAE Guideline 0 — The Commissioning Process
+- OSHA 29 CFR 1926 (Safety and Health Regulations for Construction)
+- ASHRAE Guideline 0 (The Commissioning Process)
 
 ---
 

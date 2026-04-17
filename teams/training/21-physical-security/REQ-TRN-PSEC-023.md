@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-16 (Delivery and Removal), SA-12 (Supply Chain Protection)
-- TIA-942-B — Section 5.3.2 (Shipping, Receiving, and Staging)
+- NIST SP 800-53 Rev. 5 (PE-16 (Delivery and Removal), SA-12 (Supply Chain Protection))
+- TIA-942-B (Section 5.3.2 (Shipping, Receiving, and Staging))
 
 ---
 

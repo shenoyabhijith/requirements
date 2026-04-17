@@ -45,8 +45,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- NIST SP 800-53 Rev. 5 — PE-6 (Monitoring Physical Access), IR-4 (Incident Handling), SI-4 (Information System Monitoring)
-- TIA-942-B — Section 5.3.5 (Security Monitoring and Response)
+- NIST SP 800-53 Rev. 5 (PE-6 (Monitoring Physical Access), IR-4 (Incident Handling), SI-4 (Information System Monitoring))
+- TIA-942-B (Section 5.3.5 (Security Monitoring and Response))
 
 ---
 

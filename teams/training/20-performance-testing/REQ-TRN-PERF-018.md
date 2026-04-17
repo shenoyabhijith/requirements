@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-568.3-D — Optical Fiber Cabling and Components Standard
-- IEC 61280-4-2 — Fibre-optic communication subsystem test procedures — Part 4-2: Installed cable plant — Single-mode attenuation and ORL measurement
-- IEEE 802.3df — 800 Gbps Ethernet
+- TIA-568.3-D (Optical Fiber Cabling and Components Standard)
+- IEC 61280-4-2 (Fibre-optic communication subsystem test procedures — Part 4-2: Installed cable plant — Single-mode attenuation and ORL measurement)
+- IEEE 802.3df (800 Gbps Ethernet)
 - `research/topics/800g-optics-cabling.md`
 
 ---

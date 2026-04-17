@@ -44,7 +44,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - InfiniBand Trade Association, RoCEv2 Specification
 - `research/topics/ip-addressing-scale.md`
 

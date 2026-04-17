@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4291 — IP Version 6 Addressing Architecture
-- RFC 8200 — Internet Protocol, Version 6 (IPv6)
+- RFC 4291 (IP Version 6 Addressing Architecture)
+- RFC 8200 (Internet Protocol, Version 6 (IPv6))
 - `research/topics/ip-addressing-scale.md`
 
 ---

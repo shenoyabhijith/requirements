@@ -41,8 +41,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ISO 14644-1 — Cleanrooms and Associated Controlled Environments
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
+- ISO 14644-1 (Cleanrooms and Associated Controlled Environments)
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
 
 ---
 

@@ -44,9 +44,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE TC 9.9 — Liquid Cooling Guidelines for Datacom Equipment Centers
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
-- NFPA 75 — Standard for the Fire Protection of Information Technology Equipment
+- ASHRAE TC 9.9 (Liquid Cooling Guidelines for Datacom Equipment Centers)
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
+- NFPA 75 (Standard for the Fire Protection of Information Technology Equipment)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 5905 — Network Time Protocol Version 4
-- IEEE 1588 — Precision Time Protocol (PTP)
+- IETF RFC 5905 (Network Time Protocol Version 4)
+- IEEE 1588 (Precision Time Protocol (PTP))
 - `research/topics/streaming-telemetry.md`
 - `research/topics/bgp-fabric-routing.md`
 

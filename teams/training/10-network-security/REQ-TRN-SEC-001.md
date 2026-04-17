@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.1AE-2018 — Media Access Control (MAC) Security
-- IEEE 802.1AEcg-2017 — MACsec Extended Packet Numbering and GCM-AES-256
-- IEEE 802.1X-2020 — Port-Based Network Access Control
+- IEEE 802.1AE-2018 (Media Access Control (MAC) Security)
+- IEEE 802.1AEcg-2017 (MACsec Extended Packet Numbering and GCM-AES-256)
+- IEEE 802.1X-2020 (Port-Based Network Access Control)
 - `research/topics/network-security-zero-trust.md`
 
 ---

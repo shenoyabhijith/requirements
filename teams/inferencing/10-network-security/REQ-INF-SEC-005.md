@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7348 — Virtual eXtensible Local Area Network (VXLAN)
-- RFC 4364 — BGP/MPLS IP Virtual Private Networks (VPNs)
+- RFC 7348 (Virtual eXtensible Local Area Network (VXLAN))
+- RFC 4364 (BGP/MPLS IP Virtual Private Networks (VPNs))
 - `research/topics/multi-tenant-gpu-networking.md`
 - `research/topics/network-security-zero-trust.md`
 

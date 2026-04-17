@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
-- NFPA 70 — National Electrical Code
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
+- NFPA 70 (National Electrical Code)
 
 ---
 

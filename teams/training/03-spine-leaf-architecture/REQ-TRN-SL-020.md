@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-606 — Administration Standard for Telecommunications Infrastructure
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
+- TIA-606 (Administration Standard for Telecommunications Infrastructure)
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 - `research/topics/spine-leaf-fabric-design.md`
 
 ---

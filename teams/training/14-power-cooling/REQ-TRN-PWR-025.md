@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- TIA-942 — Telecommunications Infrastructure Standard for Data Centers
-- NFPA 70 — National Electrical Code, Article 210 (Branch Circuits)
-- IEEE 3006.7 — Recommended Practice for Determining the Reliability of 7x24 Continuous Power Systems in Industrial and Commercial Facilities
+- TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
+- NFPA 70 (National Electrical Code, Article 210 (Branch Circuits))
+- IEEE 3006.7 (Recommended Practice for Determining the Reliability of 7x24 Continuous Power Systems in Industrial and Commercial Facilities)
 - `research/topics/power-cooling-network-switches.md`
 
 ---

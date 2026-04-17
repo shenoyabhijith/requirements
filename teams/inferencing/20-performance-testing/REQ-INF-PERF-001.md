@@ -43,9 +43,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 2544 — Benchmarking Methodology for Network Interconnect Devices
-- IETF RFC 2889 — Benchmarking Methodology for LAN Switching Devices
-- IEEE 802.3df-2024 — 800GbE PHY and FEC specifications
+- IETF RFC 2544 (Benchmarking Methodology for Network Interconnect Devices)
+- IETF RFC 2889 (Benchmarking Methodology for LAN Switching Devices)
+- IEEE 802.3df-2024 (800GbE PHY and FEC specifications)
 - `research/topics/performance-testing-acceptance.md`
 - `research/topics/switching-fabric-performance.md`
 

@@ -41,8 +41,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
-- RFC 4786 — Operation of Anycast Services
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- RFC 4786 (Operation of Anycast Services)
 - `research/topics/external-connectivity-dci.md`
 - `research/topics/bgp-fabric-routing.md`
 

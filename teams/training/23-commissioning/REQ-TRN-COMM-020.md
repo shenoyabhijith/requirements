@@ -43,8 +43,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE Guideline 0 — The Commissioning Process
-- NETA ATS — Acceptance Testing Specifications for Electrical Power Equipment and Systems
+- ASHRAE Guideline 0 (The Commissioning Process)
+- NETA ATS (Acceptance Testing Specifications for Electrical Power Equipment and Systems)
 
 ---
 

@@ -44,8 +44,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IEEE 802.1Qbb — Priority-based Flow Control
-- IEEE 802.1Qaz — Enhanced Transmission Selection
+- IEEE 802.1Qbb (Priority-based Flow Control)
+- IEEE 802.1Qaz (Enhanced Transmission Selection)
 - `research/topics/lossless-ethernet.md`
 - `research/topics/qos-traffic-classification.md`
 

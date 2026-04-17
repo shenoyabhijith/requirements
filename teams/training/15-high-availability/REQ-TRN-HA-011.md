@@ -42,9 +42,9 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- IETF RFC 4724 — Graceful Restart Mechanism for BGP
-- RFC 5880 — Bidirectional Forwarding Detection (BFD)
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
+- IETF RFC 4724 (Graceful Restart Mechanism for BGP)
+- RFC 5880 (Bidirectional Forwarding Detection (BFD))
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
 - `research/topics/high-availability-convergence.md`
 - `research/topics/bgp-fabric-routing.md`
 

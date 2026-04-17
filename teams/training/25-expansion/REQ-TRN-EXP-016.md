@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- ASHRAE TC 9.9 — Thermal Guidelines for Data Processing Environments
+- ASHRAE TC 9.9 (Thermal Guidelines for Data Processing Environments)
 - Uptime Institute Tier Standard: Operational Sustainability
 
 ---

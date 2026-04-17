@@ -42,8 +42,8 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 7938 — Use of BGP in Large-Scale Data Centers
-- RFC 7454 — BGP Operations and Security (prefix filtering guidance)
+- RFC 7938 (Use of BGP in Large-Scale Data Centers)
+- RFC 7454 (BGP Operations and Security (prefix filtering guidance))
 - `research/topics/bgp-fabric-routing.md`
 - `research/topics/ip-addressing-scale.md`
 

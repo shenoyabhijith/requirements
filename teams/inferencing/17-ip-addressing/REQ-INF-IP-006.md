@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 
 ## References
 
-- RFC 4364 — BGP/MPLS IP Virtual Private Networks (VPNs)
+- RFC 4364 (BGP/MPLS IP Virtual Private Networks (VPNs))
 - `research/topics/ip-addressing-scale.md`
 - `research/topics/multi-tenant-gpu-networking.md`
 
