@@ -39,7 +39,7 @@ Describe how a vendor response will be evaluated:
 ## Dependencies
 
 - REQ-TRN-PSEC-005
-- REQ-TRN-PSEC-016
+- REQ-TRN-PSEC-001
 
 ## References
 

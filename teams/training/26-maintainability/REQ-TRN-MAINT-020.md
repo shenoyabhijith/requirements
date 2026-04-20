@@ -37,7 +37,7 @@ Describe how a vendor response will be evaluated:
 ## Dependencies
 
 - REQ-TRN-MAINT-006
-- REQ-TRN-MAINT-016
+- REQ-TRN-MAINT-009
 
 ## References
 

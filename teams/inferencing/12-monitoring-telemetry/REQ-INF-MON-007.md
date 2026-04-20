@@ -38,8 +38,8 @@ Describe how a vendor response will be evaluated:
 
 ## Dependencies
 
-- REQ-INF-MON-003
-- REQ-INF-MON-012
+- REQ-TRN-MON-023
+- REQ-TRN-MON-029
 
 ## References
 

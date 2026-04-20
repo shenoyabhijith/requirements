@@ -38,7 +38,7 @@ Describe how a vendor response will be evaluated:
 ## Dependencies
 
 - REQ-TRN-SL-001
-- REQ-TRN-SL-007
+- REQ-TRN-HA-003
 
 ## References
 

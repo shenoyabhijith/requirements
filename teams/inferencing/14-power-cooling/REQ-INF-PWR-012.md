@@ -39,8 +39,8 @@ Describe how a vendor response will be evaluated:
 
 ## Dependencies
 
-- REQ-INF-PWR-002
-- REQ-INF-PWR-011
+- REQ-TRN-PWR-001
+- REQ-TRN-PWR-012
 
 ## References
 

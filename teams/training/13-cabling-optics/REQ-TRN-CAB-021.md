@@ -39,7 +39,7 @@ Describe how a vendor response will be evaluated:
 ## Dependencies
 
 - REQ-TRN-CAB-022
-- REQ-TRN-CAB-026
+- REQ-TRN-CAB-010
 
 ## References
 

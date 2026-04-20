@@ -40,7 +40,7 @@ Describe how a vendor response will be evaluated:
 ## Dependencies
 
 - REQ-TRN-MON-022
-- REQ-TRN-MON-033
+- REQ-TRN-MON-011
 
 ## References
 

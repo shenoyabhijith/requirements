@@ -37,7 +37,7 @@ Describe how a vendor response will be evaluated:
 
 ## Dependencies
 
-- REQ-TRN-EXP-010
+- REQ-TRN-DOC-012
 - REQ-TRN-EXP-011
 
 ## References

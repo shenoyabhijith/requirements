@@ -38,7 +38,7 @@ Describe how a vendor response will be evaluated:
 
 ## Dependencies
 
-- REQ-INF-CAB-013
+- REQ-TRN-CAB-018
 - REQ-INF-CAB-003
 
 ## References

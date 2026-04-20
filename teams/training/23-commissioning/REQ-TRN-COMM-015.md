@@ -42,7 +42,7 @@ Describe how a vendor response will be evaluated:
 - REQ-TRN-COMM-010
 - REQ-TRN-COMM-012
 - REQ-TRN-COMM-013
-- REQ-TRN-COMM-014
+- REQ-TRN-DOC-003
 
 ## References
 

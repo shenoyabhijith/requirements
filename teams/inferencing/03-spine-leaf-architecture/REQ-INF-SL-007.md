@@ -37,7 +37,7 @@ Describe how a vendor response will be evaluated:
 
 ## Dependencies
 
-- REQ-INF-SL-005
+- REQ-TRN-SL-001
 - REQ-INF-SL-001
 
 ## References
