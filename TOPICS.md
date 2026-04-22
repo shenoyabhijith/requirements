@@ -103,20 +103,29 @@ facility integration share concerns around physical space and distance limits.
 
 ---
 
-### qcheema: Routing, IP Addressing, External Connectivity & Physical Safety
+### bgreenlee: IP Addressing & Physical Safety
+
+| # | Category | Code |
+|---|----------|------|
+| 17 | IP Addressing | IP |
+| 21 | Physical Security | PSEC |
+| 22 | Fire Protection | FIRE |
+
+Address planning for the BGP underlay plus facility physical safety controls —
+access control, surveillance, fire detection, and suppression systems.
+
+---
+
+### qcheema (Qasim Cheema): Routing & External Connectivity
 
 | # | Category | Code |
 |---|----------|------|
 | 05 | Routing Protocols | RT |
-| 17 | IP Addressing | IP |
 | 19 | External Connectivity | EXT |
-| 21 | Physical Security | PSEC |
-| 22 | Fire Protection | FIRE |
 
-BGP underlay design, address planning, external/WAN connectivity, and facility
-physical safety controls. Routing and addressing are tightly coupled; external
-connectivity extends the fabric to the outside world; physical security and fire
-protection cover facility safety.
+BGP underlay routing and the boundary to the outside world — WAN, peering, and
+upstream connectivity cover border routing, firewall integration, and multi-site
+interconnection.
 
 ---
 
@@ -144,9 +153,10 @@ throughput, latency, and convergence testing.
 | jesus | Security & Management | 10, 11 | 2 |
 | kvaddempudi | Monitoring & Automation | 12, 16 | 2 |
 | mikemartin | Physical Infrastructure | 13, 14 | 2 |
-| qcheema | Routing, IP, External Connectivity & Physical Safety | 05, 17, 19, 21, 22 | 5 |
+| bgreenlee | IP Addressing & Physical Safety | 17, 21, 22 | 3 |
+| qcheema (Qasim Cheema) | Routing & External Connectivity | 05, 19 | 2 |
 | roberthall | Performance Testing | 20 | 1 |
-| **Total** | | **22 categories** | **22** |
+| **Total** | | **All 22 categories** | **22** |
 
 Each student writes requirements for their categories in both `teams/inferencing/`
 and `teams/training/`, covering all 40 category directories across the project.
