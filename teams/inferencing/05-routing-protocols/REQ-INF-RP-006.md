@@ -1,38 +1,38 @@
-# Requirement: REQ-INF-RP-007
+# Requirement: REQ-INF-RP-006
 ## Title
-Routing Protocol Authentication for Inference Fabric
+Fast Reroute and Loop-Free Alternate Path Computation for Inference
 ## Requirement Statement
-All IS-IS adjacencies and BGP sessions within the inference fabric **SHALL** be authenticated using HMAC-SHA-256 or stronger cryptographic authentication, with no MD5-authenticated or unauthenticated routing sessions permitted anywhere in the inference routing domain.
+The inference fabric **SHALL** implement IP Fast Reroute (IP FRR) using Loop-Free Alternates (LFA) or Remote LFA (rLFA) on all IS-IS interfaces, providing pre-computed backup paths that activate within 30 ms of link failure detection without waiting for full IGP reconvergence.
 ## Rationale
-Inference clusters expose API endpoints to external clients, making them a higher-value target for adversarial route injection than internal training infrastructure. A compromised inference worker or container with access to the same Layer 2 segment as a router could inject false IS-IS or BGP routes to redirect inference API traffic, intercept model outputs, or create routing black holes that disrupt service availability. HMAC-SHA-256 provides cryptographically strong per-PDU authentication that prevents route injection without the key material, which must not be accessible to workload processes.
+Even at the 200 ms IGP convergence target defined in REQ-INF-RP-002, active inference requests in flight during a link failure event will experience packet loss sufficient to trigger TCP retransmissions or application-level timeouts. IP FRR with pre-computed LFA paths activates a backup next-hop at the forwarding plane level within the BFD detection window, making single link failures transparent to the inference serving layer. The 30 ms FRR activation target for inference is tighter than the 50 ms training target, reflecting the lower tolerance for packet loss on interactive user-facing TCP sessions compared to RDMA collective operations.
 ## Category
 - **Domain:** Routing Protocols
-- **Priority:** High
+- **Priority:** Critical
 - **Applicability:** Inference
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
-| IS-IS authentication | HMAC-SHA-256 per RFC 5310 on all IS-IS PDUs |
-| BGP session authentication | TCP-AO (RFC 5925) preferred; MD5 (RFC 2385) not permitted |
-| Key rotation | Cryptographic key rotation supported without session reset |
-| Unauthenticated session prohibition | Zero unauthenticated IS-IS adjacencies or BGP sessions permitted |
-| Audit requirement | Vendor must provide per-session authentication status report on demand |
+| FRR mechanism | LFA (RFC 5286) or Remote LFA (RFC 7490) |
+| FRR activation time | ≤ 30 ms from BFD failure detection to backup path active |
+| LFA coverage target | ≥ 95% of prefixes must have a valid LFA or rLFA backup |
+| Topology requirement | Sufficient redundancy for LFA coverage — vendor must document uncovered prefixes |
+| Verification method | Per-prefix LFA coverage report and induced failure test under peak inference load |
 ## Compliance Criteria
-1. **Full Compliance:** HMAC-SHA-256 on all IS-IS adjacencies, TCP-AO on all BGP sessions, key rotation without session reset supported, zero unauthenticated sessions, audit report available on demand.
-2. **Partial Compliance:** Authentication present but using weaker algorithms on a subset of sessions, or key rotation requires session reset, or audit reporting not available.
-3. **Non-Compliance:** MD5 used for BGP authentication, any unauthenticated IS-IS adjacency or BGP session exists, or authentication not supported on one or more platforms.
+1. **Full Compliance:** LFA or rLFA deployed on all IS-IS interfaces, ≥ 95% prefix LFA coverage, FRR activation ≤ 30 ms verified via induced failure test, uncovered prefixes documented.
+2. **Partial Compliance:** LFA coverage between 80% and 95%, or FRR activation between 30 ms and 100 ms, or rLFA not supported for topologies where LFA is insufficient.
+3. **Non-Compliance:** LFA coverage below 80%, FRR activation exceeds 100 ms, or IP FRR not implemented on one or more fabric layers.
 ## Dependencies
 - REQ-INF-RP-001 (Interior Routing Protocol Selection for Inference Fabric)
-- REQ-INF-RP-004 (BGP Underlay and Overlay Routing Architecture for Inference)
+- REQ-INF-RP-002 (IGP Convergence Time Under Link Failure for Inference)
 ## References
-- IETF RFC 5310 (IS-IS Generic Cryptographic Authentication)
-- IETF RFC 5925 (The TCP Authentication Option)
-- IETF RFC 7454 (BGP Operations and Security)
+- IETF RFC 5286 (Basic Specification for IP Fast Reroute: Loop-Free Alternates)
+- IETF RFC 7490 (Remote Loop-Free Alternate (LFA) Fast Reroute)
+- IETF RFC 5880 (Bidirectional Forwarding Detection)
 
 ---
 *Author: Qasim Cheema*
 *Team: Inference*
-*Date Created: 2026-04-09*
+*Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*
 
