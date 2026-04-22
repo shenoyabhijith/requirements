@@ -21,7 +21,7 @@ Training workloads depend on stable external routing to maintain dataset pipelin
 2. **Partial Compliance:** Convergence between 30 and 120 seconds, or BFD absent on one or more BGP sessions.
 3. **Non-Compliance:** Convergence exceeds 120 seconds, or BFD is not supported on external BGP sessions.
 ## Dependencies
-- REQ-TRN-EXT-001 (External Network Uplink Redundancy)
+- REQ-TRN-EXT-005 
 ## References
 - IETF RFC 5880 (Bidirectional Forwarding Detection)
 - IETF RFC 4271 (A Border Gateway Protocol 4)
