@@ -30,18 +30,6 @@ directly determine GPU-to-GPU bandwidth and latency.
 
 ---
 
-### bgreenlee: Routing & IP Addressing
-
-| # | Category | Code |
-|---|----------|------|
-| 05 | Routing Protocols | RT |
-| 17 | IP Addressing | IP |
-
-BGP underlay design and address planning are tightly integrated. Routing decisions
-drive the addressing scheme and vice versa.
-
----
-
 ### daveperez: Load Balancing & High Availability
 
 | # | Category | Code |
@@ -115,15 +103,20 @@ facility integration share concerns around physical space and distance limits.
 
 ---
 
-### qcheema: External Connectivity
+### qcheema: Routing, IP Addressing, External Connectivity & Physical Safety
 
 | # | Category | Code |
 |---|----------|------|
+| 05 | Routing Protocols | RT |
+| 17 | IP Addressing | IP |
 | 19 | External Connectivity | EXT |
+| 21 | Physical Security | PSEC |
+| 22 | Fire Protection | FIRE |
 
-The boundary to the outside world — WAN, peering, and upstream connectivity. This is
-a standalone category with significant depth covering border routing, firewall
-integration, and multi-site interconnection.
+BGP underlay design, address planning, external/WAN connectivity, and facility
+physical safety controls. Routing and addressing are tightly coupled; external
+connectivity extends the fabric to the outside world; physical security and fire
+protection cover facility safety.
 
 ---
 
@@ -145,16 +138,15 @@ throughput, latency, and convergence testing.
 |---------|-----------|-----------|-------|
 | ahosmer | Fabric Architecture | 01, 03 | 2 |
 | bdunlap | Switching & GPU Interconnect | 02, 04 | 2 |
-| bgreenlee | Routing & IP Addressing | 05, 17 | 2 |
 | daveperez | Load Balancing & High Availability | 06, 15 | 2 |
 | ddauphin | Traffic Engineering | 07, 08 | 2 |
 | hsreereddi | RDMA & Storage Transport | 09, 18 | 2 |
 | jesus | Security & Management | 10, 11 | 2 |
 | kvaddempudi | Monitoring & Automation | 12, 16 | 2 |
 | mikemartin | Physical Infrastructure | 13, 14 | 2 |
-| qcheema | External Connectivity | 19 | 1 |
+| qcheema | Routing, IP, External Connectivity & Physical Safety | 05, 17, 19, 21, 22 | 5 |
 | roberthall | Performance Testing | 20 | 1 |
-| **Total** | | **All 20 categories** | **20** |
+| **Total** | | **22 categories** | **22** |
 
 Each student writes requirements for their categories in both `teams/inferencing/`
 and `teams/training/`, covering all 40 category directories across the project.
