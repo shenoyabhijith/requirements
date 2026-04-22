@@ -21,7 +21,7 @@ Physical layer failures such as fiber cuts are among the leading causes of exten
 2. **Partial Compliance:** Diverse paths exist but share at least one passive infrastructure element such as a splice enclosure or conduit segment.
 3. **Non-Compliance:** Only a single physical path exists, or physical path diversity cannot be documented or attested.
 ## Dependencies
-- REQ-TRN-EXT-001 (External Network Uplink Redundancy)
+- REQ-TRN-EXT-003
 ## References
 - TIA-942 (Telecommunications Infrastructure Standard for Data Centers)
 - OCP Open Rack Standards (data center fabric external connectivity)
