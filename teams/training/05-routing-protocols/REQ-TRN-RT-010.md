@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-010
+# Requirement: REQ-TRN-RT-010
 ## Title
 Routing Protocol Graceful Restart and Non-Stop Routing
 ## Requirement Statement
@@ -22,8 +22,8 @@ Routing software updates, process restarts due to memory faults, and supervisor 
 2. **Partial Compliance:** GR implemented but restart interval exceeds 120 seconds, NSR not available on all dual-supervisor platforms, or brief adjacency flap occurs during GR event.
 3. **Non-Compliance:** Graceful Restart not supported for IS-IS or BGP, or supervisor failover causes full adjacency reset and fabric reconvergence.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
-- REQ-TRN-RP-002 (IGP Convergence Time Under Link Failure)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-002 (IGP Convergence Time Under Link Failure)
 ## References
 - IETF RFC 5306 (Restart Signaling for IS-IS)
 - IETF RFC 4724 (Graceful Restart Mechanism for BGP)

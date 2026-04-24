@@ -1,4 +1,4 @@
-# Requirement: REQ-INF-RP-004
+# Requirement: REQ-INF-RT-004
 ## Title
 BGP Underlay and Overlay Routing Architecture for Inference
 ## Requirement Statement
@@ -8,7 +8,7 @@ eBGP between every leaf-spine pair eliminates the route reflector hierarchy, whi
 ## Category
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -22,8 +22,8 @@ eBGP between every leaf-spine pair eliminates the route reflector hierarchy, whi
 2. **Partial Compliance:** eBGP underlay present but iBGP route reflectors used for overlay, or prefix capacity below 300,000 but above 100,000.
 3. **Non-Compliance:** iBGP full mesh or route reflector used as primary underlay, or BGP EVPN not supported as overlay control plane.
 ## Dependencies
-- REQ-INF-RP-001 (Interior Routing Protocol Selection for Inference Fabric)
-- REQ-INF-RP-003 (ECMP Load Balancing Across Inference Fabric)
+- REQ-INF-RT-001 (Interior Routing Protocol Selection for Inference Fabric)
+- REQ-INF-RT-003 (ECMP Load Balancing Across Inference Fabric)
 ## References
 - IETF RFC 7938 (Use of BGP for Routing in Large-Scale Data Centers)
 - IETF RFC 7432 (BGP MPLS-Based Ethernet VPN)
@@ -31,7 +31,7 @@ eBGP between every leaf-spine pair eliminates the route reflector hierarchy, whi
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

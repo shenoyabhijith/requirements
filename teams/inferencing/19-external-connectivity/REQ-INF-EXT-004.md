@@ -8,7 +8,7 @@ Time-to-first-token is the primary latency metric governing perceived inference 
 ## Category
 - **Domain:** External Connectivity
 - **Priority:** Critical
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -21,15 +21,15 @@ Time-to-first-token is the primary latency metric governing perceived inference 
 2. **Partial Compliance:** P99 latency between 2 ms and 8 ms under peak load, or measurement methodology does not meet specified conditions.
 3. **Non-Compliance:** P99 latency exceeds 8 ms under peak load, or vendor cannot demonstrate edge-to-edge latency measurement.
 ## Dependencies
-- REQ-INF-EXT-002 (Inference Traffic Ingress Throughput Capacity)
-- REQ-INF-EXT-003 (Inference Response Egress Throughput Capacity)
+- REQ-INF-EXT-002 (Inferencing Traffic Ingress Throughput Capacity)
+- REQ-INF-EXT-003 (Inferencing Response Egress Throughput Capacity)
 ## References
 - IETF RFC 6349 (Framework for TCP Throughput Testing)
 - IETF RFC 3168 (Explicit Congestion Notification)
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

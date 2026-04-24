@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-007
+# Requirement: REQ-TRN-RT-007
 ## Title
 Routing Protocol Authentication
 ## Requirement Statement
@@ -22,8 +22,8 @@ A 20,000-GPU training cluster represents a high-value target for adversarial rou
 2. **Partial Compliance:** Authentication present but using weaker algorithms on a subset of sessions, or key rotation requires session reset, or audit reporting not available.
 3. **Non-Compliance:** MD5 used for BGP authentication, any unauthenticated IS-IS adjacency or BGP session exists, or authentication not supported on one or more platforms.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
-- REQ-TRN-RP-004 (BGP Underlay and Overlay Routing Architecture)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-004 (BGP Underlay and Overlay Routing Architecture)
 ## References
 - IETF RFC 5310 (IS-IS Generic Cryptographic Authentication)
 - IETF RFC 5925 (The TCP Authentication Option)

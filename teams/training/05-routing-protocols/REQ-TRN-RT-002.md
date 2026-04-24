@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-002
+# Requirement: REQ-TRN-RT-002
 ## Title
 IGP Convergence Time Under Link Failure
 ## Requirement Statement
@@ -22,7 +22,7 @@ GPU collective communication operations such as AllReduce and AllGather are sync
 2. **Partial Compliance:** Convergence between 500 ms and 2 seconds, or BFD detection between 50 ms and 300 ms, or BFD absent on a subset of adjacencies.
 3. **Non-Compliance:** Convergence exceeds 2 seconds under any single failure, or BFD is not deployed on IS-IS adjacencies.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
 ## References
 - IETF RFC 5880 (Bidirectional Forwarding Detection)
 - IETF RFC 5308 (Routing IPv6 with IS-IS)

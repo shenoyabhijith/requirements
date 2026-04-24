@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-004
+# Requirement: REQ-TRN-RT-004
 ## Title
 BGP Underlay and Overlay Routing Architecture
 ## Requirement Statement
@@ -22,8 +22,8 @@ BGP unnumbered with eBGP between every leaf-spine pair eliminates the need for a
 2. **Partial Compliance:** eBGP underlay present but iBGP route reflectors used for overlay, or prefix capacity below 500,000 but above 100,000.
 3. **Non-Compliance:** iBGP full mesh or route reflector used as primary underlay, or BGP EVPN not supported as overlay control plane.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
-- REQ-TRN-RP-003 (ECMP Load Balancing Across Training Fabric)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-003 (ECMP Load Balancing Across Training Fabric)
 ## References
 - IETF RFC 7938 (Use of BGP for Routing in Large-Scale Data Centers)
 - IETF RFC 7432 (BGP MPLS-Based Ethernet VPN)

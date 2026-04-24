@@ -8,7 +8,7 @@ All inference API traffic is TLS-encrypted. TLS handshake processing is computat
 ## Category
 - **Domain:** External Connectivity
 - **Priority:** High
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -30,7 +30,7 @@ All inference API traffic is TLS-encrypted. TLS handshake processing is computat
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-09*
 *Last Updated: 2026-04-11*
 *Status: Final*

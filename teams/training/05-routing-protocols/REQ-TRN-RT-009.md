@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-009
+# Requirement: REQ-TRN-RT-009
 ## Title
 Multicast Routing for Collective Communication Optimization
 ## Requirement Statement
@@ -22,8 +22,8 @@ Certain AI collective communication libraries such as NCCL can leverage network-
 2. **Partial Compliance:** PIM-SSM deployed but (S,G) capacity below 100,000 per node, group join latency between 100 ms and 500 ms, or PIM-SM with RP used in fallback.
 3. **Non-Compliance:** No multicast routing support, PIM-SM with RP required as primary, or multicast forwarding state overflows to software.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
-- REQ-TRN-RP-003 (ECMP Load Balancing Across Training Fabric)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-003 (ECMP Load Balancing Across Training Fabric)
 ## References
 - IETF RFC 4607 (Source-Specific Multicast for IP)
 - IETF RFC 7761 (Protocol Independent Multicast — Sparse Mode)

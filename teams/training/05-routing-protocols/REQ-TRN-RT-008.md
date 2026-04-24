@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-008
+# Requirement: REQ-TRN-RT-008
 ## Title
 Routing Table Scale and RIB/FIB Capacity
 ## Requirement Statement
@@ -22,8 +22,8 @@ A 20,000-GPU cluster with per-GPU or per-server host routes, VXLAN overlay prefi
 2. **Partial Compliance:** RIB between 500K and 2M prefixes, or hardware FIB between 500K and 1M prefixes, or software fallback occurs only for non-training prefixes.
 3. **Non-Compliance:** RIB below 500K prefixes, hardware FIB below 500K prefixes, or software forwarding fallback occurs for any training domain prefix.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
-- REQ-TRN-RP-004 (BGP Underlay and Overlay Routing Architecture)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-004 (BGP Underlay and Overlay Routing Architecture)
 ## References
 - IETF RFC 4271 (A Border Gateway Protocol 4)
 - IETF RFC 7938 (Use of BGP for Routing in Large-Scale Data Centers)

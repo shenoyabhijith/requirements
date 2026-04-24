@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-005
+# Requirement: REQ-TRN-RT-005
 ## Title
 Routing Protocol Control Plane Isolation from Data Plane
 ## Requirement Statement
@@ -22,8 +22,8 @@ At 20,000-GPU scale, a single misconfigured or malfunctioning GPU server can gen
 2. **Partial Compliance:** CoPP present but rate limits not enforced on all platforms, or adjacency drops occur during storm test but recover within 5 seconds.
 3. **Non-Compliance:** No control plane policing implemented, or IS-IS/BGP adjacencies drop and do not recover during storm test.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
-- REQ-TRN-RP-002 (IGP Convergence Time Under Link Failure)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-002 (IGP Convergence Time Under Link Failure)
 ## References
 - IETF RFC 6192 (Protecting the Router Control Plane)
 - IETF RFC 5880 (Bidirectional Forwarding Detection)

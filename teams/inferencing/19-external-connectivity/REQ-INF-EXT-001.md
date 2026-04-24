@@ -1,14 +1,14 @@
 # Requirement: REQ-INF-EXT-001
 ## Title
-Inference Endpoint External Network Uplink Redundancy
+Inferencing Endpoint External Network Uplink Redundancy
 ## Requirement Statement
 The external network serving inference endpoints **SHALL** provide fully redundant uplink paths with no single point of failure, supporting automatic failover within 30 ms or less under any single link or node failure condition.
 ## Rationale
-Inference clusters serve live production traffic with strict availability SLAs. A single uplink failure without sub-30 ms failover causes active inference requests to time out, degrading user-facing model response latency beyond acceptable bounds. Unlike training workloads where a brief interruption results in pipeline stalls, inference failures are directly customer-visible and may trigger SLA breach events. Automatic failover without operator intervention is required to meet five-nines availability targets.
+Inferencing clusters serve live production traffic with strict availability SLAs. A single uplink failure without sub-30 ms failover causes active inference requests to time out, degrading user-facing model response latency beyond acceptable bounds. Unlike training workloads where a brief interruption results in pipeline stalls, inference failures are directly customer-visible and may trigger SLA breach events. Automatic failover without operator intervention is required to meet five-nines availability targets.
 ## Category
 - **Domain:** External Connectivity
 - **Priority:** Critical
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -28,7 +28,7 @@ Inference clusters serve live production traffic with strict availability SLAs. 
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

@@ -1,4 +1,4 @@
-# Requirement: REQ-INF-RP-002
+# Requirement: REQ-INF-RT-002
 ## Title
 IGP Convergence Time Under Link Failure for Inference
 ## Requirement Statement
@@ -8,7 +8,7 @@ Inference clusters serve live, latency-sensitive user sessions where any routing
 ## Category
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -22,7 +22,7 @@ Inference clusters serve live, latency-sensitive user sessions where any routing
 2. **Partial Compliance:** Convergence between 200 ms and 1 second, or BFD detection between 50 ms and 300 ms, or BFD absent on a subset of adjacencies.
 3. **Non-Compliance:** Convergence exceeds 1 second under any single failure, or BFD is not deployed on IS-IS adjacencies.
 ## Dependencies
-- REQ-INF-RP-001 (Interior Routing Protocol Selection for Inference Fabric)
+- REQ-INF-RT-001 (Interior Routing Protocol Selection for Inference Fabric)
 ## References
 - IETF RFC 5880 (Bidirectional Forwarding Detection)
 - IETF RFC 5308 (Routing IPv6 with IS-IS)
@@ -30,7 +30,7 @@ Inference clusters serve live, latency-sensitive user sessions where any routing
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

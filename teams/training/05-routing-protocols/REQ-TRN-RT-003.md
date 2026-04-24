@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-003
+# Requirement: REQ-TRN-RT-003
 ## Title
 ECMP Load Balancing Across Training Fabric
 ## Requirement Statement
@@ -22,7 +22,7 @@ A 20,000-GPU training cluster generates massive east-west traffic from collectiv
 2. **Partial Compliance:** ECMP supports 16–63 next-hops, or hashing causes occasional intra-flow reordering, or ECMP group rebalancing exceeds 100 ms but is below 500 ms.
 3. **Non-Compliance:** ECMP next-hop count below 16, packet reordering present under normal operation, or ECMP not supported on one or more fabric layers.
 ## Dependencies
-- REQ-TRN-RP-001 (Interior Routing Protocol Selection for Training Fabric)
+- REQ-TRN-RT-001 (Interior Routing Protocol Selection for Training Fabric)
 - REQ-TRN-EXT-004 (High-Throughput Dataset Ingestion Bandwidth)
 ## References
 - IETF RFC 2992 (Analysis of an Equal-Cost Multi-Path Algorithm)
