@@ -1,4 +1,4 @@
-# Requirement: REQ-INF-RP-003
+# Requirement: REQ-INF-RT-003
 ## Title
 ECMP Load Balancing Across Inference Fabric
 ## Requirement Statement
@@ -8,7 +8,7 @@ Inference clusters generate high volumes of short-lived, latency-sensitive flows
 ## Category
 - **Domain:** Routing Protocols
 - **Priority:** Critical
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -22,14 +22,14 @@ Inference clusters generate high volumes of short-lived, latency-sensitive flows
 2. **Partial Compliance:** ECMP supports 8–31 next-hops, or hashing causes occasional intra-flow reordering, or ECMP group rebalancing exceeds 50 ms but is below 200 ms.
 3. **Non-Compliance:** ECMP next-hop count below 8, packet reordering present under normal operation, or ECMP not supported on one or more fabric layers.
 ## Dependencies
-- REQ-INF-RP-001 (Interior Routing Protocol Selection for Inference Fabric)
+- REQ-INF-RT-001 (Interior Routing Protocol Selection for Inference Fabric)
 ## References
 - IETF RFC 2992 (Analysis of an Equal-Cost Multi-Path Algorithm)
 - IETF RFC 7938 (Use of BGP for Routing in Large-Scale Data Centers)
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

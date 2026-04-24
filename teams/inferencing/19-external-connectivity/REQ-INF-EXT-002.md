@@ -1,6 +1,6 @@
 # Requirement: REQ-INF-EXT-002
 ## Title
-Inference Traffic Ingress Throughput Capacity
+Inferencing Traffic Ingress Throughput Capacity
 ## Requirement Statement
 The external network **SHALL** support sustained ingress throughput of at least 800 Gbps to accommodate peak inference request volume across all active model endpoints without packet loss exceeding 0.001% under steady-state load.
 ## Rationale
@@ -8,7 +8,7 @@ A large-scale inference cluster serving multiple concurrent model deployments re
 ## Category
 - **Domain:** External Connectivity
 - **Priority:** Critical
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -28,7 +28,7 @@ A large-scale inference cluster serving multiple concurrent model deployments re
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

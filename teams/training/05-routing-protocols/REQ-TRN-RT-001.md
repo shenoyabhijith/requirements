@@ -1,4 +1,4 @@
-# Requirement: REQ-TRN-RP-001
+# Requirement: REQ-TRN-RT-001
 ## Title
 Interior Routing Protocol Selection for Training Fabric
 ## Requirement Statement
@@ -22,8 +22,8 @@ A 20,000-GPU training cluster requires an IGP capable of converging across thous
 2. **Partial Compliance:** IS-IS deployed but wide metrics absent on some interfaces, or mixed IGP exists at redistribution boundaries, or adjacency scale validation incomplete.
 3. **Non-Compliance:** OSPF or another IGP is the primary routing protocol, or mixed IGP deployment exists without redistribution boundary isolation.
 ## Dependencies
-- REQ-TRN-RP-002 (IGP Convergence Time Under Link Failure)
-- REQ-TRN-RP-003 (ECMP Load Balancing Across Training Fabric)
+- REQ-TRN-RT-002 (IGP Convergence Time Under Link Failure)
+- REQ-TRN-RT-003 (ECMP Load Balancing Across Training Fabric)
 ## References
 - ISO/IEC 10589 (IS-IS Routing Protocol)
 - IETF RFC 5305 (IS-IS Extensions for Traffic Engineering)

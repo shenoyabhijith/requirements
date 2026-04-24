@@ -8,7 +8,7 @@ Large inference response payloads, particularly for long-context model outputs a
 ## Category
 - **Domain:** External Connectivity
 - **Priority:** High
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -21,15 +21,15 @@ Large inference response payloads, particularly for long-context model outputs a
 2. **Partial Compliance:** MTU ≥ 9000 on edge interfaces but fragmentation occurs at one or more internal hops.
 3. **Non-Compliance:** Any hop enforces MTU ≤ 1500 bytes on the inference path, or PMTUD is blocked.
 ## Dependencies
-- REQ-INF-EXT-002 (Inference Traffic Ingress Throughput Capacity)
-- REQ-INF-EXT-003 (Inference Response Egress Throughput Capacity)
+- REQ-INF-EXT-002 (Inferencing Traffic Ingress Throughput Capacity)
+- REQ-INF-EXT-003 (Inferencing Response Egress Throughput Capacity)
 ## References
 - IETF RFC 4821 (Packetization Layer Path MTU Discovery)
 - OCP Open Rack Standards (data center fabric external connectivity)
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-08*
 *Last Updated: 2026-04-11*
 *Status: Final*

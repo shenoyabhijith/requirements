@@ -1,14 +1,14 @@
-# Requirement: REQ-INF-RP-007
+# Requirement: REQ-INF-RT-007
 ## Title
 Routing Protocol Authentication for Inference Fabric
 ## Requirement Statement
-All IS-IS adjacencies and BGP sessions within the inference fabric **SHALL** be authenticated using HMAC-SHA-256 or stronger cryptographic authentication, with no MD5-authenticated or unauthenticated routing sessions permitted anywhere in the inference routing domain.
+All IS-IS adjacencies and BGP sessions within the inference fabric **SHALL** be authenticated using HMAC-SHA-256 or stronger cryptographic authentication, with no MD5-authenticated or unauthenticated routing sessions permitted anywhere in the inferencing routing domain.
 ## Rationale
 Inference clusters expose API endpoints to external clients, making them a higher-value target for adversarial route injection than internal training infrastructure. A compromised inference worker or container with access to the same Layer 2 segment as a router could inject false IS-IS or BGP routes to redirect inference API traffic, intercept model outputs, or create routing black holes that disrupt service availability. HMAC-SHA-256 provides cryptographically strong per-PDU authentication that prevents route injection without the key material, which must not be accessible to workload processes.
 ## Category
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -22,8 +22,8 @@ Inference clusters expose API endpoints to external clients, making them a highe
 2. **Partial Compliance:** Authentication present but using weaker algorithms on a subset of sessions, or key rotation requires session reset, or audit reporting not available.
 3. **Non-Compliance:** MD5 used for BGP authentication, any unauthenticated IS-IS adjacency or BGP session exists, or authentication not supported on one or more platforms.
 ## Dependencies
-- REQ-INF-RP-001 (Interior Routing Protocol Selection for Inference Fabric)
-- REQ-INF-RP-004 (BGP Underlay and Overlay Routing Architecture for Inference)
+- REQ-INF-RT-001 (Interior Routing Protocol Selection for Inference Fabric)
+- REQ-INF-RT-004 (BGP Underlay and Overlay Routing Architecture for Inferencing)
 ## References
 - IETF RFC 5310 (IS-IS Generic Cryptographic Authentication)
 - IETF RFC 5925 (The TCP Authentication Option)
@@ -31,7 +31,7 @@ Inference clusters expose API endpoints to external clients, making them a highe
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-09*
 *Last Updated: 2026-04-11*
 *Status: Final*

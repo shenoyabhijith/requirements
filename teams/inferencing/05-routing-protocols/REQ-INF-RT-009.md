@@ -1,4 +1,4 @@
-# Requirement: REQ-INF-RP-009
+# Requirement: REQ-INF-RT-009
 ## Title
 Anycast Routing Protocol Support for Inference Endpoints
 ## Requirement Statement
@@ -8,7 +8,7 @@ Inference endpoints use anycast routing to direct clients to the nearest healthy
 ## Category
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -22,7 +22,7 @@ Inference endpoints use anycast routing to direct clients to the nearest healthy
 2. **Partial Compliance:** Propagation between 15 s and 60 s, health check integration absent requiring manual withdrawal, or fewer than 3 PoPs supported.
 3. **Non-Compliance:** No anycast routing support, propagation exceeds 60 s, or traffic continues to unhealthy PoP beyond 60 s after withdrawal.
 ## Dependencies
-- REQ-INF-RP-004 (BGP Underlay and Overlay Routing Architecture for Inference)
+- REQ-INF-RT-004 (BGP Underlay and Overlay Routing Architecture for Inferencing)
 - REQ-INF-EXT-011 (Anycast Routing and Geographic Traffic Distribution)
 ## References
 - IETF RFC 7094 (Architectural Considerations of IP Anycast)
@@ -31,7 +31,7 @@ Inference endpoints use anycast routing to direct clients to the nearest healthy
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-09*
 *Last Updated: 2026-04-11*
 *Status: Final*

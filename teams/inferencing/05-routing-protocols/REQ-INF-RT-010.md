@@ -1,4 +1,4 @@
-# Requirement: REQ-INF-RP-010
+# Requirement: REQ-INF-RT-010
 ## Title
 Routing Protocol Graceful Restart and Non-Stop Routing for Inference
 ## Requirement Statement
@@ -8,7 +8,7 @@ Routing software updates, process restarts, and supervisor failovers are routine
 ## Category
 - **Domain:** Routing Protocols
 - **Priority:** High
-- **Applicability:** Inference
+- **Applicability:** Inferencing
 ## Technical Parameters
 | Parameter | Specification |
 |-----------|--------------|
@@ -22,8 +22,8 @@ Routing software updates, process restarts, and supervisor failovers are routine
 2. **Partial Compliance:** GR implemented but restart interval exceeds 90 seconds, NSR not available on all dual-supervisor platforms, or brief adjacency flap occurs during GR event.
 3. **Non-Compliance:** Graceful Restart not supported for IS-IS or BGP, or supervisor failover causes full adjacency reset and fabric reconvergence.
 ## Dependencies
-- REQ-INF-RP-001 (Interior Routing Protocol Selection for Inference Fabric)
-- REQ-INF-RP-002 (IGP Convergence Time Under Link Failure for Inference)
+- REQ-INF-RT-001 (Interior Routing Protocol Selection for Inference Fabric)
+- REQ-INF-RT-002 (IGP Convergence Time Under Link Failure for Inferencing)
 ## References
 - IETF RFC 5306 (Restart Signaling for IS-IS)
 - IETF RFC 4724 (Graceful Restart Mechanism for BGP)
@@ -31,7 +31,7 @@ Routing software updates, process restarts, and supervisor failovers are routine
 
 ---
 *Author: Qasim Cheema*
-*Team: Inference*
+*Team: Inferencing*
 *Date Created: 2026-04-09*
 *Last Updated: 2026-04-11*
 *Status: Final*
